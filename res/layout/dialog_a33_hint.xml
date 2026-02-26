@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/txt_title" android:text="授权提示" style="@style/HelpTXTTitle" />
+                <TextView android:id="@id/txt_info" android:text="安卓13以上系统限制更严格，所有软件都无法访问Android/data目录中的应用文件，本软件可通过独立授权来绕过该限制，从而访问应用文件。\n\n是否现在去授权？" android:textIsSelectable="true" style="@style/HelpTXT" />
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_no_hint" android:text="不再提示" style="@style/BtnHelpClose" />
+                    <View android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="去授权" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:gravity="center" android:id="@id/helpScroll" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" android:layout_alignParentTop="true">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="17.0dip">
+                <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/txtHelp1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="@string/help9" />
+                <TextView android:textSize="13.0sp" android:textColor="#ffff4500" android:id="@id/txtHelp2" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="\u00092、重要：【定期清理】功能优先级更高，备注标签为“不要清理”在此功能下不受到保护(可进行清理)。" />
+                <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/txtHelp3" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="\u00093、可设置：排除对“不要清理”文件的扫描。\n\n\u0009注：此保护功能仅作用为本软件。" />
+            </LinearLayout>
+        </ScrollView>
+        <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/btnHelpCancel" android:text="@string/txt_close" style="@style/BtnHelpClose" />
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

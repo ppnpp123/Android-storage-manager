@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="60.0dip">
+        <ImageView android:id="@id/img_zq_clear_icon" android:background="@null" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="5.0dip" android:src="@drawable/img_cache_sys_item" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+        <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_toRightOf="@id/img_zq_clear_icon" android:layout_centerVertical="true">
+            <TextView android:textSize="12.0sp" android:textColor="#ff313131" android:id="@id/txt_name" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="软件缓存" />
+        </LinearLayout>
+        <com.ktls.fileinfo.utils.CheckBox android:id="@id/checkBox" android:layout_width="52.0dip" android:checked="true" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/Check_file_item" />
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:layout_toLeftOf="@id/checkBox" android:layout_centerVertical="true">
+            <TextView android:textSize="11.0sp" android:textColor="#ff494949" android:id="@id/txt_zq_clear_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0B" />
+        </LinearLayout>
+        <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+    </RelativeLayout>
+</LinearLayout>

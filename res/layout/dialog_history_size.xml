@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:padding="0.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="1.0dip">
+        <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip">
+            <ImageView android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="18.0sp" android:textColor="@color/dialog_text_title" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_remind_service_dialog1" android:layout_centerInParent="true" />
+        </RelativeLayout>
+        <TextView android:background="#ff48bfff" android:layout_width="fill_parent" android:layout_height="1.0px" />
+        <TextView android:textColor="#ff5c5c5c" android:id="@id/txtHistorySize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="15.0dip" android:text="您上次清理的文件夹，又产生800MB的垃圾啦！快去看看吧！" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+            <Button android:textSize="16.0sp" android:textColor="#ff5c5c5c" android:id="@id/btnCancel" android:background="@drawable/btn_manage_bg_xml" android:layout_width="95.0dip" android:layout_height="38.0dip" android:layout_marginRight="8.0dip" android:text="@string/txt_close" />
+            <Button android:textSize="16.0sp" android:textColor="#ff5c5c5c" android:id="@id/btnGo" android:background="@drawable/btn_transparent_blue_xml" android:layout_width="95.0dip" android:layout_height="38.0dip" android:layout_marginLeft="8.0dip" android:text="@string/txt_remind_service_dialog2" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

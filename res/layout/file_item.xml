@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.ktls.fileinfo.utils.CheckBox android:layout_gravity="center" android:id="@id/checkBox" android:focusable="false" android:layout_width="40.0dip" android:layout_height="50.0dip" android:layout_marginLeft="5.0dip" android:checked="false" />
+    <ImageView android:layout_gravity="center" android:id="@id/img_small" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="30.0dip" android:layout_marginLeft="9.0dip" android:layout_marginRight="9.0dip" android:src="@drawable/img_small" />
+    <LinearLayout android:gravity="center" android:id="@id/fileIcon" android:background="@drawable/folder_icon" android:layout_width="47.0dip" android:layout_height="47.0dip" android:layout_marginLeft="3.0dip">
+        <TextView android:textSize="13.0sp" android:textColor="#ffffffff" android:id="@id/fileType" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="3.0dip">
+        <TextView android:textSize="12.0sp" android:textColor="#854b0082" android:id="@id/fileTitle" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="1.0dip" android:text="/mnt/sdcard/" />
+        <TextView android:textSize="12.0sp" android:textColor="#ffa1a3a6" android:id="@id/fileLastModified" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="1.0dip" android:text="@string/txt_attribute_file_lasttime" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:textSize="13.0sp" android:textColor="#ff74787c" android:gravity="left" android:id="@id/fileInfo" android:layout_width="185.0dip" android:layout_height="wrap_content" android:layout_margin="1.0dip" android:text="@string/txt_how_file" android:layout_weight="1.0" />
+            <TextView android:textSize="13.0sp" android:textColor="#ff6950a1" android:gravity="right" android:id="@id/itemPosition" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="1.0dip" android:text="10000" android:layout_weight="2.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

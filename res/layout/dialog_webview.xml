@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="15.0sp" android:textColor="#ff3babd9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="联网查询" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <TextView android:background="#ff48bfff" android:layout_width="fill_parent" android:layout_height="1.0px" />
+            <WebView android:id="@id/search_WebView" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+            <LinearLayout android:gravity="center_horizontal" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip">
+                <Button android:textSize="15.0sp" android:textColor="#ff4d4d4d" android:id="@id/btn_alter" android:background="@drawable/btn_blue_xml" android:layout_width="120.0dip" android:layout_height="40.0dip" android:layout_margin="5.0dip" android:text="去备注" />
+                <TextView android:layout_width="10.0dip" android:layout_height="wrap_content" />
+                <Button android:textSize="15.0sp" android:textColor="#ff4d4d4d" android:id="@id/btn_cancel" android:background="@drawable/btn_grey_xml" android:layout_width="120.0dip" android:layout_height="40.0dip" android:layout_margin="5.0dip" android:text="返回" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="700.0dip" />
+</RelativeLayout>

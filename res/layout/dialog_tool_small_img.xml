@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/txt_title" android:focusable="true" android:focusableInTouchMode="true" android:text="小图片查找" style="@style/HelpTXTTitle" />
+                <TextView android:id="@id/txt_info" android:visibility="gone" android:layout_marginBottom="0.0dip" android:text="" style="@style/HelpTXT" />
+                <TextView android:id="@id/txt_info1" android:layout_marginBottom="0.0dip" android:text="可以找出手机中所有的小图片（通过算法精准查找，与文件扩展名无关）。一般来说小图片大多是缓存文件，但也有特殊情况（比如表情包、游戏资源图等），所以不要随意乱删。" style="@style/HelpTXT" />
+                <TextView android:textColor="#ffff4500" android:id="@id/txt_info2" android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" android:text="使用前一定要在【存储文件分析】中把重要的文件夹备注为“不要清理”来进行保护（防止误删）。特别是游戏相关的目录、表情包、下载目录等，一定要去备注。" style="@style/HelpTXT" />
+                <TextView android:id="@id/txt_info3" android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" android:text="（你也可以修改最大范围，来找更大的图片，就是注意不要误删哦）" style="@style/HelpTXT" />
+                <EditText android:textSize="12.0sp" android:textColor="#ff000000" android:gravity="left" android:id="@id/edit1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="20.0dip" android:hint="限制图片最大范围（单位KB），默认10KB" android:maxLength="10" android:inputType="number" />
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_stop" android:visibility="gone" android:text="停止查找" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="开始查找" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

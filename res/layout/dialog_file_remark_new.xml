@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip">
+                    <TextView android:text="@string/txt_main_btn_file_remark" android:layout_centerInParent="true" style="@style/HelpTXTTitle" />
+                    <Button android:id="@id/btnCustom" android:text="自定义" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/BtnHelpClose" />
+                </RelativeLayout>
+                <TextView android:textSize="14.0sp" android:textColor="#ffff4500" android:id="@id/btnOther" android:background="@drawable/btn_blue_2_xml" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="10.0dip" android:text="(查看此目录下的备注)" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff606060" android:id="@id/txtRemarkTagHint" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="20.0dip" android:text="@string/txt_remark_tag_hint_1" />
+                <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="5.0dip">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <RelativeLayout android:id="@id/btnRemark_1" android:background="@drawable/btn_remark_bg_xml" android:layout_width="92.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip">
+                            <TextView android:textSize="15.0sp" android:textColor="#ff4d4d4d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_remark_tag_1" android:layout_centerInParent="true" />
+                            <ImageView android:id="@id/imgRemarkDot_1" android:layout_width="6.0dip" android:layout_height="6.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/img_hint_dot_w" android:layout_alignParentRight="true" />
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@id/btnRemark_2" android:background="@drawable/btn_remark_bg_xml" android:layout_width="92.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip">
+                            <TextView android:textSize="15.0sp" android:textColor="#ff4d4d4d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_remark_tag_2" android:layout_centerInParent="true" />
+                            <ImageView android:id="@id/imgRemarkDot_2" android:layout_width="6.0dip" android:layout_height="6.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/img_hint_dot_w" android:layout_alignParentRight="true" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                        <RelativeLayout android:id="@id/btnRemark_3" android:background="@drawable/btn_remark_bg_xml" android:layout_width="92.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip">
+                            <TextView android:textSize="15.0sp" android:textColor="#ff4d4d4d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_remark_tag_3" android:layout_centerInParent="true" />
+                            <ImageView android:id="@id/imgRemarkDot_3" android:layout_width="6.0dip" android:layout_height="6.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/img_hint_dot_w" android:layout_alignParentRight="true" />
+                        </RelativeLayout>
+                        <RelativeLayout android:id="@id/btnRemark_4" android:background="@drawable/btn_remark_bg_xml" android:layout_width="92.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip">
+                            <TextView android:textSize="15.0sp" android:textColor="#ff4d4d4d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_remark_tag_4" android:layout_centerInParent="true" />
+                            <ImageView android:id="@id/imgRemarkDot_4" android:layout_width="6.0dip" android:layout_height="6.0dip" android:layout_marginTop="6.0dip" android:layout_marginRight="6.0dip" android:src="@drawable/img_hint_dot_w" android:layout_alignParentRight="true" />
+                        </RelativeLayout>
+                    </LinearLayout>
+                </LinearLayout>
+                <TextView android:textSize="14.0sp" android:textColor="#ff606060" android:id="@id/txtRemarkHint" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="20.0dip" android:text="@string/txt_remark_tag_hint_2" />
+                <EditText android:textSize="14.0sp" android:textColor="#ff000000" android:id="@id/editFileName" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="5.0dip" />
+                <TextView android:textSize="13.0sp" android:textColor="@color/item_color" android:layout_gravity="left" android:id="@id/txtCountFile" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="5.0dip" android:text="将要备注的文件(夹)：2个" />
+                <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:id="@id/layoutNotClearHint" android:visibility="invisible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="2.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ffd94a4a" android:layout_gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="注意：备注为“不要清理”的文件，清理时会保护该备注标签的文件。(请查看说明)" android:layout_weight="1.0" />
+                    <Button android:textSize="13.0sp" android:textColor="#fff7f7f7" android:id="@id/btnNotClearHelp" android:background="@drawable/btn_redbottom_oval_mainpause" android:layout_width="40.0dip" android:layout_height="28.0dip" android:text="说明" />
+                </LinearLayout>
+                <LinearLayout android:layout_gravity="left" android:orientation="horizontal" android:id="@id/layoutCanClearHint" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="2.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff00b526" android:layout_gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="注意：备注为“可以清理”后，该文件(夹)不会受到保护（可用于解除“不要清理”的保护）。" android:layout_weight="1.0" />
+                </LinearLayout>
+                <TextView android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="5.0dip" />
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_cancel" android:text="@string/txt_dialog_cancle" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="@string/txt_toast_16" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

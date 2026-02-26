@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:background="@color/file_list_generalize_background" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/layout_Top_StatusBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="1.0px" />
+    <RelativeLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center_vertical" android:id="@id/main_top" android:visibility="visible" android:layout_alignParentTop="true" style="@style/ActivityTopGeneral">
+            <ImageView android:id="@id/btn_back" style="@style/ActivityTopBackButton" />
+            <TextView android:id="@id/txt_top_visible_checked_count" android:text="已选择1项" style="@style/ClickableTextView" />
+            <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:id="@id/txt_result_count" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="已备注：" />
+            <ImageView android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/vertical_line" />
+            <Button android:id="@id/btn_check_all" android:layout_width="55.0dip" android:layout_height="fill_parent" android:text="全选" style="@style/ClickableTextView" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_bottom" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentBottom="true">
+            <View style="@style/BottomDivisionView" />
+            <LinearLayout style="@style/BottomLayout">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_toolbar_sort" android:background="@drawable/btn_nobottom_file_bottom_layout_bg" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <ImageView android:src="@drawable/toolbar_sort" style="@style/BottomButImg" />
+                    <TextView android:text="@string/txt_main_btn_sort" style="@style/BottomButTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_toolbar_search" android:background="@drawable/btn_nobottom_file_bottom_layout_bg" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                    <ImageView android:src="@drawable/img_serch_white_filtrate" style="@style/BottomButImg" />
+                    <TextView android:text="查找" style="@style/BottomButTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_toolbar_remark_classify" android:background="@drawable/btn_nobottom_file_bottom_layout_bg" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <ImageView android:src="@drawable/op_file_remark_classify" style="@style/BottomButImg" />
+                    <TextView android:text="分类" style="@style/BottomButTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_toolbar_help" android:background="@drawable/btn_nobottom_file_bottom_layout_bg" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <ImageView android:src="@drawable/img_help" style="@style/BottomButImg" />
+                    <TextView android:text="@string/btn_help" style="@style/BottomButTXT" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/main_checked_visible" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="52.0dip" android:layout_alignParentBottom="true">
+            <View style="@style/BottomDivisionView" />
+            <LinearLayout style="@style/BottomLayout">
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_toolbar_remove_remark" android:background="@drawable/btn_nobottom_file_bottom_layout_bg" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <ImageView android:src="@drawable/op_file_remark_remove" style="@style/BottomButImg" />
+                    <TextView android:textSize="12.0sp" android:text="移除备注" style="@style/BottomButTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_toolbar_modification_remark" android:background="@drawable/btn_nobottom_file_bottom_layout_bg" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <ImageView android:src="@drawable/op_file_remark" style="@style/BottomButImg" />
+                    <TextView android:textSize="12.0sp" android:text="修改备注" style="@style/BottomButTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_toolbar_replace" android:background="@drawable/btn_nobottom_file_bottom_layout_bg" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <ImageView android:src="@drawable/img_replace" style="@style/BottomButImg" />
+                    <TextView android:textSize="12.0sp" android:text="一键替换" style="@style/BottomButTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_toolbar_delete" android:background="@drawable/btn_nobottom_file_bottom_layout_bg" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <ImageView android:src="@drawable/op_del" style="@style/BottomButImg" />
+                    <TextView android:textSize="12.0sp" android:text="@string/txt_main_btn_delete" style="@style/BottomButTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btn_toolbar_upload" android:background="@drawable/btn_nobottom_file_bottom_layout_bg" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+                    <TextView android:textSize="12.0sp" android:layout_marginTop="4.0dip" android:layout_marginBottom="2.0dip" android:text="分享" style="@style/BottomButTXT" />
+                    <TextView android:textSize="12.0sp" android:text="备注" style="@style/BottomButTXT" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/layoutBackFolder" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/layout_bottom" android:layout_below="@id/main_top">
+            <com.ktls.fileinfo.utils.FastScrollListView android:id="@id/listSearchResult" android:focusable="true" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" android:divider="@null" android:fastScrollEnabled="false" />
+        </LinearLayout>
+        <Button android:textSize="12.0sp" android:textColor="#aa333333" android:gravity="center" android:orientation="vertical" android:id="@id/btn_open_parent_directory" android:background="@drawable/btn_sort_priority_item_xml" android:visibility="gone" android:layout_width="90.0dip" android:layout_height="32.0dip" android:layout_marginRight="45.0dip" android:layout_marginBottom="15.0dip" android:text="打开所在目录" android:layout_alignBottom="@id/layoutBackFolder" android:layout_centerHorizontal="true" />
+    </RelativeLayout>
+</LinearLayout>

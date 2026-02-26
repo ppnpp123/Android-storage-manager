@@ -1,0 +1,43 @@
+.class public final LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO$O000O0O00OO0O0OOOO0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO$O000O0O00OO0O0OOO0O;
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0x19
+    name = "O000O0O00OO0O0OOOO0"
+.end annotation
+
+
+# instance fields
+.field private final O000O0O00OO0O0OOO0O:[LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO$O000O0O00OO0OO0O0OO;
+
+
+# direct methods
+.method public constructor <init>([LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO$O000O0O00OO0OO0O0OO;)V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO$O000O0O00OO0O0OOOO0;->O000O0O00OO0O0OOO0O:[LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO$O000O0O00OO0OO0O0OO;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public O000O0O00OO0O0OOO0O()[LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO$O000O0O00OO0OO0O0OO;
+    .locals 1
+
+    iget-object v0, p0, LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO$O000O0O00OO0O0OOOO0;->O000O0O00OO0O0OOO0O:[LO000O0O0O00OO0OOO0O/O000O0O00OO0OO0O0OO$O000O0O00OO0OO0O0OO;
+
+    return-object v0
+.end method

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/txt_title" android:text="支付" style="@style/HelpTXTTitle" />
+            <TextView android:id="@id/txt_info" android:text="请选择支付方式" android:textIsSelectable="true" style="@style/HelpTXT" />
+            <LinearLayout android:gravity="center" android:id="@id/btn_pay_z" android:background="@drawable/btn_pay_zfb_bg_xml" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip">
+                <ImageView android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginLeft="54.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/img_pay_zfb" />
+                <TextView android:textSize="19.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="支付宝" />
+                <TextView android:textSize="13.0sp" android:textColor="#ffff0000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text=" (推荐)" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:id="@id/btn_pay_w" android:background="@drawable/btn_pay_wx_bg_xml" android:layout_width="fill_parent" android:layout_height="48.0dip" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip">
+                <ImageView android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/img_pay_wx" />
+                <TextView android:textSize="19.0sp" android:textColor="#ffffffff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="微信" />
+            </LinearLayout>
+            <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

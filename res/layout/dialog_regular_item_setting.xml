@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/txt_title" android:text="清理方案定制" style="@style/HelpTXTTitle" />
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="20.0dip">
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff666666" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="3.0dip" android:text="目标路径：" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_path_edit" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="11.0sp" android:textColor="#ff888888" android:id="@id/txt_path" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="/" android:layout_weight="1.0" android:textIsSelectable="true" />
+                        <ImageView android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/icon_edit_gray" />
+                    </LinearLayout>
+                    <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff666666" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:layout_marginBottom="3.0dip" android:text="方案：" />
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_type_0" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="13.0sp" android:textColor="#ff888888" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="1.默认（本目录和子文件全部清理）" android:layout_weight="1.0" />
+                        <CheckBox android:textSize="13.0sp" android:textColor="#ff888888" android:id="@id/checkBox_type_0" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/checkbox_y_xml" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_type_2" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="13.0sp" android:textColor="#ff888888" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="2.清理目录中的子文件，但保留本目录" android:layout_weight="1.0" />
+                        <CheckBox android:textSize="13.0sp" android:textColor="#ff888888" android:id="@id/checkBox_type_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/checkbox_y_xml" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_type_3" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textSize="13.0sp" android:textColor="#ff888888" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="3.只清理" />
+                            <EditText android:textSize="12.0sp" android:textColor="#ff666666" android:gravity="center" android:id="@id/edit_type_3" android:background="@drawable/edit_gray_bg_search_setting" android:layout_width="58.0dip" android:layout_height="30.0dip" android:singleLine="true" android:maxLength="5" android:inputType="number" />
+                            <TextView android:textSize="13.0sp" android:textColor="#ff888888" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="天前生成的子文件" />
+                        </LinearLayout>
+                        <CheckBox android:textSize="13.0sp" android:textColor="#ff888888" android:id="@id/checkBox_type_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/checkbox_y_xml" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_type_45" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textSize="13.0sp" android:textColor="#ff888888" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="4.只清理" />
+                            <TextView android:textSize="13.0sp" android:textColor="@color/btn_help_close_txt" android:gravity="center" android:id="@id/txt_type_45" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="大于" />
+                            <EditText android:textSize="12.0sp" android:textColor="#ff666666" android:gravity="center" android:id="@id/edit_type_45" android:background="@drawable/edit_gray_bg_search_setting" android:layout_width="58.0dip" android:layout_height="30.0dip" android:singleLine="true" android:maxLength="7" android:inputType="numberDecimal" />
+                            <TextView android:textSize="13.0sp" android:textColor="#ff888888" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MB的子文件" />
+                        </LinearLayout>
+                        <CheckBox android:textSize="13.0sp" android:textColor="#ff888888" android:id="@id/checkBox_type_45" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/checkbox_y_xml" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_type_67" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                            <TextView android:textSize="13.0sp" android:textColor="#ff888888" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="5.只清理文件名" />
+                            <TextView android:textSize="13.0sp" android:textColor="@color/btn_help_close_txt" android:gravity="center" android:id="@id/txt_type_67" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="包含" />
+                            <EditText android:textSize="12.0sp" android:textColor="#ff666666" android:gravity="center" android:id="@id/edit_type_67" android:background="@drawable/edit_gray_bg_search_setting" android:layout_width="58.0dip" android:layout_height="30.0dip" android:singleLine="true" android:maxLength="20" />
+                            <TextView android:textSize="13.0sp" android:textColor="#ff888888" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="的子文件" />
+                        </LinearLayout>
+                        <CheckBox android:textSize="13.0sp" android:textColor="#ff888888" android:id="@id/checkBox_type_67" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/checkbox_y_xml" />
+                    </LinearLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="#ffd94a4a" android:id="@id/txt_hint" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="注意：如果子文件太多，识别和清理的速度会比较慢" />
+                </LinearLayout>
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="保存" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

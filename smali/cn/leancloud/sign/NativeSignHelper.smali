@@ -1,0 +1,32 @@
+.class public Lcn/leancloud/sign/NativeSignHelper;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# direct methods
+.method static constructor <clinit>()V
+    .locals 1
+
+    const-string v0, "leancloud-core"
+
+    invoke-static {v0}, Ljava/lang/System;->loadLibrary(Ljava/lang/String;)V
+
+    return-void
+.end method
+
+.method public constructor <init>()V
+    .locals 0
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    return-void
+.end method
+
+.method public static native generateRequestAuth()Ljava/lang/String;
+.end method
+
+.method public static native initialize(Landroid/content/Context;)V
+.end method
+
+.method public static native version()Ljava/lang/String;
+.end method

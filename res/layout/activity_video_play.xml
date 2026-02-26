@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/black" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <xyz.doikki.videoplayer.player.VideoView android:id="@id/activity_video_player" android:layout_width="fill_parent" android:layout_height="fill_parent" />
+    <RelativeLayout android:id="@id/layout_top" android:background="#00ffffff" android:visibility="gone" style="@style/ActivityTopGeneral">
+        <ImageView android:id="@id/btn_back" style="@style/ActivityTopBackButton" />
+        <Button android:textColor="#ffffffff" android:id="@id/btn_alter" android:layout_height="fill_parent" android:text="打开文件" android:layout_alignParentRight="true" style="@style/ClickableTextView" />
+        <Button android:textColor="#ffffffff" android:id="@id/btn_save_as" android:padding="2.0dip" android:visibility="gone" android:layout_width="60.0dip" android:layout_height="fill_parent" android:text="另存" android:layout_toLeftOf="@id/btn_alter" style="@style/ClickableTextView" />
+        <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:ellipsize="end" android:id="@id/txtName" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="预览" android:maxLines="1" android:layout_toLeftOf="@id/btn_alter" android:layout_toRightOf="@id/btn_back" android:layout_centerVertical="true" />
+    </RelativeLayout>
+</RelativeLayout>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="40.0dip" android:layout_height="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/ic_file_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_file_bg" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <ImageView android:id="@id/ic_file_f" android:layout_width="wrap_content" android:layout_height="wrap_content" android:src="@drawable/ic_file_f_file" android:scaleType="fitEnd" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+    <TextView android:textSize="9.0sp" android:textStyle="bold" android:textColor="@color/white" android:id="@id/fileType" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentBottom="true" android:layout_centerHorizontal="true" />
+</RelativeLayout>

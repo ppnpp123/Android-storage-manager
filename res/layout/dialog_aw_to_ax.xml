@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/txt_title" android:text="重要提示" style="@style/HelpTXTTitle" />
+            <TextView android:id="@id/txt_info" android:text="本机当前的系统是安卓10（或以上），由于系统原因，【本机付费模式】在“刷机/恢复出厂设置”后会丢失付费信息（需要重新付费），所以建议您使用【帐号付费模式】。\n【帐号付费模式】是绑定微信帐号，不会丢失付费信息，换机也可以使用，只需微信授权登录即可。" android:textIsSelectable="true" style="@style/HelpTXT" />
+            <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/btn_cancel" android:text="继续本机付费" style="@style/BtnHelpClose" />
+                <Button android:textColor="#ffffffff" android:id="@id/btn_alter" android:background="@drawable/btn_green_oval" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_height="33.0dip" android:text="切换帐号付费" style="@style/BtnHelpClose" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

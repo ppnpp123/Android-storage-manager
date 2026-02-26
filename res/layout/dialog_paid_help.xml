@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingRight="15.0dip" android:paddingBottom="20.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:text="付费求助" style="@style/HelpTXTTitle" />
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="10.0dip">
+                    <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="注意！如果您刚刚已完成支付，而用户状态却依然显示为“未付费”。\n遇到此情况，请点击下面的查询订单按钮。\n(系统偶尔可能会延迟，可隔一段时间再查询)" />
+                    <Button android:textSize="12.0sp" android:textColor="#fff7f7f7" android:id="@id/btn_find" android:background="@drawable/btn_redbottom_oval_mainpause" android:layout_width="70.0dip" android:layout_height="30.0dip" android:layout_margin="15.0dip" android:text="查询订单" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_hint" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="查询成功，当前状态为：已付费" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <TextView android:textSize="12.0sp" android:textColor="#ff3babd9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="本查询仅限支付后未显示的用户使用！\n查询时，请保持网络通畅！\n如果一直查询不到。请联系作者解决！\n邮箱：KTLShu@163.com\n微信：SDKGJQL\nQQ：3283955033" />
+                <Button android:layout_gravity="right" android:id="@id/btn_alter" android:text="@string/txt_close" style="@style/BtnHelpClose" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,170 @@
+.class public LO000O0O0OO00OO0OOO0/O000O0O00OO0OO0OO0O;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field public O000O0O00OO0O0OOO0O:LO000O0O0OO0O0OO00OO/O000O0O00OO0O0OOOO0;
+
+
+# direct methods
+.method public constructor <init>(LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;)V
+    .locals 1
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, LO000O0O0OO0O0OO00OO/O000O0O00OO0O0OOOO0;
+
+    invoke-direct {v0, p1}, LO000O0O0OO0O0OO00OO/O000O0O00OO0O0OOOO0;-><init>(LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;)V
+
+    iput-object v0, p0, LO000O0O0OO00OO0OOO0/O000O0O00OO0OO0OO0O;->O000O0O00OO0O0OOO0O:LO000O0O0OO0O0OO00OO/O000O0O00OO0O0OOOO0;
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public O000O0O00OO0O0OOO0O(LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;)V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p1, LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;->O000O0O00OO0OO0O0OO:Z
+
+    iput-boolean v0, p1, LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;->O000O0O00OO0OO0OO0O:Z
+
+    invoke-static {}, LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOOO0;->O000O0O00OO0OO0OOO0()LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOOO0;
+
+    move-result-object v0
+
+    iget-boolean v0, v0, LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOOO0;->O000O0O00OO0O0OOO0O:Z
+
+    if-nez v0, :cond_2
+
+    invoke-static {}, LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOO0O;->O000O0O00OO0O0OOOO0()LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOO0O;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOO0O;->O000O0O00OO0OO0OO0O()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p1}, LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;->O000O0O00OOO0OOO0O0()I
+
+    move-result v0
+
+    const/4 v1, 0x3
+
+    if-ge v0, v1, :cond_2
+
+    invoke-static {}, Lcom/ktls/fileinfo/utils/O000O0O00OOO0OO0OO0;->O000O0O00OO0O0OOO0O()Lcom/ktls/fileinfo/utils/O000O0O00OOO0OO0OO0;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/ktls/fileinfo/utils/O000O0O00OOO0OO0OO0;->O000O0O00OO0O0OOOO0()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_2
+
+    invoke-static {}, LO000O0O0O0OOOO0O00O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0O0OOO0()LO000O0O0O0OOOO0O00O/O000O0O00OO0OO0OO0O;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LO000O0O0O0OOOO0O00O/O000O0O00OO0OO0OO0O;->O000O0O0O00OO0OOOO0()Z
+
+    move-result v0
+
+    const/4 v1, 0x1
+
+    if-nez v0, :cond_1
+
+    iput-boolean v1, p1, LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;->O000O0O00OO0OO0O0OO:Z
+
+    :cond_1
+    invoke-static {v1}, LO000O0O0O0OOOO0O00O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO00OO(I)LO000O0O0O0OOOO0O00O/O000O0O00OO0OO0OO0O;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LO000O0O0O0OOOO0O00O/O000O0O00OO0OO0OO0O;->O000O0O0O00OO0OOOO0()Z
+
+    move-result v0
+
+    if-nez v0, :cond_2
+
+    iput-boolean v1, p1, LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;->O000O0O00OO0OO0OO0O:Z
+
+    :cond_2
+    :goto_0
+    return-void
+.end method
+
+.method public O000O0O00OO0O0OOOO0(LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;)V
+    .locals 2
+
+    const/4 v0, 0x0
+
+    iput-boolean v0, p1, LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;->O000O0O00OO0OO0OO0O:Z
+
+    invoke-static {}, LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOOO0;->O000O0O00OO0OO0OOO0()LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOOO0;
+
+    move-result-object v0
+
+    iget-boolean v0, v0, LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOOO0;->O000O0O00OO0O0OOO0O:Z
+
+    if-nez v0, :cond_1
+
+    invoke-static {}, LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOO0O;->O000O0O00OO0O0OOOO0()LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOO0O;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LO000O0O0OO0OO0O0OO0/O000O0O00OO0O0OOO0O;->O000O0O00OO0OO0OO0O()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p1}, LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;->O000O0O00OOO0OOO0O0()I
+
+    move-result v0
+
+    const/4 v1, 0x3
+
+    if-ge v0, v1, :cond_1
+
+    invoke-static {}, Lcom/ktls/fileinfo/utils/O000O0O00OOO0OO0OO0;->O000O0O00OO0O0OOO0O()Lcom/ktls/fileinfo/utils/O000O0O00OOO0OO0OO0;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, Lcom/ktls/fileinfo/utils/O000O0O00OOO0OO0OO0;->O000O0O00OO0O0OOOO0()Z
+
+    move-result v0
+
+    if-eqz v0, :cond_1
+
+    const/4 v0, 0x1
+
+    invoke-static {v0}, LO000O0O0O0OOOO0O00O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO00OO(I)LO000O0O0O0OOOO0O00O/O000O0O00OO0OO0OO0O;
+
+    move-result-object v1
+
+    invoke-virtual {v1}, LO000O0O0O0OOOO0O00O/O000O0O00OO0OO0OO0O;->O000O0O0O00OO0OOOO0()Z
+
+    move-result v1
+
+    if-nez v1, :cond_1
+
+    iput-boolean v0, p1, LO000O0O0OO00OO0OOO0/O000O0O0OO0O0O0OO0O;->O000O0O00OO0OO0OO0O:Z
+
+    :cond_1
+    :goto_0
+    return-void
+.end method

@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_marginRight="10.0dip" android:text="一键另存" style="@style/HelpTXTTitle" />
+                    <TextView android:textColor="#aa333333" android:gravity="left|bottom" android:id="@id/btnCountInfo" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginLeft="0.0dip" android:layout_marginBottom="7.0dip" android:text="" android:layout_weight="1.0" style="@style/HelpTXT" />
+                    <TextView android:textSize="13.0sp" android:textStyle="normal" android:textColor="@color/btn_help_close_txt" android:id="@id/btnOneKeyMode" android:background="@drawable/btn_nobottom_gray_dialogtext" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginRight="20.0dip" android:text="一键模式" style="@style/HelpTXTTitle" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="15.0dip" android:layout_marginBottom="20.0dip">
+                    <Button android:textSize="12.0sp" android:textColor="#ff333333" android:id="@id/btnMove" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="移动到" />
+                    <Button android:textSize="12.0sp" android:textColor="#ff333333" android:id="@id/btnCopy" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="复制到" />
+                </LinearLayout>
+                <TextView android:textColor="#aa333333" android:layout_gravity="left|center" android:id="@id/btnTypeName" android:visibility="gone" android:layout_width="wrap_content" android:layout_marginTop="0.0dip" android:text="" style="@style/HelpTXT" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip">
+                    <TextView android:textSize="13.0sp" android:textColor="#ff333333" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginLeft="5.0dip" android:text="路径：" />
+                    <EditText android:textSize="11.0sp" android:textColor="#ff000000" android:gravity="center_vertical" android:id="@id/editPath" android:background="@null" android:layout_width="fill_parent" android:layout_height="fill_parent" android:hint="请输入完整的路径（要包含根目录路径）" android:layout_weight="1.0" />
+                    <ImageView android:id="@id/btn_folder" android:layout_width="28.0dip" android:layout_height="28.0dip" android:src="@drawable/folder_icon" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="left" android:orientation="horizontal" android:id="@id/btnHelp" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textColor="#aa333333" android:layout_width="wrap_content" android:layout_marginRight="5.0dip" android:text="快捷路径" style="@style/HelpTXT" />
+                    <View android:id="@id/btn_help_faq" android:background="@drawable/btn_help_faq_xml" android:layout_width="25.0dip" android:layout_height="25.0dip" android:contentDescription="帮助说明" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip">
+                    <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut1" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="默认" android:textAllCaps="false" />
+                    <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut2" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="图片" android:textAllCaps="false" />
+                    <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut3" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="视频" android:textAllCaps="false" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip">
+                    <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut4" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="音乐" android:textAllCaps="false" />
+                    <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut5" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="文档" android:textAllCaps="false" />
+                    <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut6" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="待删除" android:textAllCaps="false" />
+                </LinearLayout>
+                <TextView android:textSize="13.0sp" android:textColor="#ffe20000" android:layout_gravity="left" android:id="@id/txt_rename_fail_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="20.0dip" android:text=" " />
+                <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_cancel" android:text="@string/txt_dialog_cancle" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="另存" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

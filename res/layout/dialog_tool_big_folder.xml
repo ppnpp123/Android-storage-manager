@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" style="@style/HelpTXTTitle">
+                    <TextView android:id="@id/txt_title" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="wrap_content" android:layout_margin="0.0dip" android:text="大文件夹查找" style="@style/HelpTXTTitle" />
+                    <ProgressBar android:id="@id/progressBar" android:visibility="gone" android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginLeft="10.0dip" />
+                </LinearLayout>
+                <TextView android:id="@id/txt_info" android:visibility="gone" android:layout_marginBottom="0.0dip" android:text="" style="@style/HelpTXT" />
+                <TextView android:id="@id/txt_info1" android:layout_marginBottom="0.0dip" android:text="找出手机中占用比较大的文件夹，默认只查找占用了100MB以上的文件夹，您也可以根据需求自行设置。\n通过本功能您可以知道手机空间主要是被哪些文件夹占用了（不代表可以清理哦），您也可以通过本功能来查找特定大小的目录。" style="@style/HelpTXT" />
+                <TextView android:textColor="#ffff4500" android:id="@id/txt_info2" android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" android:text="照片、视频、音乐和游戏等目录一般都是大文件夹，一定要注意查看，不要误删了！！！" style="@style/HelpTXT" />
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="left" android:orientation="horizontal" android:id="@id/layout_1" android:paddingTop="5.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip">
+                    <CheckBox android:id="@id/checkBox_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/checkbox_y_xml" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff36a4fd" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="排除多余层级" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/layout_edit" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="20.0dip">
+                    <TextView android:layout_width="wrap_content" android:layout_margin="0.0dip" android:text="大小：" style="@style/HelpTXT" />
+                    <EditText android:textSize="12.0sp" android:textColor="#ff000000" android:gravity="left" android:id="@id/edit1" android:layout_width="100.0dip" android:layout_height="wrap_content" android:hint="默认最小100" android:maxLength="10" android:inputType="numberDecimal" />
+                    <TextView android:layout_width="wrap_content" android:layout_margin="0.0dip" android:text="-" style="@style/HelpTXT" />
+                    <EditText android:textSize="12.0sp" android:textColor="#ff000000" android:gravity="left" android:id="@id/edit2" android:layout_width="100.0dip" android:layout_height="wrap_content" android:hint="默认无上限" android:maxLength="10" android:inputType="numberDecimal" />
+                    <TextView android:layout_width="wrap_content" android:layout_margin="0.0dip" android:text="MB" style="@style/HelpTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_stop" android:visibility="gone" android:text="停止查找" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="开始查找" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

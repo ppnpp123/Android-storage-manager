@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/layout_main" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:background="@drawable/dialog_box_bubble_backgound" android:padding="30.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="20.0dip">
+        <LinearLayout android:orientation="vertical" android:id="@id/layout_top" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:gravity="center" android:id="@id/fileIcon" android:background="@drawable/folder_icon" android:layout_width="47.0dip" android:layout_height="47.0dip" android:layout_marginLeft="3.0dip">
+                <include android:id="@id/fileIcon_type" layout="@layout/file_icon_layout" />
+                <ImageView android:id="@id/ic_video_hint" android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/ic_video_hint" android:scaleType="centerInside" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/layout_ct" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_toLeftOf="@id/checkBox" android:layout_alignParentLeft="true">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff000000" android:id="@id/fileName" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="名称：" />
+                    <TextView android:textSize="12.0sp" android:textColor="#fffb9b20" android:id="@id/fileSize" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="大小：200MB" />
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="12.0sp" android:textColor="#ff74787c" android:gravity="left" android:id="@id/filePath" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="路径：/sdcard/ad/" android:layout_weight="1.0" />
+                    </LinearLayout>
+                    <TextView android:textSize="12.0sp" android:textColor="#ff007ccb" android:id="@id/fileLastModified" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="时间：2016/09/25 12:18:09" android:layout_weight="1.0" />
+                </LinearLayout>
+            </LinearLayout>
+            <TextView android:textSize="12.0sp" android:textColor="#ff74787c" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip" android:text="以此文件为参照，勾选条件相似的文件：" />
+            <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:textSize="14.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_1" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" android:text="文件时间相近" />
+                    <Button android:textSize="14.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_2" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" android:text="文件大小相似" />
+                    <Button android:textSize="14.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_4" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" android:text="文件后缀一致" />
+                    <Button android:textSize="14.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_3" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" android:text="在同一个目录" />
+                    <Button android:textSize="14.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_10" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" android:text="文件备注一致" />
+                    <Button android:textSize="14.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_9" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" android:text="文件来源一致" />
+                </LinearLayout>
+            </ScrollView>
+        </LinearLayout>
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_hide" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_centerInParent="true">
+            <TextView android:textSize="12.0sp" android:textColor="#ff74787c" android:gravity="left" android:id="@id/txtInfo" android:layout_width="wrap_content" android:layout_height="45.0dip" android:layout_marginTop="20.0dip" android:text="文件生成时间：15：05：41" />
+            <Button android:textSize="11.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_5" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" android:text="15点期间生成的文件" />
+            <Button android:textSize="11.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_6" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" android:text="连续生成的文件(5分钟内)" />
+            <Button android:textSize="11.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_7" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" />
+            <Button android:textSize="11.0sp" android:textColor="#ff74787c" android:id="@id/btnSelect_8" android:background="@drawable/btn_whitebottom" android:padding="5.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="45.0dip" android:layout_marginTop="10.0dip" />
+        </LinearLayout>
+    </RelativeLayout>
+    <TextView android:layout_width="750.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

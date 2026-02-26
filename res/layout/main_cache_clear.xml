@@ -1,0 +1,162 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/file_list_generalize_background" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/layout_Top_StatusBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="1.0px" />
+    <RelativeLayout android:orientation="horizontal" android:id="@id/layout_home_top" style="@style/ActivityTopGeneral">
+        <ImageView android:id="@id/btn_back" android:layout_width="60.0dip" style="@style/ActivityTopBackButton" />
+        <TextView android:textSize="15.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="缓存垃圾" android:layout_toRightOf="@id/btn_back" android:layout_centerVertical="true" />
+        <Button android:id="@id/btnHelp" android:layout_width="55.0dip" android:text="帮助" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/ClickableTextView" />
+    </RelativeLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/layout_home_2" android:background="@color/main_theme_color" android:layout_width="fill_parent" android:layout_height="105.0dip">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="80.0dip">
+            <TextView android:textSize="40.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_count_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="24.25" android:layout_centerInParent="true" />
+            <LinearLayout android:gravity="left" android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dip">
+                <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="left" android:id="@id/txt_count_size_type" android:layout_width="wrap_content" android:layout_height="20.0dip" android:text="MB" />
+                <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="left" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="可以清理" />
+            </LinearLayout>
+        </LinearLayout>
+        <LinearLayout android:background="@drawable/bg_main_fileinfo_1" android:layout_width="fill_parent" android:layout_height="25.0dip">
+            <TextView android:textSize="12.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_checked_count_size_top" android:background="#10ffffff" android:layout_width="fill_parent" android:layout_height="25.0dip" android:text="已选择：42.43MB" />
+        </LinearLayout>
+    </LinearLayout>
+    <ScrollView android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginTop="8.0dip">
+            <RelativeLayout android:id="@id/btn_app_cache" android:background="@drawable/btn_cache_main_item_xml" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="60.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip">
+                <TextView android:textSize="18.0sp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="缓存垃圾" android:layout_centerInParent="true" />
+            </RelativeLayout>
+            <LinearLayout android:id="@id/layout_sys_cache_R" android:background="@drawable/bg_cache_clear_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_sys_cache_R" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_sys_cache_R" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_sys" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_sys_cache_R" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="软件缓存" />
+                        <TextView android:textSize="10.0sp" android:textStyle="italic" android:textColor="#ff666666" android:id="@id/txt_sysInfo_R" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="点我开始授权清理" />
+                    </LinearLayout>
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_sys_cache" android:background="@drawable/bg_cache_clear_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_sys_cache" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_sys_cache" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_sys" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_sys_cache" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_sys" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:id="@id/txt_sysInfo" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_sys_info" />
+                    </LinearLayout>
+                    <CheckBox android:gravity="center" android:id="@id/checkBox_sys" android:layout_width="45.0dip" android:layout_height="60.0dip" android:layout_marginLeft="5.0dip" android:checked="true" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff666666" android:id="@id/txt_sys_cache_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0B" android:layout_toLeftOf="@id/checkBox_sys" android:layout_centerVertical="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_sys_cache_count" android:background="@drawable/img_cache_main_point" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="5.0dip" android:text="0" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_sys_cache_root" android:background="@drawable/bg_cache_clear_2" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_sys_cache_root" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_sys_cache_root" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_sys_root" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_sys_cache_root" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_sys_root" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:id="@id/txt_sysInfo_root" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_sys_info_root" />
+                    </LinearLayout>
+                    <CheckBox android:gravity="center" android:id="@id/checkBox_sys_root" android:layout_width="45.0dip" android:layout_height="60.0dip" android:layout_marginLeft="5.0dip" android:checked="false" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff666666" android:id="@id/txt_sys_cache_size_root" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0B" android:layout_toLeftOf="@id/checkBox_sys_root" android:layout_centerVertical="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_sys_cache_count_root" android:background="@drawable/img_cache_main_point" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="5.0dip" android:text="0" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_wx_cache" android:background="@drawable/bg_cache_clear_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_wx_cache" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_wx_cache" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_wx" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_wx_cache" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_wx" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_wx_info" />
+                    </LinearLayout>
+                    <CheckBox android:gravity="center" android:id="@id/checkBox_wx" android:layout_width="45.0dip" android:layout_height="60.0dip" android:layout_marginLeft="5.0dip" android:checked="true" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff666666" android:id="@id/txt_wx_cache_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0B" android:layout_toLeftOf="@id/checkBox_wx" android:layout_centerVertical="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_wx_cache_count" android:background="@drawable/img_cache_main_point" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="5.0dip" android:text="0" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_qq_cache" android:background="@drawable/bg_cache_clear_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_qq_cache" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_qq_cache" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_qq" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_qq_cache" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_qq" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_qq_info" />
+                    </LinearLayout>
+                    <CheckBox android:gravity="center" android:id="@id/checkBox_qq" android:layout_width="45.0dip" android:layout_height="60.0dip" android:layout_marginLeft="5.0dip" android:checked="true" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff666666" android:id="@id/txt_qq_cache_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0B" android:layout_toLeftOf="@id/checkBox_qq" android:layout_centerVertical="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_qq_cache_count" android:background="@drawable/img_cache_main_point" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="5.0dip" android:text="0" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_wb_cache" android:background="@drawable/bg_cache_clear_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_wb_cache" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_wb_cache" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_wb" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_wb_cache" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_wb" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_cache_clear_wb_info" />
+                    </LinearLayout>
+                    <CheckBox android:gravity="center" android:id="@id/checkBox_wb" android:layout_width="45.0dip" android:layout_height="60.0dip" android:layout_marginLeft="5.0dip" android:checked="true" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/txt_wb_cache_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0B" android:layout_toLeftOf="@id/checkBox_wb" android:layout_centerVertical="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_wb_cache_count" android:background="@drawable/img_cache_main_point" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="5.0dip" android:text="0" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_other_app_cache" android:background="@drawable/bg_cache_clear_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_other_app_cache" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_other_app_cache" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_other" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_other_app_cache" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="其他软件清理" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="可以清理(不影响使用)" />
+                    </LinearLayout>
+                    <CheckBox android:gravity="center" android:id="@id/checkBox_other_app_cache" android:layout_width="45.0dip" android:layout_height="60.0dip" android:layout_marginLeft="5.0dip" android:checked="true" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/txt_other_app_cache_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0B" android:layout_toLeftOf="@id/checkBox_other_app_cache" android:layout_centerVertical="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_other_app_cache_count" android:background="@drawable/img_cache_main_point" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="5.0dip" android:text="0" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_thumbnail" android:background="@drawable/bg_cache_clear_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_thumbnail" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_thumbnail" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_thumbnail" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_thumbnail" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="缩略图缓存" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="可以清理(一般系统会自动生成)" />
+                    </LinearLayout>
+                    <CheckBox android:gravity="center" android:id="@id/checkBox_thumbnail" android:layout_width="45.0dip" android:layout_height="60.0dip" android:layout_marginLeft="5.0dip" android:checked="true" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff666666" android:id="@id/txt_thumbnail_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0B" android:layout_toLeftOf="@id/checkBox_thumbnail" android:layout_centerVertical="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_thumbnail_count" android:background="@drawable/img_cache_main_point" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="5.0dip" android:text="0" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_log" android:background="@drawable/bg_cache_clear_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_log" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_log" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_log" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_log" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="碎片文件" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="可以清理(一般并无用处)" />
+                    </LinearLayout>
+                    <CheckBox android:gravity="center" android:id="@id/checkBox_log" android:layout_width="45.0dip" android:layout_height="60.0dip" android:layout_marginLeft="5.0dip" android:checked="true" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff666666" android:id="@id/txt_log_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0B" android:layout_toLeftOf="@id/checkBox_log" android:layout_centerVertical="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_log_count" android:background="@drawable/img_cache_main_point" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="5.0dip" android:text="0" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+            <LinearLayout android:id="@id/layout_tmp" android:background="@drawable/bg_cache_clear_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:layout_marginBottom="8.0dip">
+                <RelativeLayout android:id="@id/btn_tmp" android:background="@drawable/btn_cache_main_item_xml" android:layout_width="fill_parent" android:layout_height="60.0dip">
+                    <ImageView android:id="@id/img_tmp" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="10.0dip" android:src="@drawable/img_cache_tmp" android:layout_alignParentLeft="true" android:layout_centerVertical="true" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_toRightOf="@id/img_tmp" android:layout_centerVertical="true">
+                        <TextView android:textSize="15.0sp" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="临时文件" />
+                        <TextView android:textSize="10.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="可选清理（如有下载未完成的文件，需谨慎）" />
+                    </LinearLayout>
+                    <CheckBox android:gravity="center" android:id="@id/checkBox_tmp" android:layout_width="45.0dip" android:layout_height="60.0dip" android:layout_marginLeft="5.0dip" android:checked="true" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff666666" android:id="@id/txt_tmp_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="0B" android:layout_toLeftOf="@id/checkBox_tmp" android:layout_centerVertical="true" />
+                    <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_tmp_count" android:background="@drawable/img_cache_main_point" android:visibility="gone" android:layout_width="21.0dip" android:layout_height="21.0dip" android:layout_margin="5.0dip" android:text="0" />
+                    <ImageView android:layout_width="10.0dip" android:layout_height="10.0dip" android:layout_margin="4.0dip" android:src="@drawable/img_cache_main_triangle" android:layout_alignParentRight="true" android:layout_alignParentBottom="true" />
+                </RelativeLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <LinearLayout android:id="@id/layout_bottom" android:layout_width="fill_parent" android:layout_height="42.0dip" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_clear" android:background="@drawable/btn_blue_oval" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <TextView android:textSize="17.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="清理" />
+            <TextView android:textSize="13.0sp" android:textColor="#ffffffff" android:id="@id/txt_checked_cache_size" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,629 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="App_Toast_2">本机已付费！如有问题，请联系作者！</string>
+    <string name="BmCode_3">兑换码</string>
+    <string name="BmCode_4">兑换</string>
+    <string name="BmCode_5">多次兑换</string>
+    <string name="DialogKH_101">严重警告</string>
+    <string name="DialogKH_102">作者对破解者深恶痛绝，软件设有保护程序，如您继续破解，触发保护程序，可能会导致严重后果，在此之前会记录您的信息，作为控告您的证据！（破解软件层出不穷，导致国内的自主软件没有丝毫安全感，国内软件生态又怎能进步）</string>
+    <string name="FAQDialog_1">联系作者后，按作者提示使用...</string>
+    <string name="FAQDialog_11">如有问题，请联系作者！</string>
+    <string name="FAQDialog_2">已复制到剪贴板！</string>
+    <string name="N_NCalendar_calendar_background_illegal">折叠日历不能使用此方法</string>
+    <string name="N_NCalendar_child_num">NCalendar中的有且只能有一个直接子view</string>
+    <string name="N_NCalendar_set_calendar_background_illegal">折叠日历请调用setMonthCalendarBackground()和setWeekCalendarBackground()</string>
+    <string name="N_calendarState_illegal">不允许直接设置成CalendarState.MONTH_STRETCH，可以设置成CalendarState.WEEK或者CalendarState.MONTH</string>
+    <string name="N_date_format_illegal">需要 yyyy-MM-dd 格式的日期</string>
+    <string name="N_date_format_jump">jumpDate的参数需要正确的年月日数据</string>
+    <string name="N_disabledString">日期超出许可范围</string>
+    <string name="N_end_after_20991231">endDate必须在2099-12-31之前</string>
+    <string name="N_factual_scroll_view">factual_scroll_view</string>
+    <string name="N_holidayText">休</string>
+    <string name="N_initialize_date_illegal">日期区间必须包含初始化日期</string>
+    <string name="N_set_checked_dates_count_illegal">设置的日期数量和MultipleCountModel冲突</string>
+    <string name="N_set_checked_dates_illegal">只能多选模式下才能使用此方法</string>
+    <string name="N_start_after_end">startDate必须在endDate之前</string>
+    <string name="N_start_before_19010101">startDate必须在1901-01-01之后</string>
+    <string name="N_stretch_month_height">日历拉伸之后的高度必须大于正常高度，日历默认的正常高度为300dp</string>
+    <string name="N_workdayText">班</string>
+    <string name="PaidHelpFAQDialog_10">兑换成功，已升级状态！</string>
+    <string name="PaidHelpFAQDialog_12">兑换失败啦</string>
+    <string name="PaidHelpFAQDialog_13">本版本无法兑换，请把软件升级到最新版再进行兑换</string>
+    <string name="PaidHelpFAQDialog_14">兑换成功，本次可完整体验所有功能！</string>
+    <string name="PaidHelpFAQDialog_15">您多次兑换失败，请联系作者解决！</string>
+    <string name="PaidHelpFAQDialog_3">您已是付费状态，不用再兑换哟</string>
+    <string name="PaidHelpFAQDialog_4">请输入兑换码</string>
+    <string name="PaidHelpFAQDialog_6">兑换失败，如有问题请联系作者！</string>
+    <string name="PaidHelpFAQDialog_7">啊~服务器开小差了，重新兑换一下试试！</string>
+    <string name="PaidHelpFAQDialog_8">兑换失败了，可能是服务器网络问题，可以联系作者解决！</string>
+    <string name="PaidHelpFAQDialog_9">兑换失败啦，可能是服务器网络问题，建议在每天17点前进行兑换！</string>
+    <string name="PaidQuery_1">正在查询...</string>
+    <string name="PaidQuery_2">暂未查询到您的付费记录，隔一段时间后再试试，或联系作者</string>
+    <string name="PaidQuery_3">查询成功，当前状态为：已付费</string>
+    <string name="PaidQuery_4">暂未查询到您的付费记录，隔一段时间后再试试</string>
+    <string name="PaidQuery_5">查询失败</string>
+    <string name="a">123456</string>
+    <string name="abc_action_bar_home_description">Navigate home</string>
+    <string name="abc_action_bar_up_description">Navigate up</string>
+    <string name="abc_action_menu_overflow_description">More options</string>
+    <string name="abc_action_mode_done">Done</string>
+    <string name="abc_activity_chooser_view_see_all">See all</string>
+    <string name="abc_activitychooserview_choose_application">Choose an app</string>
+    <string name="abc_capital_off">OFF</string>
+    <string name="abc_capital_on">ON</string>
+    <string name="abc_menu_alt_shortcut_label">Alt+</string>
+    <string name="abc_menu_ctrl_shortcut_label">Ctrl+</string>
+    <string name="abc_menu_delete_shortcut_label">delete</string>
+    <string name="abc_menu_enter_shortcut_label">enter</string>
+    <string name="abc_menu_function_shortcut_label">Function+</string>
+    <string name="abc_menu_meta_shortcut_label">Meta+</string>
+    <string name="abc_menu_shift_shortcut_label">Shift+</string>
+    <string name="abc_menu_space_shortcut_label">space</string>
+    <string name="abc_menu_sym_shortcut_label">Sym+</string>
+    <string name="abc_prepend_shortcut_label">Menu+</string>
+    <string name="abc_search_hint">Search…</string>
+    <string name="abc_searchview_description_clear">Clear query</string>
+    <string name="abc_searchview_description_query">Search query</string>
+    <string name="abc_searchview_description_search">Search</string>
+    <string name="abc_searchview_description_submit">Submit query</string>
+    <string name="abc_searchview_description_voice">Voice search</string>
+    <string name="abc_shareactionprovider_share_with">Share with</string>
+    <string name="abc_shareactionprovider_share_with_application">Share with %s</string>
+    <string name="abc_toolbar_collapse_description">Collapse</string>
+    <string name="app_name">存储空间清理</string>
+    <string name="appbar_scrolling_view_behavior">com.google.android.material.appbar.AppBarLayout$ScrollingViewBehavior</string>
+    <string name="b">1234567</string>
+    <string name="bottom_sheet_behavior">com.google.android.material.bottomsheet.BottomSheetBehavior</string>
+    <string name="bottomsheet_action_expand_halfway">Expand halfway</string>
+    <string name="btn_check_all">全选</string>
+    <string name="btn_exit">退出</string>
+    <string name="btn_help">帮助</string>
+    <string name="btn_history">清理历史</string>
+    <string name="btn_not_check">反选</string>
+    <string name="btn_open_folder">存储详情</string>
+    <string name="btn_setting">设置</string>
+    <string name="btn_sort">排序</string>
+    <string name="btn_tool">工具</string>
+    <string name="btn_wait">暂停</string>
+    <string name="c">12345678</string>
+    <string name="character_counter_content_description">Characters entered %1$d of %2$d</string>
+    <string name="character_counter_overflowed_content_description">Character limit exceeded %1$d of %2$d</string>
+    <string name="character_counter_pattern">%1$d/%2$d</string>
+    <string name="chip_text">Chip text</string>
+    <string name="clear">清理</string>
+    <string name="clear_text_end_icon_content_description">Clear text</string>
+    <string name="d">123456789</string>
+    <string name="dkplayer_continue_play">继续播放</string>
+    <string name="dkplayer_error_message">出了点小问题，请稍后重试</string>
+    <string name="dkplayer_lock_tip">请先解锁屏幕！</string>
+    <string name="dkplayer_locked">已锁定</string>
+    <string name="dkplayer_replay">重新播放</string>
+    <string name="dkplayer_retry">重 试</string>
+    <string name="dkplayer_unlocked">已解锁</string>
+    <string name="dkplayer_wifi_tip">您正在使用移动网络，继续播放将消耗流量</string>
+    <string name="e">0123456</string>
+    <string name="error_icon_content_description">Error</string>
+    <string name="exposed_dropdown_menu_content_description">Show dropdown menu</string>
+    <string name="f">01234567</string>
+    <string name="fab_transformation_scrim_behavior">com.google.android.material.transformation.FabTransformationScrimBehavior</string>
+    <string name="fab_transformation_sheet_behavior">com.google.android.material.transformation.FabTransformationSheetBehavior</string>
+    <string name="help01">"关于：
+ \u0009存储空间清理
+ \u0009版本：4.16.2
+ \u0009作者Email：KTLShu@163.com
+
+"</string>
+    <string name="help1">"关于：
+ \u0009存储空间清理
+ \u0009版本：4.16.2
+ \u0009作者：枯藤老树
+ \u0009Email：KTLShu@163.com
+ \u0009作者语：软件是作者辛勤之作，如若喜欢，希望可以去下载的市场中评论和推荐以支持作者！以后本软件都不再使用广告，如果觉得好用，还望大家可以付费使用，作者也需要养家糊口。后续版本将会开发更多实用功能，敬请期待！
+
+"</string>
+    <string name="help10">"\u0009\u0009建议在(存储文件分析)中，把重要的文件夹备注为【不要清理】，在清理时会保护该文件夹下的文件，并可设置排除对此类备注的扫描。
+
+ \u0009\u0009注意：仅“不要清理”的备注标签受到保护，其他的备注仅供备注提示作用。
+
+ \u0009\u0009【可以清理】：以绿色文字显示；
+ \u0009\u0009【不要清理】：以红色文字显示；
+ \u0009\u0009【个人文件】【软件数据】【自定义】：以蓝色文字显示；
+ \u0009\u0009在(存储文件分析)页面，若某文件夹的右上角有圆点，则表示该文件夹下有备注文件；
+"</string>
+    <string name="help11">"\u0009\u0009重复文件是指：在手机的存储文件中，通过校验文件的大小和MD5，所查找到完全相同的文件。
+ \u0009\u0009删除时不可盲目，需谨慎。
+
+ \u0009\u0009智能保留：不勾选备注为“不要清理”、“个人文件”和自定义备注的文件，并优先保留最新的文件。
+
+ \u0009\u0009遇到要保留的重要文件，建议备注为“不要清理”的标签，来保护该文件。
+"</string>
+    <string name="help12">"\u0009\u0009最新文件：
+ \u0009\u0009指的是存储文件中最新产生或修改的文件。
+ \u0009\u0009按不同的日期对文件进行了分类，您可以查看每天都产生了哪些文件。
+
+ \u0009\u0009(注意：谨防误删！ 因为文件也包括了您最新拍摄的照片，保存的视频、音乐，在微信等聊天工具中的语音、图片等。)
+ 【重要文件备注为“不要清理”，可以受到保护喔】
+"</string>
+    <string name="help13">"\u0009\u0009最旧文件：
+ \u0009\u0009指的是存储文件中最早产生或修改的文件。
+ \u0009\u0009按不同的日期对文件进行了分类，您可以查看这部手机最早都产生了哪些文件。
+
+ \u0009\u0009(注意：谨防误删！ 因为文件也包括了您最早时拍摄的照片，保存的视频、音乐，在微信等聊天工具中的语音、图片等。)
+ 【重要文件备注为“不要清理”，可以受到保护喔】
+"</string>
+    <string name="help14">"\u0009\u0009当前页面是扫描出了软件和系统运行时产生的碎片垃圾，不涉及重要数据，可放心清理。
+"</string>
+    <string name="help15">"\u0009\u0009新功能暂时仅供付费用户使用哟。
+
+ \u0009\u0009本功能可通过名称关键字设定的规则来找出缓存目录。
+ \u0009\u0009您可以自定义规则，查找不同类型的目录，比如找出日志目录(log)、临时文件目录(temp)等。（在关键字前后加#即可精确匹配，比如#temp#，那么只有名称与temp一致的才会扫描出来。不加#则是模糊匹配。）
+ \u0009\u0009注意：疑似缓存扫描出的目录，并不能完全确认为缓存垃圾，最好检查一遍再进行清理。（比如聊天图片的缓存，也可能被扫描到。）
+
+ \u0009\u0009重要提示：本功能仅保护自身目录备注为“不要清理”或上级有两个目录备注为“不要清理”的文件。在清理前，注意将重要文件备注为“不要清理”，以防手滑误删，谨记！"</string>
+    <string name="help2">"\u0009每个功能中都有相关的帮助说明，建议使用每个功能前打开帮助阅读。功能简介如下：
+
+ \u00091.存储文件分析：此功能是浏览您存储空间中所有的文件（不包含系统文件），清理时需谨慎，以免误删个人文件！
+ \u00092.缓存垃圾：均是软件应用产生的缓存垃圾，无任何数据，可放心清理！
+ \u00093.空文件(夹)：扫描出的空文件(夹)，都是无用处，可放心清理的！
+ \u00094.安装包：扫描出的app安装包，如果不再安装了，也可放心清理！
+ \u00095.大文件：扫描出所有大于10MB的文件（可设置大小），清理时需谨慎，避免个人文件、地图数据、游戏数据等被删除！
+ \u00096.重复文件：在手机的存储文件中，通过校验文件的大小和MD5，所查找到完全相同的文件。
+ \u00097.疑似缓存：根据文件名匹配，找出可能是缓存的文件夹。
+ \u00098.文件粉碎：用于彻底删除私密文件，防止被还原恢复（可到工具箱中查看使用方法）。
+
+ （注意：设置文件的备注标签为“不要清理”，清理时会保护该文件）
+
+
+
+"</string>
+    <string name="help3">"存储文件分析：
+ \u0009\u0009此功能是浏览您存储空间中所有的文件（不包含系统文件），清理时需谨慎，以免误删照片等个人文件！
+
+ \u0009\u00091.体积的计算：默认自动计算每个文件夹的体积大小，分析出存储空间占用情况，清理时就可以定位那些占空间的文件夹；
+
+ \u0009\u00092.本次读取耗时：主要是此次读取计算文件夹体积时所耗费的秒数，可以反映耗时越多的文件夹对系统速度影响也越大，可酌情考虑清理文件夹或移至其它设备中，以加快手机速度。注：每次耗时有可能相差很大，这与CPU、SD卡当前状态有关，【刷新】则重新计算体积与耗时；
+
+ \u0009\u00093.含有文件：在计算体积时，同时计算出文件夹下的所有子文件个数；过多的子文件对系统影响也较大，定期清理有助提高手机速度；
+
+ \u0009\u00094.定清：定期清理功能，提供了提醒清理、自动清理两种模式，可设置1~60天的清理周期，即每隔X天清理一次。软件需自动启动，若不能正常使用，请检查应用的自动启动权限是否被关闭。
+
+ \u0009\u00095.超级搜索器：提供了文件的高级搜索功能；
+
+ 强烈建议：对文件进行备注，一次备注，下次清理更顺畅。如果对某个文件夹不了解，可使用联网查询功能（勾选文件-联网查询）；
+
+"</string>
+    <string name="help5">"空文件(夹)：
+ \u0009\u0009当前扫描出的都是空文件夹或空白文件，空文件夹中没有任何内容，可放心清理。空白文件，也是不含数据的，如果有特殊使用的话，可在软件设置中取消“找出空白文件”。
+ \u0009\u0009(许多软件也有强迫症，空文件(夹)一清理，软件马上又创建了，所以记得经常清理哟^_^)
+"</string>
+    <string name="help6">"安装包：
+ \u0009\u0009当前扫描出的是下载的app安装包，如果不需要再安装了，也可放心清理！
+ \u0009\u0009（许多软件会自动下载安装包，所以需要经常清理哟^_^）
+"</string>
+    <string name="help7">"大文件：
+ \u0009\u0009当前扫描出的是所有大于10MB的文件（可设置大小），需要辨别后再谨慎清理，避免个人文件、地图数据、游戏数据等被删除！
+"</string>
+    <string name="help8">"缓存垃圾：
+ \u0009\u0009当前页面是扫描出了软件和系统运行时产生的缓存垃圾，不涉及重要数据，可放心清理。
+"</string>
+    <string name="help9">"
+ \u0009备注为“不要清理”的文件，清理时会保护该备注标签。以下为注意事项：
+
+ \u00091、只有文件备注为“不要清理”时受到保护，其他备注标签在清理时不受到保护，能进行删除；
+ \u0009\u0009\u00091.1、在【存储文件分析】页面：若文件夹右上角显示红色圆点，说明该文件夹内有备注标签为“不要清理”的文件，该文件夹不能直接删除，需移除“不要清理”标签后方可删除；
+ \u0009\u0009\u00091.2、在【存储文件分析】页面顶部显示“备注：不要清理”，是该文件夹某上级目录备注为“不要清理”。注意：这种情况可以勾选删除子文件；
+ \u0009\u0009\u00091.3、若文件夹显示“(上级目录)备注：不要清理”，说明该文件不能直接删除，需进入文件夹手动勾选子文件删除；
+"</string>
+    <string name="help_search">"\u00091.搜索目标：可以选择以文件或文件夹为搜索目标；
+
+ \u00092.当前搜索目录：将以此路径的文件夹做为搜索目录；
+
+ \u00093.【搜索条件】按文件名搜索：如勾选了此搜索条件，则在搜索过程中，会对文件名进行匹配；
+
+ \u00094.【搜索条件】高级筛选：如勾选了此搜索条件，则在搜索过程中，会对文件进行高级匹配；
+ \u0009\u0009[4.1] 过滤指定文件夹：设置后不会对过滤文件夹进行搜索；
+ \u0009\u0009[4.2] 匹配文件的扩展名：可搜索特定扩展名的文件，如填入.TXT，则搜索时只匹配扩展名为TXT的文件，可输入多个扩展名；若在首个扩展名前加入“@”，如“@.TXT.APK.MP3”,则进入排除模式（即可扫描非TXT,APK,MP3的文件）；不填入则不限制。大小写不限。
+ \u0009\u0009[4.3] 文件大小要求：左边输入框为下限，右边输入框为上限；如下限设为0.5，上限设为1，则搜索时只匹配出大小为0.5MB至1MB的文件；
+ \u0009\u0009[4.4] 指定文件夹内含有的文件个数：左边输入框为下限，右边输入框为上限；如下限设为5，上限设为10，则搜索时只匹配出内含5至10文件数的文件夹；
+ \u0009\u0009[4.5] 文件创建(修改)的日期限制，可以输入指定范围的日期进行筛选。例如：20170101-20170102（把时间范围限定在这两天中）
+"</string>
+    <string name="hide_bottom_view_on_scroll_behavior">com.google.android.material.behavior.HideBottomViewOnScrollBehavior</string>
+    <string name="icon_content_description">Dialog Icon</string>
+    <string name="item_view_role_description">Tab</string>
+    <string name="material_clock_display_divider">:</string>
+    <string name="material_clock_toggle_content_description">Select AM or PM</string>
+    <string name="material_hour_selection">Select hour</string>
+    <string name="material_hour_suffix">"%1$s o'clock"</string>
+    <string name="material_minute_selection">Select minutes</string>
+    <string name="material_minute_suffix">%1$s minutes</string>
+    <string name="material_motion_easing_accelerated">cubic-bezier(0.4, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_decelerated">cubic-bezier(0.0, 0.0, 0.2, 1.0)</string>
+    <string name="material_motion_easing_emphasized">path(M 0,0 C 0.05, 0, 0.133333, 0.06, 0.166666, 0.4 C 0.208333, 0.82, 0.25, 1, 1, 1)</string>
+    <string name="material_motion_easing_linear">cubic-bezier(0.0, 0.0, 1.0, 1.0)</string>
+    <string name="material_motion_easing_standard">cubic-bezier(0.4, 0.0, 0.2, 1.0)</string>
+    <string name="material_slider_range_end">Range end,</string>
+    <string name="material_slider_range_start">Range start,</string>
+    <string name="material_timepicker_am">AM</string>
+    <string name="material_timepicker_clock_mode_description">Switch to clock mode for the time input.</string>
+    <string name="material_timepicker_hour">Hour</string>
+    <string name="material_timepicker_minute">Minute</string>
+    <string name="material_timepicker_pm">PM</string>
+    <string name="material_timepicker_select_time">Select time</string>
+    <string name="material_timepicker_text_input_mode_description">Switch to text input mode for the time input.</string>
+    <string name="mtrl_badge_numberless_content_description">New notification</string>
+    <string name="mtrl_chip_close_icon_content_description">Remove %1$s</string>
+    <string name="mtrl_exceed_max_badge_number_content_description">More than %1$d new notifications</string>
+    <string name="mtrl_exceed_max_badge_number_suffix">%1$d%2$s</string>
+    <string name="mtrl_picker_a11y_next_month">Change to next month</string>
+    <string name="mtrl_picker_a11y_prev_month">Change to previous month</string>
+    <string name="mtrl_picker_announce_current_selection">Current selection: %1$s</string>
+    <string name="mtrl_picker_cancel">@android:string/cancel</string>
+    <string name="mtrl_picker_confirm">@android:string/ok</string>
+    <string name="mtrl_picker_date_header_selected">%1$s</string>
+    <string name="mtrl_picker_date_header_title">Select Date</string>
+    <string name="mtrl_picker_date_header_unselected">Selected date</string>
+    <string name="mtrl_picker_day_of_week_column_header">Column of days: %1$s</string>
+    <string name="mtrl_picker_invalid_format">Invalid format.</string>
+    <string name="mtrl_picker_invalid_format_example">Example: %1$s</string>
+    <string name="mtrl_picker_invalid_format_use">Use: %1$s</string>
+    <string name="mtrl_picker_invalid_range">Invalid range.</string>
+    <string name="mtrl_picker_navigate_to_year_description">Navigate to year %1$s</string>
+    <string name="mtrl_picker_out_of_range">Out of range: %1$s</string>
+    <string name="mtrl_picker_range_header_only_end_selected">Start date – %1$s</string>
+    <string name="mtrl_picker_range_header_only_start_selected">%1$s – End date</string>
+    <string name="mtrl_picker_range_header_selected">%1$s – %2$s</string>
+    <string name="mtrl_picker_range_header_title">Select Range</string>
+    <string name="mtrl_picker_range_header_unselected">Start date – End date</string>
+    <string name="mtrl_picker_save">Save</string>
+    <string name="mtrl_picker_text_input_date_hint">Date</string>
+    <string name="mtrl_picker_text_input_date_range_end_hint">End date</string>
+    <string name="mtrl_picker_text_input_date_range_start_hint">Start date</string>
+    <string name="mtrl_picker_text_input_day_abbr">d</string>
+    <string name="mtrl_picker_text_input_month_abbr">m</string>
+    <string name="mtrl_picker_text_input_year_abbr">y</string>
+    <string name="mtrl_picker_toggle_to_calendar_input_mode">Switch to calendar input mode</string>
+    <string name="mtrl_picker_toggle_to_day_selection">Tap to switch to selecting a day</string>
+    <string name="mtrl_picker_toggle_to_text_input_mode">Switch to text input mode</string>
+    <string name="mtrl_picker_toggle_to_year_selection">Tap to switch to selecting a year</string>
+    <string name="nav_app_bar_navigate_up_description">Navigate up</string>
+    <string name="nav_app_bar_open_drawer_description">Open navigation drawer</string>
+    <string name="password_toggle_content_description">Show password</string>
+    <string name="path_password_eye">M12,4.5C7,4.5 2.73,7.61 1,12c1.73,4.39 6,7.5 11,7.5s9.27,-3.11 11,-7.5c-1.73,-4.39 -6,-7.5 -11,-7.5zM12,17c-2.76,0 -5,-2.24 -5,-5s2.24,-5 5,-5 5,2.24 5,5 -2.24,5 -5,5zM12,9c-1.66,0 -3,1.34 -3,3s1.34,3 3,3 3,-1.34 3,-3 -1.34,-3 -3,-3z</string>
+    <string name="path_password_eye_mask_strike_through">M2,4.27 L19.73,22 L22.27,19.46 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_eye_mask_visible">M2,4.27 L2,4.27 L4.54,1.73 L4.54,1.73 L4.54,1 L23,1 L23,23 L1,23 L1,4.27 Z</string>
+    <string name="path_password_strike_through">M3.27,4.27 L19.74,20.74</string>
+    <string name="scan">搜索</string>
+    <string name="scan_file">文件：</string>
+    <string name="scan_folder">文件夹：</string>
+    <string name="search_menu_title">Search</string>
+    <string name="status_bar_notification_info_overflow">999+</string>
+    <string name="stop">停止</string>
+    <string name="txt_a33_permission_help">"因安卓13不能访问Android目录中的应用文件，需要对要访问的应用目录“独立授权”来绕过限制。
+您可以点击需要访问的目录进行授权，也可以在右上角菜单中使用【批量授权】功能。
+
+注意：
+1.授权时，直接点击底部【使用此文件夹】即可（不要点到其他文件夹了）。
+批量授权也需要每个都重复此步骤进行授权（如果应用很多，建议使用菜单中的自动点击工具）。
+
+2.授权后如果删除应用的根目录（或清除该应用数据），可能要重新授权才能访问。"</string>
+    <string name="txt_a33_permission_help2">"因安卓13不能访问Android目录中的应用文件，需要对要访问的应用目录“独立授权”来绕过限制。
+您可以点击需要访问的目录进行授权，也可以在右上角菜单中使用【批量授权】功能。
+
+注意：
+1.授权时，直接点击底部【使用此文件夹】即可（不要点到其他文件夹了）。
+批量授权也需要每个都重复此步骤进行授权。
+
+2.授权后如果删除应用的根目录（或清除该应用数据），可能要重新授权才能访问。"</string>
+    <string name="txt_abolish_eliminate">取消排除</string>
+    <string name="txt_activity_back">返回</string>
+    <string name="txt_all">全部</string>
+    <string name="txt_attribute">属性</string>
+    <string name="txt_attribute_directory_name">目录名：</string>
+    <string name="txt_attribute_empty_folder">------这个是空文件夹------</string>
+    <string name="txt_attribute_file">文件</string>
+    <string name="txt_attribute_file_count">数量：</string>
+    <string name="txt_attribute_file_lasttime">修改时间：</string>
+    <string name="txt_attribute_file_name">文件名：</string>
+    <string name="txt_attribute_file_path">位置：</string>
+    <string name="txt_attribute_file_size">体积：</string>
+    <string name="txt_attribute_file_type">类型：</string>
+    <string name="txt_attribute_folder">文件夹</string>
+    <string name="txt_attribute_number">个</string>
+    <string name="txt_cache_clear_data">系统缓存</string>
+    <string name="txt_cache_clear_qq">QQ、TIM垃圾专清</string>
+    <string name="txt_cache_clear_qq_info">建议清理(不含聊天记录)</string>
+    <string name="txt_cache_clear_sys">软件缓存</string>
+    <string name="txt_cache_clear_sys_info">"建议清理(不影响使用)
+同时尝试清理系统的缓存"</string>
+    <string name="txt_cache_clear_sys_info2">建议清理(不影响使用)</string>
+    <string name="txt_cache_clear_sys_info_root">可以清理(不影响使用)</string>
+    <string name="txt_cache_clear_sys_root">系统区缓存</string>
+    <string name="txt_cache_clear_wb">微博垃圾专清</string>
+    <string name="txt_cache_clear_wb_info">建议清理(不含重要数据)</string>
+    <string name="txt_cache_clear_wx">微信垃圾专清</string>
+    <string name="txt_cache_clear_wx_info">建议清理(不含聊天记录)</string>
+    <string name="txt_cancel_all_checked">取消已选</string>
+    <string name="txt_checked">已选</string>
+    <string name="txt_close">关闭</string>
+    <string name="txt_close_advertising" />
+    <string name="txt_dialog_back">返回</string>
+    <string name="txt_dialog_cancle">取消</string>
+    <string name="txt_dialog_delete">确认删除</string>
+    <string name="txt_dialog_delete_data_hint_1">是否删除此记录，不进行清理</string>
+    <string name="txt_dialog_delete_data_hint_2">是否删除2014-01-01的记录</string>
+    <string name="txt_dialog_delete_no">否</string>
+    <string name="txt_dialog_delete_yes">是</string>
+    <string name="txt_dialog_finish">完成</string>
+    <string name="txt_dialog_not_show">不再显示</string>
+    <string name="txt_dialog_now_clear">立即清理</string>
+    <string name="txt_dialog_set_master_directory">设为搜索目录</string>
+    <string name="txt_dialog_title_master_directory">设当前目录为清理根目录</string>
+    <string name="txt_dialog_title_protect">请选择排除搜索的文件夹</string>
+    <string name="txt_edit">编辑</string>
+    <string name="txt_eliminate">此次排除</string>
+    <string name="txt_file_clear_1">正在扫描...</string>
+    <string name="txt_file_clear_10">设置成功</string>
+    <string name="txt_file_clear_11">请输入整数</string>
+    <string name="txt_file_clear_12">请输入1~60内的整数</string>
+    <string name="txt_file_clear_2">扫描完成</string>
+    <string name="txt_file_clear_3">停止</string>
+    <string name="txt_file_clear_4">重新扫描</string>
+    <string name="txt_file_clear_5">扫描中断</string>
+    <string name="txt_file_clear_6">完成</string>
+    <string name="txt_file_clear_7">全选</string>
+    <string name="txt_file_clear_8">不选</string>
+    <string name="txt_file_clear_9">输入有误，请重新输入</string>
+    <string name="txt_file_clear_apk">安装包</string>
+    <string name="txt_file_clear_empty_file">空文件(夹)</string>
+    <string name="txt_file_clear_large_file">大文件</string>
+    <string name="txt_file_clear_top">文件清理器</string>
+    <string name="txt_file_delete_btn_stop">停止删除</string>
+    <string name="txt_file_delete_fail">删除失败</string>
+    <string name="txt_file_delete_fail1">已停止删除</string>
+    <string name="txt_file_delete_fail2">所选文件(夹)被系统保护，不能进行此操作</string>
+    <string name="txt_file_delete_fail3">该文件不存在，已被删除</string>
+    <string name="txt_file_delete_info">确定删除这些文件？</string>
+    <string name="txt_file_delete_info1">请选择文件</string>
+    <string name="txt_file_delete_succeed">删除成功</string>
+    <string name="txt_file_delete_title">删除文件</string>
+    <string name="txt_file_rename_1">请输入文件名称</string>
+    <string name="txt_file_rename_alter">修改</string>
+    <string name="txt_file_rename_fail">修改失败</string>
+    <string name="txt_file_rename_fail1">同名文件已存在</string>
+    <string name="txt_file_rename_fail2">文件名不可用</string>
+    <string name="txt_file_rename_fail3">文件名称不能为空</string>
+    <string name="txt_file_rename_fail4">文件不存在</string>
+    <string name="txt_file_rename_fail5">文件名不能包含以下字符：</string>
+    <string name="txt_file_rename_list_2">"注意：序数按当前的文件顺序方向递增，非勾选顺序。
+若对顺序有要求，可用“排序-置顶显示”进行调整。"</string>
+    <string name="txt_file_rename_list_3">新文件名（不填则不变）</string>
+    <string name="txt_file_rename_list_4">序数（默认从1递增）</string>
+    <string name="txt_file_rename_list_5">扩展名（不填则不改变）</string>
+    <string name="txt_file_rename_list_6">序数（已关闭）</string>
+    <string name="txt_file_rename_succeed">修改成功</string>
+    <string name="txt_file_save_as_fail1">路径位置不能包含以下字符：</string>
+    <string name="txt_fileinfo_rootpath_dialog_1">必须注意</string>
+    <string name="txt_fileinfo_rootpath_dialog_2">"再往上是系统目录，删除系统文件含有极大风险！注意以下几点：
+
+1.系统目录下，软件一般没有权限进行删除或修改文件；
+2.进入后不建议计算体积，因为极有可能会出现无限循环计算的错误；
+3.不要轻易尝试删除文件(夹)，可能会导致严重后果！
+
+确定要继续向上？"</string>
+    <string name="txt_fileinfo_rootpath_dialog_3">"再往上是系统目录，删除系统文件含有极大风险！注意以下几点：
+
+1.系统目录下，不要随意删除或修改文件；
+2.不建议在系统根目录计算体积，因为极有可能会出现无限循环计算的错误；
+
+确定要继续向上？"</string>
+    <string name="txt_have_remark">已备注</string>
+    <string name="txt_history_clear_all">清理全部</string>
+    <string name="txt_how_file">文件夹 内含150个文件</string>
+    <string name="txt_how_sd1">手机存储</string>
+    <string name="txt_how_sd2">外置存储</string>
+    <string name="txt_how_sd3">应用双开</string>
+    <string name="txt_invert_selection">反选</string>
+    <string name="txt_keep">保护</string>
+    <string name="txt_main_btn_add_regular_clear">加入定清</string>
+    <string name="txt_main_btn_cancel">取消</string>
+    <string name="txt_main_btn_clear">清理器</string>
+    <string name="txt_main_btn_delete">删除</string>
+    <string name="txt_main_btn_file_remark">文件备注</string>
+    <string name="txt_main_btn_more">更多</string>
+    <string name="txt_main_btn_new_file">新建</string>
+    <string name="txt_main_btn_refresh">刷新</string>
+    <string name="txt_main_btn_remove_regular_clear">移除定清</string>
+    <string name="txt_main_btn_rename">重命名</string>
+    <string name="txt_main_btn_rename_list">批量重命名</string>
+    <string name="txt_main_btn_rename_toast1">只能对一个文件(夹)进行[更多]操作</string>
+    <string name="txt_main_btn_save_as">一键另存</string>
+    <string name="txt_main_btn_search">搜索器</string>
+    <string name="txt_main_btn_select_all">全选</string>
+    <string name="txt_main_btn_select_nothing">不选</string>
+    <string name="txt_main_btn_setting">设置</string>
+    <string name="txt_main_btn_sort">排序</string>
+    <string name="txt_main_btn_super">超级</string>
+    <string name="txt_main_btn_time_clear">定清</string>
+    <string name="txt_main_into_folder">正在进入文件夹，请稍候...</string>
+    <string name="txt_main_sd_file">存储文件分析</string>
+    <string name="txt_main_sd_file_hint">可查看</string>
+    <string name="txt_main_stop_count_size">已停止计算体积</string>
+    <string name="txt_main_top">文件详情</string>
+    <string name="txt_main_top_computing_time">读取耗时：</string>
+    <string name="txt_main_top_second">秒</string>
+    <string name="txt_multifunction_1">"联网
+查询"</string>
+    <string name="txt_multifunction_2">"勾选
+相似"</string>
+    <string name="txt_multifunction_3">"单项
+操作"</string>
+    <string name="txt_next1">文件夹 含100个文件</string>
+    <string name="txt_next2">第100个文件</string>
+    <string name="txt_next3">/mnt/sdcard/为保护文件夹,无法设为清理根目录,请先去除保护。</string>
+    <string name="txt_not_checked">未选</string>
+    <string name="txt_open_file_delete_directory">删除目录</string>
+    <string name="txt_open_file_list_bottom_1">正在加载更多……</string>
+    <string name="txt_open_file_list_bottom_2">全部载入完成</string>
+    <string name="txt_parent_directory">上级目录</string>
+    <string name="txt_regular_clear_1">没有文件可清理</string>
+    <string name="txt_regular_clear_2">文件不存在</string>
+    <string name="txt_regular_clear_btn_all">一键清理</string>
+    <string name="txt_regular_clear_hint_1">"您可以在页面中手动一键清理，也可到设置中开启“扫描后自动清理”，或指定周期自动执行清理。
+
+设置中提供了按周期提醒清理、自动清理两种模式，可设定1~60天的清理周期，即每隔X天清理一次指定的文件（也可将周期切换为按小时/分钟，最快1分钟清理一次）。
+
+开启提醒或自动清理后，选择文件[加入定清]，软件就会定期提醒或自动帮您清理这些文件(夹)。
+
+您还可以对每个文件夹进行清理方案定制，比如只清理几天前的文件、指定大小、文件名等。
+
+本功能需自动启动和后台运行，若不能正常使用，请检查软件的自动启动、后台运行等权限是否被关闭(大多系统默认是关闭了自动启动权限，请务必在系统设置中开启权限)。
+
+需要注意：“不要清理”在本功能中不受保护；"</string>
+    <string name="txt_regular_clear_hint_2">注意：定期清理自动执行只支持安卓4.1以上版本！</string>
+    <string name="txt_regular_clear_hint_3">"1.在“存储文件分析”页面中，把希望定期清理的文件(夹)选择[加入定清]；
+2.您可以在本页面中手动一键清理，也可到设置中开启“扫描后自动清理”，或设置定期自动执行清理（定期清理功能在到达设置的周期后，会提醒或自动清理这些文件）；
+3.如需设置定期自动执行清理，请点击右上角的设置按钮；
+4.“不要清理”在本功能中不受保护；
+
+注意：本功能需要软件开机自动启动，使用前请检查本软件的自动启动权限是否有开启~"</string>
+    <string name="txt_regular_clear_notify_1">立即清理</string>
+    <string name="txt_regular_clear_notify_2">停止</string>
+    <string name="txt_regular_clear_notify_3">清理中断</string>
+    <string name="txt_regular_clear_notify_4">清理完成</string>
+    <string name="txt_regular_clear_succeed">添加成功</string>
+    <string name="txt_regular_clear_succeed_2">添加成功，可在定期清理页面中查看</string>
+    <string name="txt_regular_clear_top">定期清理</string>
+    <string name="txt_remark_1">备注：</string>
+    <string name="txt_remark_2">(上级目录)备注：</string>
+    <string name="txt_remark_tag_1">可以清理</string>
+    <string name="txt_remark_tag_2">不要清理</string>
+    <string name="txt_remark_tag_3">个人文件</string>
+    <string name="txt_remark_tag_4">软件数据</string>
+    <string name="txt_remark_tag_hint_1">请选择一个备注标签：</string>
+    <string name="txt_remark_tag_hint_2">请输入要备注的内容：</string>
+    <string name="txt_remind_service_dialog1">提醒</string>
+    <string name="txt_remind_service_dialog2">去看看</string>
+    <string name="txt_remind_service_setting">提醒设置</string>
+    <string name="txt_remind_service_setting1">清理提醒：</string>
+    <string name="txt_remind_service_setting2">超过多少MB(兆)时进行提醒：</string>
+    <string name="txt_remind_service_setting3">默认：200</string>
+    <string name="txt_remind_service_setting4">"提醒说明：
+开启清理提醒后，每天一次自动计算最后一天清理的文件夹体积大小，超出则提醒清理！
+
+注意：为保证正常提醒，请确保已开启本软件的自动启动权限，小米手机还需在应用设置中开启‘显示悬浮窗’。"</string>
+    <string name="txt_remind_service_setting5">设置</string>
+    <string name="txt_scan_btn_1">开始扫描</string>
+    <string name="txt_scan_btn_2">重新扫描</string>
+    <string name="txt_scan_how">已扫描到:</string>
+    <string name="txt_scan_sd_path_progress_1">请先进行扫描</string>
+    <string name="txt_scan_sd_path_progress_2">扫描完成！</string>
+    <string name="txt_scan_sd_path_progress_3">扫描未完成，已停止</string>
+    <string name="txt_scan_sd_path_progress_4">扫描：软件缓存垃圾...</string>
+    <string name="txt_scan_sd_path_progress_5">扫描：微信缓存...</string>
+    <string name="txt_scan_sd_path_progress_6">扫描：QQ缓存...</string>
+    <string name="txt_scan_sd_path_progress_7">扫描：微博缓存...</string>
+    <string name="txt_scan_sd_path_progress_8">扫描：其他软件的缓存...</string>
+    <string name="txt_scan_sd_path_progress_9">扫描完成！自动清理完成！</string>
+    <string name="txt_sdclear_main_bottom1">五星好评</string>
+    <string name="txt_sdclear_main_bottom2">请作者</string>
+    <string name="txt_sdclear_main_bottom3">更多</string>
+    <string name="txt_search_app_apk">安装包</string>
+    <string name="txt_search_app_cache">缓存垃圾</string>
+    <string name="txt_search_app_cache_1">残留缓存</string>
+    <string name="txt_search_big_file">大文件</string>
+    <string name="txt_search_empty_file">空文件夹</string>
+    <string name="txt_search_file_newest">最新文件</string>
+    <string name="txt_search_hint">待扫描</string>
+    <string name="txt_search_is_cache">疑似缓存</string>
+    <string name="txt_search_progress_1">已搜索到</string>
+    <string name="txt_search_progress_2">停止搜索</string>
+    <string name="txt_search_progress_3">正在处理，请稍候...</string>
+    <string name="txt_search_progress_4">搜索完成</string>
+    <string name="txt_search_progress_5">没有搜索到文件</string>
+    <string name="txt_search_result">搜索结果</string>
+    <string name="txt_search_result_1">请选择一个文件</string>
+    <string name="txt_search_result_2">只能选择一个文件</string>
+    <string name="txt_selection_all">全选</string>
+    <string name="txt_setNotScan">设置保护</string>
+    <string name="txt_set_appoint_folder">请选择指定查找的文件夹</string>
+    <string name="txt_setting_1">指定文件夹内含有的文件个数</string>
+    <string name="txt_setting_10">当前搜索目录</string>
+    <string name="txt_setting_11">设置保护文件夹</string>
+    <string name="txt_setting_12">上次搜索</string>
+    <string name="txt_setting_1_left_hint">默认：0</string>
+    <string name="txt_setting_1_right_hint">默认：无限</string>
+    <string name="txt_setting_2">扫描出空文件夹：</string>
+    <string name="txt_setting_3">"如填写：.TXT.MP3则只搜索该扩展名文件，不填写则不限制。
+如扩展名前添加@则排除该扩展名文件，例填写：@.TXT，搜索结果不含.TXT文件。若只填写@则排除所有扩展名。
+填写内容不限大小写。"</string>
+    <string name="txt_setting_4">默认.*(无限)。可填入多个扩展名，例.jpg.txt.mp3</string>
+    <string name="txt_setting_5">文件大小区间设置(MB)</string>
+    <string name="txt_setting_5_right_hint">不限</string>
+    <string name="txt_setting_6">包含无扩展名的文件：</string>
+    <string name="txt_setting_7">是否扫描以“.”开头的隐藏目录：</string>
+    <string name="txt_setting_8">在搜索结果中尝试显示图片文件(开启后显示较大的图片时可能会卡顿，如遇到闪退现象，可以关闭此项)：</string>
+    <string name="txt_setting_9_left">智能扫描(快)</string>
+    <string name="txt_setting_9_right">全面扫描(慢)</string>
+    <string name="txt_setting_only_file">只扫描文件</string>
+    <string name="txt_setting_only_folder">只扫描文件夹</string>
+    <string name="txt_setting_recover">恢复默认</string>
+    <string name="txt_setting_regular_clear_1">提醒清理：到达清理周期后，只在通知栏进行提醒，点击“立即清理”后，才执行清理。</string>
+    <string name="txt_setting_regular_clear_2">自动清理：到达清理周期后，自动执行清理计划，并在通知栏显示清理进度。</string>
+    <string name="txt_setting_regular_clear_3">关闭定期清理功能。</string>
+    <string name="txt_setting_save">保存当前</string>
+    <string name="txt_setting_scan_all">同时扫描文件夹和文件：</string>
+    <string name="txt_setting_succeed">设置成功</string>
+    <string name="txt_setting_title">扫描设置</string>
+    <string name="txt_show_which_null">不勾选，则不显示该类结果</string>
+    <string name="txt_show_which_sift">筛选</string>
+    <string name="txt_size_counting">体积：计算中...</string>
+    <string name="txt_sort_file_count">文件数</string>
+    <string name="txt_sort_file_lasttime">时间</string>
+    <string name="txt_sort_file_name">文件名</string>
+    <string name="txt_sort_file_size">大小</string>
+    <string name="txt_sort_file_type">类型</string>
+    <string name="txt_sort_frequency">频率</string>
+    <string name="txt_sort_priority">置顶显示</string>
+    <string name="txt_toast_1">文件不存在</string>
+    <string name="txt_toast_10">正在处理中...</string>
+    <string name="txt_toast_11">清理成功，已保留受保护的文件夹</string>
+    <string name="txt_toast_12">清理成功</string>
+    <string name="txt_toast_13">未清理成功</string>
+    <string name="txt_toast_14">未选择文件</string>
+    <string name="txt_toast_15">请确定所选文件不是个人文件，因为清理后，将不能恢复！确定清理？</string>
+    <string name="txt_toast_16">确定</string>
+    <string name="txt_toast_17">正在扫描当中，确定退出？</string>
+    <string name="txt_toast_18">再按一次退出程序</string>
+    <string name="txt_toast_19">没有记录可清理</string>
+    <string name="txt_toast_2">删除成功</string>
+    <string name="txt_toast_20">父目录被排除</string>
+    <string name="txt_toast_21">不能再上了~</string>
+    <string name="txt_toast_22">该文件无法打开</string>
+    <string name="txt_toast_23">正在进入...</string>
+    <string name="txt_toast_24">这是当前清理根目录，不能再上了~</string>
+    <string name="txt_toast_25">设置保存成功</string>
+    <string name="txt_toast_26">下限不能大于上限</string>
+    <string name="txt_toast_3">删除失败</string>
+    <string name="txt_toast_4">此目录不建议删除</string>
+    <string name="txt_toast_5">该文件无法打开</string>
+    <string name="txt_toast_6">正在打开...</string>
+    <string name="txt_toast_7">当前文件不存在</string>
+    <string name="txt_toast_8">再按一次重新扫描</string>
+    <string name="txt_toast_9">请先进行扫描</string>
+    <string name="txt_type_null">无扩展名</string>
+    <string name="txt_warn">"是否设置保护文件夹？若未设置，清理时您可能会将其误删除，建议设置！
+ (例如保护：存储照片、歌曲、电影、地图/游戏数据包、私人文件等等的文件夹，设置后将跳过这些文件夹的扫描与清理。默认已经保护了个别重要文件夹！)"</string>
+    <string name="txt_warn_to_scan">直接扫描</string>
+    <string name="txt_warn_to_setting">去设置</string>
+    <string name="value_is_cache_setting_2">cache/tbs_live_log/tbslog/push/debug/#temp#/#.temp#/#tmp#/#.tmp#/#log#/#.log#/#logs#/#.logs#/#tbs#/#.tbs#/#tmfs#/#.tmfs#/gs_fs/xlog</string>
+    <string name="value_is_cache_setting_default">cache/tbs_live_log/tbslog/xlog_/tlog_/#log#/#logs#/#.log#/#.logs#/#tbs#/#.tbs#</string>
+    <string name="versionInfo1">"【存储空间清理】
+当前版本："</string>
+    <string name="versionInfo2">"
+作者：枯藤老树
+Email：KTLShu@163.com
+
+
+
+"</string>
+</resources>

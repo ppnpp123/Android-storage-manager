@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="@color/file_list_generalize_background" android:padding="30.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/layout_Top_StatusBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="1.0px" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:padding="1.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+        <ImageView android:layout_width="35.0dip" android:layout_height="35.0dip" android:src="@drawable/icon" />
+        <TextView android:textSize="15.0sp" android:textColor="#ff4d4d4d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="6.0dip" android:text="存储空间清理" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:padding="20.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <TextView android:textSize="15.0sp" android:textColor="#ff4d4d4d" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="声明" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff9e9e9e" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:text="本软件纯绿色无广告，所请求的权限都只为所提供的功能或服务工作。" />
+    </LinearLayout>
+</LinearLayout>

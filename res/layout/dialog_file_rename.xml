@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:text="@string/txt_main_btn_rename" style="@style/HelpTXTTitle" />
+            <TextView android:textColor="#ff909090" android:layout_marginBottom="0.0dip" android:text="@string/txt_file_rename_1" style="@style/HelpTXT" />
+            <EditText android:textSize="14.0sp" android:textColor="#ff000000" android:id="@id/editFileName" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="20.0dip" android:text="abc.apk" />
+            <TextView android:textSize="14.0sp" android:textColor="#ffe20000" android:id="@id/txt_rename_fail_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="5.0dip" />
+            <TextView android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="10.0dip" />
+            <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/btn_cancel" android:text="@string/txt_dialog_cancle" style="@style/BtnHelpClose" />
+                <Button android:id="@id/btn_alter" android:text="@string/txt_file_rename_alter" style="@style/BtnHelpClose" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:id="@id/txt_title" android:text="使用Shizuku" android:layout_weight="1.0" style="@style/HelpTXTTitle" />
+                    <Button android:textColor="@color/btn_help_close_txt" android:id="@id/btn_link" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="教程" />
+                    <Button android:textStyle="italic" android:textColor="@color/btn_help_close_txt" android:id="@id/btn_open_close" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="30.0dip" android:text="禁止使用" />
+                </LinearLayout>
+                <TextView android:id="@id/txt_info" android:text="由于安卓13开始限制更加严格，安卓14已有许多系统无法授权访问Android/data目录中的应用文件。\n存储空间清理可通过第三方软件【Shizuku】来绕过该限制，从而访问应用文件。\n具体步骤：" android:textIsSelectable="true" style="@style/HelpTXT" />
+                <TextView android:id="@id/txt_info1" android:layout_marginTop="0.0dip" android:text="1.先下载安装并打开Shiuzuku；\n2.在Shizuku中【通过无线调试】来激活软件权限；\n（其中的“分步骤指南”有详细激活教程，新手先认真查看）\n3.成功激活Shizuku后，点击下方的“授权”按钮即可使用；" android:textIsSelectable="true" style="@style/HelpTXT" />
+                <TextView android:textColor="#ffff4500" android:id="@id/txt_info2" android:visibility="gone" android:layout_marginTop="0.0dip" android:text="您已禁用Shizuku，如需使用，请点击右上方开启。" android:textIsSelectable="true" style="@style/HelpTXT" />
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_down" android:layout_margin="8.0dip" android:text="下载Shizuku" android:textAllCaps="false" style="@style/BtnHelpClose" />
+                    <View android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <Button android:id="@id/btn_cancel" android:visibility="gone" android:text="返回" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="授权" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

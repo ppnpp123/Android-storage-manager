@@ -1,0 +1,334 @@
+.class public LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;
+.super LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;
+.source "SourceFile"
+
+
+# instance fields
+.field private final O000O0O00OO0OO0O0OO:I
+
+.field private final O000O0O00OO0OO0OO0O:I
+
+.field private final O000O0O00OO0OO0OOO0:I
+
+
+# direct methods
+.method public constructor <init>(LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;I)V
+    .locals 7
+
+    if-nez p1, :cond_0
+
+    const/4 v0, 0x0
+
+    goto :goto_0
+
+    :cond_0
+    invoke-virtual {p1}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O0O0OO0O0OO()LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0OO0O;
+
+    move-result-object v0
+
+    :goto_0
+    move-object v3, v0
+
+    const/high16 v5, -0x80000000
+
+    const v6, 0x7fffffff
+
+    move-object v1, p0
+
+    move-object v2, p1
+
+    move v4, p2
+
+    invoke-direct/range {v1 .. v6}, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;-><init>(LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0OO0O;III)V
+
+    return-void
+.end method
+
+.method public constructor <init>(LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0OO0O;I)V
+    .locals 6
+
+    const/high16 v4, -0x80000000
+
+    const v5, 0x7fffffff
+
+    move-object v0, p0
+
+    move-object v1, p1
+
+    move-object v2, p2
+
+    move v3, p3
+
+    invoke-direct/range {v0 .. v5}, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;-><init>(LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0OO0O;III)V
+
+    return-void
+.end method
+
+.method public constructor <init>(LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0OO0O;III)V
+    .locals 0
+
+    invoke-direct {p0, p1, p2}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;-><init>(LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0OO0O;)V
+
+    if-eqz p3, :cond_2
+
+    iput p3, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0O0OO:I
+
+    invoke-virtual {p1}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O00OOO0O0OO()I
+
+    move-result p2
+
+    add-int/2addr p2, p3
+
+    if-ge p4, p2, :cond_0
+
+    invoke-virtual {p1}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O00OOO0O0OO()I
+
+    move-result p2
+
+    add-int/2addr p2, p3
+
+    iput p2, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OO0O:I
+
+    goto :goto_0
+
+    :cond_0
+    iput p4, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OO0O:I
+
+    :goto_0
+    invoke-virtual {p1}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O00OOOO0O0O0O()I
+
+    move-result p2
+
+    add-int/2addr p2, p3
+
+    if-le p5, p2, :cond_1
+
+    invoke-virtual {p1}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O00OOOO0O0O0O()I
+
+    move-result p1
+
+    add-int/2addr p1, p3
+
+    iput p1, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OOO0:I
+
+    goto :goto_1
+
+    :cond_1
+    iput p5, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OOO0:I
+
+    :goto_1
+    return-void
+
+    :cond_2
+    new-instance p1, Ljava/lang/IllegalArgumentException;
+
+    const-string p2, "The offset cannot be zero"
+
+    invoke-direct {p1, p2}, Ljava/lang/IllegalArgumentException;-><init>(Ljava/lang/String;)V
+
+    throw p1
+.end method
+
+
+# virtual methods
+.method public O000O0O00OO0O0OOO0O(JI)J
+    .locals 2
+
+    invoke-super {p0, p1, p2, p3}, LO000O0OOO0O0OO00O0O/O000O0O00OO0O0OOOO0;->O000O0O00OO0O0OOO0O(JI)J
+
+    move-result-wide p1
+
+    invoke-virtual {p0, p1, p2}, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0O0OO(J)I
+
+    move-result p3
+
+    iget v0, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OO0O:I
+
+    iget v1, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OOO0:I
+
+    invoke-static {p0, p3, v0, v1}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OOOO0O0;->O000O0O00OO0OOOO0O0(LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;III)V
+
+    return-wide p1
+.end method
+
+.method public O000O0O00OO0O0OOOO0(JJ)J
+    .locals 1
+
+    invoke-super {p0, p1, p2, p3, p4}, LO000O0OOO0O0OO00O0O/O000O0O00OO0O0OOOO0;->O000O0O00OO0O0OOOO0(JJ)J
+
+    move-result-wide p1
+
+    invoke-virtual {p0, p1, p2}, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0O0OO(J)I
+
+    move-result p3
+
+    iget p4, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OO0O:I
+
+    iget v0, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OOO0:I
+
+    invoke-static {p0, p3, p4, v0}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OOOO0O0;->O000O0O00OO0OOOO0O0(LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;III)V
+
+    return-wide p1
+.end method
+
+.method public O000O0O00OO0OO0O0OO(J)I
+    .locals 0
+
+    invoke-super {p0, p1, p2}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O00OO0OO0O0OO(J)I
+
+    move-result p1
+
+    iget p2, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0O0OO:I
+
+    add-int/2addr p1, p2
+
+    return p1
+.end method
+
+.method public O000O0O00OOO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OOO0OO0;
+    .locals 1
+
+    invoke-virtual {p0}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;
+
+    move-result-object v0
+
+    invoke-virtual {v0}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O00OOO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OOO0OO0;
+
+    move-result-object v0
+
+    return-object v0
+.end method
+
+.method public O000O0O00OOOO0O0O0O()I
+    .locals 1
+
+    iget v0, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OOO0:I
+
+    return v0
+.end method
+
+.method public O000O0O0O00OOO0O0OO()I
+    .locals 1
+
+    iget v0, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OO0O:I
+
+    return v0
+.end method
+
+.method public O000O0O0O0O0OO0OO0O(J)Z
+    .locals 1
+
+    invoke-virtual {p0}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1, p2}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O0O0OO0OO0O(J)Z
+
+    move-result p1
+
+    return p1
+.end method
+
+.method public O000O0O0O0O0OOO0O0O(J)J
+    .locals 1
+
+    invoke-virtual {p0}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1, p2}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O0O0OOO0O0O(J)J
+
+    move-result-wide p1
+
+    return-wide p1
+.end method
+
+.method public O000O0O0O0O0OOO0OO0(J)J
+    .locals 1
+
+    invoke-virtual {p0}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1, p2}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O0O0OOO0OO0(J)J
+
+    move-result-wide p1
+
+    return-wide p1
+.end method
+
+.method public O000O0O0O0O0OOOO00O(J)J
+    .locals 1
+
+    invoke-virtual {p0}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1, p2}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O0O0OOOO00O(J)J
+
+    move-result-wide p1
+
+    return-wide p1
+.end method
+
+.method public O000O0O0O0O0OOOO0O0(J)J
+    .locals 1
+
+    invoke-virtual {p0}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1, p2}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O0O0OOOO0O0(J)J
+
+    move-result-wide p1
+
+    return-wide p1
+.end method
+
+.method public O000O0O0O0OO00OO0OO(J)J
+    .locals 1
+
+    invoke-virtual {p0}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1, p2}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O0OO00OO0OO(J)J
+
+    move-result-wide p1
+
+    return-wide p1
+.end method
+
+.method public O000O0O0O0OO00OOO0O(J)J
+    .locals 1
+
+    invoke-virtual {p0}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO0OO0OO0()LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;
+
+    move-result-object v0
+
+    invoke-virtual {v0, p1, p2}, LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;->O000O0O0O0OO00OOO0O(J)J
+
+    move-result-wide p1
+
+    return-wide p1
+.end method
+
+.method public O000O0O0O0OO00OOOO0(JI)J
+    .locals 2
+
+    iget v0, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OO0O:I
+
+    iget v1, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0OOO0:I
+
+    invoke-static {p0, p3, v0, v1}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OOOO0O0;->O000O0O00OO0OOOO0O0(LO000O0OOO0O00O0OO0O/O000O0O00OO0OO0O0OO;III)V
+
+    iget v0, p0, LO000O0OOO0O0OO00O0O/O000O0O00OOO0O0OOO0;->O000O0O00OO0OO0O0OO:I
+
+    sub-int/2addr p3, v0
+
+    invoke-super {p0, p1, p2, p3}, LO000O0OOO0O0OO00O0O/O000O0O00OO0OO0OO0O;->O000O0O0O0OO00OOOO0(JI)J
+
+    move-result-wide p1
+
+    return-wide p1
+.end method

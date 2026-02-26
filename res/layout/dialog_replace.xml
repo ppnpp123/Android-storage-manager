@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/txt_title" android:text="一键替换" style="@style/HelpTXTTitle" />
+                <TextView android:textSize="12.0sp" android:id="@id/txt_info_1" android:text="将删除所选文件(夹)，并生成一个同名空文件。用于把文件(夹)替换为空文件，来尝试阻止文件(夹)再生成（比如阻止广告、缓存。）。\n注意：本功能只执行替换，不保证能完全阻止再生成（会写入少量数据，强化阻止生成）。替换后会备注为“不要清理”来防止被本软件清理，您可到[备注文件]中查看。" style="@style/HelpTXT" />
+                <TextView android:textSize="12.0sp" android:textColor="#ffff4500" android:id="@id/txt_info_2" android:layout_marginTop="0.0dip" android:text="重要：如果您不了解本功能，建议不要轻易使用，以免导致系统或软件异常！！！" style="@style/HelpTXT" />
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="替换" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

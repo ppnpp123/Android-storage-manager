@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/txtTitle" android:text="查找" style="@style/HelpTXTTitle" />
+                <TextView android:text="将对（文件名、文件类型、路径、备注、来源）这五个信息进行模糊匹配，找出页面中符合条件的文件。\n\n例如：\n找出图片类型文件，则输入.JPG/.PNG/.GIF（支持多关键字，以/分割）。\n找出“微信”来源的文件，输入“微信”就能找出（匹配来源信息）。\n对目录备注后，目录里的文件也可以输入关键字找出（做好备注很关键）。\n\n支持输入多个关键字进行匹配，关键字间加/分割。" style="@style/HelpTXT" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="vertical" android:id="@id/layout_repeat_check" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="20.0dip">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_repeat_check1" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip">
+                        <TextView android:textSize="12.0sp" android:layout_marginTop="0.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="0.0dip" android:text="任一文件符合条件，显示整个重复项" android:layout_weight="1.0" style="@style/HelpTXT" />
+                        <CheckBox android:id="@id/checkBox_repeat1" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="25.0dip" android:checked="true" android:button="@drawable/checkbox_setting_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_repeat_check2" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="12.0sp" android:layout_marginTop="0.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="0.0dip" android:text="只显示符合条件的文件" android:layout_weight="1.0" style="@style/HelpTXT" />
+                        <CheckBox android:id="@id/checkBox_repeat2" android:focusable="false" android:clickable="false" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="25.0dip" android:checked="false" android:button="@drawable/checkbox_setting_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip">
+                    <EditText android:textSize="14.0sp" android:textColor="#ff000000" android:id="@id/editSearchKey" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" android:hint="输入要匹配的关键字" android:maxLength="60" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="left" android:orientation="horizontal" android:id="@id/btnHelp" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textColor="#aa333333" android:layout_width="wrap_content" android:layout_marginRight="5.0dip" android:text="快捷选项" style="@style/HelpTXT" />
+                    <View android:id="@id/btn_help_faq" android:background="@drawable/btn_help_faq_xml" android:layout_width="25.0dip" android:layout_height="25.0dip" />
+                </LinearLayout>
+                <HorizontalScrollView android:scrollbars="none" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut1" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="微信" android:textAllCaps="false" />
+                        <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut2" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="QQ" android:textAllCaps="false" />
+                        <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut3" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="照片" android:textAllCaps="false" />
+                        <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut4" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="视频" android:textAllCaps="false" />
+                        <Button android:textSize="12.0sp" android:textColor="#80333333" android:id="@id/btnShortcut5" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="音乐" android:textAllCaps="false" />
+                    </LinearLayout>
+                </HorizontalScrollView>
+                <TextView android:textSize="14.0sp" android:textColor="#aae20000" android:id="@id/txt_fail_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="" />
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_sure" android:text="确定" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

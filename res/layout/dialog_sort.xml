@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="5.0dip" android:paddingTop="0.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_priority" android:padding="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="3.0dip">
+                <TextView android:textSize="14.0sp" android:textColor="#ff808080" android:gravity="center_horizontal" android:id="@id/txt_priority" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_sort_priority" android:layout_centerInParent="true" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_refresh" android:background="@drawable/btn_nobottom_gray_dialogtext" android:padding="8.0dip" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                    <TextView android:textSize="12.0sp" android:textColor="@color/item_color" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_main_btn_refresh" />
+                    <ImageView android:layout_width="11.0dip" android:layout_height="11.0dip" android:layout_marginLeft="1.0dip" android:src="@drawable/toolbar_sort_refresh" />
+                </LinearLayout>
+            </RelativeLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                <Button android:textSize="12.0sp" android:textColor="#ff333333" android:id="@id/btnPriority_null" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="26.0dip" android:layout_margin="5.0dip" android:text="无" />
+                <Button android:textSize="12.0sp" android:textColor="#ff333333" android:id="@id/btnPriority_checked" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="26.0dip" android:layout_margin="5.0dip" android:text="已勾选" />
+                <Button android:textSize="12.0sp" android:textColor="#ff333333" android:id="@id/btnPriority_remark" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="26.0dip" android:layout_margin="5.0dip" android:text="已备注" />
+                <Button android:textSize="12.0sp" android:textColor="#ff333333" android:id="@id/btnPriority_regular" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="26.0dip" android:layout_margin="5.0dip" android:text="已定清" />
+            </LinearLayout>
+        </LinearLayout>
+        <View android:background="#ffd4d4d4" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="15.0dip" android:layout_marginTop="11.0dip" android:layout_marginRight="15.0dip" />
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="5.0dip">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="14.0sp" android:textColor="#ff808080" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_sort_file_name" />
+                <ImageButton android:id="@id/btnSort_first_name_ascending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_name_ascending" android:scaleType="centerInside" style="@style/ImageSort" />
+                <ImageButton android:id="@id/btnSort_first_name_descending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_name_descending" android:scaleType="centerInside" style="@style/ImageSort" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="14.0sp" android:textColor="#ff808080" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_sort_file_size" />
+                <ImageButton android:id="@id/btnSort_size_ascending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_size_ascending" android:scaleType="centerInside" style="@style/ImageSort" />
+                <ImageButton android:id="@id/btnSort_size_descending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_size_descending" android:scaleType="centerInside" style="@style/ImageSort" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="14.0sp" android:textColor="#ff808080" android:id="@id/txt_sort_change" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_sort_file_count" />
+                <ImageButton android:id="@id/btnSort_count_ascending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_count_ascending" android:scaleType="centerInside" style="@style/ImageSort" />
+                <ImageButton android:id="@id/btnSort_count_descending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_count_descending" android:scaleType="centerInside" style="@style/ImageSort" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="14.0sp" android:textColor="#ff808080" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_sort_file_lasttime" />
+                <ImageButton android:id="@id/btnSort_time_ascending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_time_ascending" android:scaleType="centerInside" style="@style/ImageSort" />
+                <ImageButton android:id="@id/btnSort_time_descending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_time_descending" android:scaleType="centerInside" style="@style/ImageSort" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingTop="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <TextView android:textSize="14.0sp" android:textColor="#ff808080" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_sort_file_type" />
+                <ImageButton android:id="@id/btnSort_type_ascending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_type_ascending" android:scaleType="centerInside" style="@style/ImageSort" />
+                <ImageButton android:id="@id/btnSort_type_descending" android:layout_width="45.0dip" android:layout_height="45.0dip" android:layout_margin="5.0dip" android:src="@drawable/toolbar_sort_type_descending" android:scaleType="centerInside" style="@style/ImageSort" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

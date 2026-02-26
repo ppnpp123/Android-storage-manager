@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="15.0dip">
+        <TextView android:text="付费功能" style="@style/HelpTXTTitle" />
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip" android:layout_weight="1.0" android:fadeScrollbars="false">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="文件(夹)删除功能：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="试用" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="空文件夹一键清理：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="试用" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="文件联网查询功能：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="试用" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="最新文件：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_7" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="试用" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="最旧文件：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_8" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="试用" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="疑似缓存：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="限制" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="重复文件：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="限制" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="定期清理：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="限制" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="超级搜索器：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="限制" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="35.0dip" android:layout_margin="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="复制与移动文件：" android:layout_weight="1.0" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_action_10" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="限制" />
+                </LinearLayout>
+                <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+            </LinearLayout>
+        </ScrollView>
+        <TextView android:textSize="12.0sp" android:textColor="#ff3babd9" android:id="@id/txt_hint" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="18.0dip" android:layout_marginRight="18.0dip" android:text="付费是良性循环，略微的盈利，才能支撑软件做的更好。如遇问题，联系作者。" />
+        <Button android:layout_gravity="right" android:id="@id/btn_alter" android:text="@string/txt_close" style="@style/BtnHelpClose" />
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

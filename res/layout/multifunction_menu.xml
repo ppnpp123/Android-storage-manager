@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/menu_dropdown_panel_dark" android:paddingTop="15.0dip" android:paddingBottom="15.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="8.0dip">
+        <ScrollView android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:id="@id/btn_check_all" style="@style/MenuItem">
+                    <LinearLayout android:gravity="left|center" android:layout_width="30.0dip" android:layout_height="wrap_content">
+                        <ImageView android:layout_margin="0.0dip" android:src="@drawable/img_multifunction_1" style="@style/MenuItem_img" />
+                    </LinearLayout>
+                    <TextView android:id="@id/txt_check_all" android:text="全选" style="@style/MenuItem_txt" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btn_check_opposite" style="@style/MenuItem">
+                    <LinearLayout android:gravity="left|center" android:layout_width="30.0dip" android:layout_height="wrap_content">
+                        <ImageView android:layout_margin="0.0dip" android:src="@drawable/img_multifunction_2" style="@style/MenuItem_img" />
+                    </LinearLayout>
+                    <TextView android:text="反选" style="@style/MenuItem_txt" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btn_check_range" style="@style/MenuItem">
+                    <LinearLayout android:gravity="left|center" android:layout_width="30.0dip" android:layout_height="wrap_content">
+                        <ImageView android:id="@id/img_check_range" android:layout_margin="0.0dip" android:src="@drawable/img_multifunction_3_p" style="@style/MenuItem_img" />
+                    </LinearLayout>
+                    <TextView android:id="@id/txt_check_range" android:text="区间选择" style="@style/MenuItem_txt" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btn_3" style="@style/MenuItem">
+                    <LinearLayout android:gravity="left|center" android:layout_width="30.0dip" android:layout_height="wrap_content">
+                        <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="left|center" android:layout_height="wrap_content" android:layout_margin="0.0dip" android:text="临时" style="@style/MenuItem_img" />
+                    </LinearLayout>
+                    <TextView android:text="隐藏(已选文件)" style="@style/MenuItem_txt" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btn_4" style="@style/MenuItem">
+                    <LinearLayout android:gravity="left|center" android:layout_width="30.0dip" android:layout_height="wrap_content">
+                        <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="left|center" android:layout_height="wrap_content" android:layout_margin="0.0dip" android:text="临时" style="@style/MenuItem_img" />
+                    </LinearLayout>
+                    <TextView android:text="隐藏(不要清理)" style="@style/MenuItem_txt" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btn_hide_file" android:paddingRight="15.0dip" style="@style/MenuItem">
+                    <LinearLayout android:gravity="left|center" android:layout_width="30.0dip" android:layout_height="wrap_content">
+                        <TextView android:textSize="10.0sp" android:textColor="#ffffffff" android:gravity="left|center" android:layout_height="wrap_content" android:layout_margin="0.0dip" android:text="长期" style="@style/MenuItem_img" />
+                    </LinearLayout>
+                    <TextView android:text="隐藏(指定备注)" style="@style/MenuItem_txt" />
+                    <CheckBox android:id="@id/checkBox_hide_file" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="0.9dip" android:button="@drawable/checkbox_setting_xml" android:scaleX="0.75" android:scaleY="0.75" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:background="#ff727171" android:layout_width="15.0dip" android:layout_height="1.0px" android:layout_margin="5.0dip" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff727171" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="切换功能键" />
+                    <TextView android:background="#ff727171" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_margin="5.0dip" />
+                </LinearLayout>
+                <Button android:textSize="14.0sp" android:textColor="#ffff9349" android:id="@id/btn_1" android:text="联网查询 ： 当前" style="@style/MenuItem" />
+                <Button android:textSize="14.0sp" android:textColor="#ffffffff" android:id="@id/btn_2" android:text="勾选相似" style="@style/MenuItem" />
+                <Button android:textSize="14.0sp" android:textColor="#ffffffff" android:id="@id/btn_5" android:text="单项操作" style="@style/MenuItem" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:background="#ff727171" android:layout_width="15.0dip" android:layout_height="1.0px" android:layout_margin="5.0dip" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff727171" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="快捷入口" />
+                    <TextView android:background="#ff727171" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_margin="5.0dip" />
+                </LinearLayout>
+                <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="5.0dip">
+                    <ImageButton android:id="@id/btn_11" android:padding="8.5dip" android:layout_width="35.0dip" android:src="@drawable/img_regular_white" android:scaleType="fitCenter" android:contentDescription="定期清理" style="@style/MenuItem" />
+                    <ImageButton android:id="@id/btn_12" android:padding="8.5dip" android:layout_width="35.0dip" android:src="@drawable/op_file_remark" android:scaleType="fitCenter" android:contentDescription="备注文件" style="@style/MenuItem" />
+                    <ImageButton android:id="@id/btn_13" android:padding="8.5dip" android:layout_width="35.0dip" android:src="@drawable/img_main_menu_4" android:scaleType="fitCenter" android:contentDescription="设置" style="@style/MenuItem" />
+                    <ImageButton android:id="@id/btn_14" android:padding="7.6999817dip" android:layout_width="35.0dip" android:src="@drawable/img_new_file_white" android:scaleType="fitCenter" android:contentDescription="最新文件" style="@style/MenuItem" />
+                    <ImageButton android:id="@id/btn_15" android:padding="7.6999817dip" android:layout_width="35.0dip" android:src="@drawable/img_old_file_white" android:scaleType="fitCenter" android:contentDescription="最旧文件" style="@style/MenuItem" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

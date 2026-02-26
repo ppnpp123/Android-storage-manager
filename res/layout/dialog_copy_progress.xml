@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <TextView android:id="@id/txtCopyTitle" android:text="复制文件" style="@style/HelpTXTTitle" />
+        <TextView android:textSize="13.0sp" android:textColor="#ff7b7b7b" android:gravity="left" android:id="@id/txtCopyHide" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:text="提示：复制或移动到SD卡，速度会较慢" />
+        <TextView android:layout_width="700.0dip" android:layout_height="1.0px" />
+        <LinearLayout android:orientation="vertical" android:id="@id/txtScroll" android:paddingTop="10.0dip" android:layout_width="fill_parent" android:layout_height="80.0dip" android:layout_margin="20.0dip">
+            <TextView android:textSize="15.0sp" android:textColor="#ff7b7b7b" android:gravity="left" android:id="@id/txtCopyInfo" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            <TextView android:textSize="15.0sp" android:textColor="#ff7b7b7b" android:gravity="left" android:id="@id/txtCopyInfoSize" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+        </LinearLayout>
+        <TextView android:background="#ffcfcfcf" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="20.0dip" />
+        <Button android:textSize="16.0sp" android:textColor="#ff1e75e6" android:id="@id/btnStopCopy" android:background="@drawable/btn_nobottom_gray_dialogtext" android:layout_width="fill_parent" android:layout_height="55.0dip" android:text="停止" />
+    </LinearLayout>
+</LinearLayout>

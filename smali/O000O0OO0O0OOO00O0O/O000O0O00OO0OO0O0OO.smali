@@ -1,0 +1,52 @@
+.class public final LO000O0OO0O0OOO00O0O/O000O0O00OO0OO0O0OO;
+.super LO000O0OO0O0OOO00O0O/O000O0O00OO0O0OOO0O;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<T:",
+        "Ljava/lang/Object;",
+        ">",
+        "LO000O0OO0O0OOO00O0O/O000O0O00OO0O0OOO0O<",
+        "TT;TT;>;"
+    }
+.end annotation
+
+
+# instance fields
+.field final O000O0O00OO0OO0OO0O:I
+
+.field final O000O0O00OO0OO0OOO0:Z
+
+.field final O000O0O00OO0OOO0O0O:Z
+
+.field final O000O0O00OO0OOO0OO0:LO000O0OO0O0O0OO0O0O/O000O0O00OO0O0OOO0O;
+
+
+# direct methods
+.method public constructor <init>(LO000O0OO00O0OO0OO0O/O000O0O00OO0OO0O0OO;IZZLO000O0OO0O0O0OO0O0O/O000O0O00OO0O0OOO0O;)V
+    .locals 0
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LO000O0OO00O0OO0OO0O/O000O0O00OO0OO0O0OO<",
+            "TT;>;IZZ",
+            "LO000O0OO0O0O0OO0O0O/O000O0O00OO0O0OOO0O;",
+            ")V"
+        }
+    .end annotation
+
+    invoke-direct {p0, p1}, LO000O0OO0O0OOO00O0O/O000O0O00OO0O0OOO0O;-><init>(LO000O0OO00O0OO0OO0O/O000O0O00OO0OO0O0OO;)V
+
+    iput p2, p0, LO000O0OO0O0OOO00O0O/O000O0O00OO0OO0O0OO;->O000O0O00OO0OO0OO0O:I
+
+    iput-boolean p3, p0, LO000O0OO0O0OOO00O0O/O000O0O00OO0OO0O0OO;->O000O0O00OO0OO0OOO0:Z
+
+    iput-boolean p4, p0, LO000O0OO0O0OOO00O0O/O000O0O00OO0OO0O0OO;->O000O0O00OO0OOO0O0O:Z
+
+    iput-object p5, p0, LO000O0OO0O0OOO00O0O/O000O0O00OO0OO0O0OO;->O000O0O00OO0OOO0OO0:LO000O0OO0O0O0OO0O0O/O000O0O00OO0O0OOO0O;
+
+    return-void
+.end method

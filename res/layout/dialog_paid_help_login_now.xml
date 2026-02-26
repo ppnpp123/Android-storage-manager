@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingRight="15.0dip" android:paddingBottom="20.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:text="支付结果：失败" style="@style/HelpTXTTitle" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="10.0dip">
+                <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="注意：如果您在本次操作上确认已成功支付，则不要关闭本页面，并在30秒后点击“查询订单”进行查询。" />
+                <Button android:textSize="12.0sp" android:textColor="#fff7f7f7" android:id="@id/btn_find" android:background="@drawable/btn_redbottom_oval_mainpause" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="35.0dip" android:layout_margin="15.0dip" android:text="查询订单" />
+                <TextView android:textSize="12.0sp" android:textColor="#ffe52f2f" android:id="@id/txt_hint" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" />
+            </LinearLayout>
+            <TextView android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" />
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="20.0dip">
+                <TextView android:textSize="12.0sp" android:textColor="#ff3babd9" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="5.0dip" android:text="如果您确认已支付成功，但在这里一直查询不到，那么可以联系作者解决哦！" />
+            </LinearLayout>
+            <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/btn_cancel" android:text="关闭" style="@style/BtnHelpClose" />
+                <Button android:id="@id/btn_alter" android:text="联系作者" style="@style/BtnHelpClose" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" android:layout_marginBottom="15.0dip">
+                <ImageView android:id="@id/img_icon" android:layout_width="40.0dip" android:layout_height="40.0dip" android:layout_marginLeft="15.0dip" android:src="@drawable/img_cache_sys" />
+                <TextView android:textSize="18.0sp" android:textStyle="bold" android:textColor="#ff606060" android:id="@id/txt_top" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="软件缓存" android:layout_centerInParent="true" />
+                <CheckBox android:id="@id/checkBox_all" android:padding="5.0dip" android:visibility="visible" android:layout_width="35.0dip" android:layout_height="35.0dip" android:layout_marginRight="10.0dip" android:checked="true" android:button="@drawable/check_cache_clear_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            </RelativeLayout>
+            <ListView android:id="@id/listView" android:padding="5.0dip" android:focusable="true" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" android:divider="@drawable/division_icon_2" android:dividerHeight="2.0px" android:layout_weight="1.0" android:fastScrollEnabled="false" />
+            <LinearLayout android:gravity="right" android:orientation="horizontal" android:id="@id/layoutDeleteBtn" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/btn_cancel" android:text="@string/txt_dialog_back" style="@style/BtnHelpClose" />
+                <Button android:id="@id/btn_alter" android:text="@string/txt_dialog_now_clear" style="@style/BtnHelpClose" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

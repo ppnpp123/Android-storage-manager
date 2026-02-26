@@ -1,0 +1,73 @@
+.class public LO000O0O00OOO0OO0O0O/O000O0O00OO0OO0O0OO;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+
+# instance fields
+.field O000O0O00OO0O0OOO0O:LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0O0O;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0O0O<",
+            "LO000O0O00OOO0OO0O0O/O000O0O00OO0O0OOOO0;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field O000O0O00OO0O0OOOO0:LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0O0O;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0O0O<",
+            "LO000O0O00OOO0OO0O0O/O000O0O00OO0O0OOOO0;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field O000O0O00OO0OO0O0OO:LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0O0O;
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0O0O<",
+            "LO000O0O00OOO0OO0O0O/O000O0O00OOO0O0O0OO;",
+            ">;"
+        }
+    .end annotation
+.end field
+
+.field O000O0O00OO0OO0OO0O:[LO000O0O00OOO0OO0O0O/O000O0O00OOO0O0O0OO;
+
+
+# direct methods
+.method public constructor <init>()V
+    .locals 2
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    new-instance v0, LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0OO0;
+
+    const/16 v1, 0x100
+
+    invoke-direct {v0, v1}, LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0OO0;-><init>(I)V
+
+    iput-object v0, p0, LO000O0O00OOO0OO0O0O/O000O0O00OO0OO0O0OO;->O000O0O00OO0O0OOO0O:LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0O0O;
+
+    new-instance v0, LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0OO0;
+
+    invoke-direct {v0, v1}, LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0OO0;-><init>(I)V
+
+    iput-object v0, p0, LO000O0O00OOO0OO0O0O/O000O0O00OO0OO0O0OO;->O000O0O00OO0O0OOOO0:LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0O0O;
+
+    new-instance v0, LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0OO0;
+
+    invoke-direct {v0, v1}, LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0OO0;-><init>(I)V
+
+    iput-object v0, p0, LO000O0O00OOO0OO0O0O/O000O0O00OO0OO0O0OO;->O000O0O00OO0OO0O0OO:LO000O0O00OOO0OO0O0O/O000O0O00OO0OOO0O0O;
+
+    const/16 v0, 0x20
+
+    new-array v0, v0, [LO000O0O00OOO0OO0O0O/O000O0O00OOO0O0O0OO;
+
+    iput-object v0, p0, LO000O0O00OOO0OO0O0O/O000O0O00OO0OO0O0OO;->O000O0O00OO0OO0OO0O:[LO000O0O00OOO0OO0O0O/O000O0O00OOO0O0O0OO;
+
+    return-void
+.end method

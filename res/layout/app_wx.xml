@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#ffffffff" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/layout_Top_StatusBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="1.0px" />
+    <RelativeLayout style="@style/ActivityTopGeneral">
+        <TextView android:textSize="15.0sp" android:textColor="#ffffffff" android:id="@id/txt_mode" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="帐号付费模式" android:layout_centerInParent="true" />
+        <ImageView android:visibility="gone" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginRight="5.0dip" android:src="@drawable/ap_wx" android:layout_toLeftOf="@id/txt_mode" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/btnBack" style="@style/ActivityTopBackButton" />
+        <Button android:textSize="12.0sp" android:textColor="#fff7f7f7" android:id="@id/btn_paid_help" android:background="@drawable/btn_redbottom_oval_mainpause" android:visibility="gone" android:layout_width="50.0dip" android:layout_height="30.0dip" android:layout_marginLeft="8.0dip" android:text="求助" android:layout_toRightOf="@id/btnBack" android:layout_centerVertical="true" />
+        <TextView android:gravity="center" android:id="@id/txt_qq" android:text="联系作者" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/ClickableTextView" />
+    </RelativeLayout>
+    <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:fadeScrollbars="false">
+        <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+            <LinearLayout android:gravity="right|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="10.0dip">
+                <Button android:textSize="11.0sp" android:textColor="#ff33a6ff" android:id="@id/btn_paid_share_info" android:background="@drawable/btn_pay_3_xml" android:visibility="gone" android:layout_width="90.0dip" android:layout_height="30.0dip" android:text="申请免付费" style="?android:borderlessButtonStyle" />
+                <Button android:textSize="11.0sp" android:textColor="#ff33a6ff" android:id="@id/btn_gg_info" android:background="@drawable/btn_pay_3_xml" android:visibility="gone" android:layout_width="90.0dip" android:layout_height="30.0dip" android:layout_marginLeft="15.0dip" android:text="公告" style="?android:borderlessButtonStyle" />
+                <Button android:textSize="11.0sp" android:textStyle="italic" android:textColor="#ffffffff" android:id="@id/btn_pay_check" android:background="@drawable/btn_green_oval" android:visibility="visible" android:layout_width="90.0dip" android:layout_height="30.0dip" android:layout_marginLeft="15.0dip" android:text="切换本机付费" style="?android:borderlessButtonStyle" />
+            </LinearLayout>
+            <View android:background="#fff2f2f2" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_wx_no_net" android:paddingTop="80.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:textSize="17.0sp" android:textColor="#ffaaaaaa" android:id="@id/txt_fail_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:text="连接服务器失败，请检查网络" />
+                <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/btn_refresh_net" android:background="@drawable/btn_blue_oval" android:layout_width="160.0dip" android:layout_height="50.0dip" android:layout_margin="30.0dip">
+                    <TextView android:textSize="15.0sp" android:textColor="#ffffffff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="刷新页面" />
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_wx_login" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <RelativeLayout android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="30.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="30.0dip">
+                    <LinearLayout android:gravity="center" android:id="@id/btn_wx_login" android:background="@drawable/btn_blue_oval" android:layout_width="160.0dip" android:layout_height="50.0dip" android:layout_centerInParent="true">
+                        <ImageView android:layout_width="30.0dip" android:layout_height="30.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/img_cache_wx" />
+                        <TextView android:textSize="15.0sp" android:textColor="#ffffffff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="微信授权登录" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:padding="10.0dip" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_toRightOf="@id/btn_wx_login" android:layout_alignParentBottom="true">
+                        <TextView android:textSize="16.0sp" android:textColor="#ff33a6ff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="扫码登录" />
+                    </LinearLayout>
+                </RelativeLayout>
+                <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:id="@id/btn_wx_scan" android:background="@drawable/btn_nobottom_gray_mainbutton" android:visibility="visible" android:layout_width="150.0dip" android:layout_height="40.0dip" android:layout_marginLeft="30.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="30.0dip" android:layout_marginBottom="20.0dip">
+                    <LinearLayout android:gravity="center" android:layout_width="20.0dip" android:layout_height="20.0dip" android:layout_marginLeft="15.0dip" android:layout_marginRight="5.0dip">
+                        <ImageView android:layout_width="18.0dip" android:layout_height="18.0dip" android:src="@drawable/img_wx_scan" />
+                    </LinearLayout>
+                    <TextView android:textSize="13.0sp" android:textColor="#ff33a6ff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="微信扫码登录" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip">
+                    <ImageView android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/img_hint_circle" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/txt_notice_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="账号付费模式需要进行微信授权登录，登录后才可选择付费。帐号付费后只识别当前绑定的微信（注意微信不要登错了），可任意更换设备登录使用。" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:id="@id/layout_notice_6" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip">
+                    <ImageView android:layout_width="13.0dip" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/txt_notice_6" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="未付费用户可以试用部分功能。" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="15.0dip">
+                    <ImageView android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/img_hint_circle" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/txt_notice_4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="注意事项\n1.请确认您的手机上已安装微信（如果未安装微信，可使用微信扫码登录）。\n2.软件在新手机进行授权登录后，旧手机会退出登录(如要使用软件，需重新登录)。\n3.账号权限购买后不支持退款。" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="15.0dip">
+                    <ImageView android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/img_hint_circle" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/txt_notice_5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="提示：如果您之前购买的是本机付费模式，或者您没有微信帐号，可点击右上方“切换本机付费”（本机付费是绑定设备，无需登录）。" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/layout_author" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="15.0dip" android:text="作者语" />
+                    <TextView android:textSize="13.0sp" android:textColor="#ff33a6ff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:text="\u0009\u0009任何软件都需要盈利才能坚持下去。以前作者的软件一直采用免费加广告的模式，从中赚取一些广告费来维持。\n   \u0009\u0009但是许多人不喜欢广告，作者也不喜欢。而软件还需盈利，作者希望做一些改变。\n   \u0009\u0009作者不想成为靠打包、耍流氓来赚黑心钱的人。我们公平的交易，若您试用后觉得软件不错，付费支持软件，作者承诺：它会是干净，绿色，越来越好的软件。\n   \u0009\u0009这是原创软件，希望大家能支持作者的劳动成果！" android:lineSpacingMultiplier="1.2" />
+                    <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="20.0dip">
+                        <View android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                        <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:paddingRight="30.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="枯藤老树" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_wx_already_logged_in" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="65.0dip" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="left|center" android:id="@id/txt_click_ID" android:layout_width="80.0dip" android:layout_height="fill_parent" android:text="帐号ID" />
+                    <RelativeLayout android:layout_gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                        <TextView android:textSize="13.0sp" android:textColor="#ff666666" android:gravity="left|center" android:id="@id/txt_paid_id" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="0" android:layout_centerVertical="true" />
+                        <TextView android:textSize="11.0sp" android:textColor="#a0666666" android:gravity="left|center" android:id="@id/txt_paid_id_hide" android:background="#ffffffff" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="65.0dip" android:text="ID已隐藏，点击显示" android:layout_centerInParent="true" />
+                        <TextView android:textSize="9.0sp" android:textColor="#50666666" android:gravity="bottom" android:id="@id/txt_paid_id_hide_2" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="65.0dip" android:text="不要泄漏ID哟，点击隐藏" />
+                    </RelativeLayout>
+                    <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_copy_id" android:background="@drawable/btn_blue_oval" android:layout_width="90.0dip" android:layout_height="30.0dip" android:text="复制ID" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="10.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff333333" android:gravity="left|center" android:layout_width="80.0dip" android:layout_height="30.0dip" android:text="帐号状态" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ffe84848" android:gravity="left|center" android:id="@id/txt_paid_state" android:layout_width="wrap_content" android:layout_height="30.0dip" android:text="未付费" />
+                    <Button android:id="@id/btn_help_faq" android:background="@drawable/btn_help_faq_xml" android:layout_width="25.0dip" android:layout_height="25.0dip" android:layout_marginLeft="10.0dip" />
+                    <View android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_find_pay" android:background="@drawable/btn_blue_oval" android:visibility="gone" android:layout_width="90.0dip" android:layout_height="30.0dip" android:text="刷新帐号状态" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_paid_action" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip" android:layout_marginBottom="10.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff999999" android:gravity="left|center" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="感谢您对软件的支持" android:layout_weight="1.0" />
+                    <Button android:textSize="11.0sp" android:textColor="#ff33a6ff" android:id="@id/btn_paid_action" android:padding="0.0dip" android:visibility="visible" android:layout_width="90.0dip" android:layout_height="wrap_content" android:text="了解付费功能" style="?android:borderlessButtonStyle" />
+                </LinearLayout>
+                <View android:background="#fff2f2f2" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+                <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_pay_go_on" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="35.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="35.0dip" android:layout_marginBottom="15.0dip">
+                    <TextView android:textSize="14.0sp" android:textColor="#ff888888" android:id="@id/txt_pay_go_on_0" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_pay_go_on" android:background="@drawable/btn_blue_oval" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginTop="10.0dip">
+                        <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:id="@id/txt_pay_go_on_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="续费" />
+                        <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/txt_pay_go_on_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="一年/永久使用权" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/layout_pay_how" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_pay_forever" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="35.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="35.0dip" android:layout_marginBottom="15.0dip">
+                        <TextView android:textSize="16.0sp" android:textColor="#ff888888" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="帐号永久付费" />
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_pay_forever" android:background="@drawable/btn_blue_oval" android:layout_width="fill_parent" android:layout_height="40.0dip">
+                            <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:id="@id/txt_pay_forever_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/txt_pay_forever_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="购买帐号永久使用权" />
+                        </LinearLayout>
+                        <TextView android:textSize="11.0sp" android:textColor="#80ff0000" android:id="@id/txt_pay_forever_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="(原价36元，限时优惠)" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/layout_pay_year" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="35.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="35.0dip" android:layout_marginBottom="15.0dip">
+                        <TextView android:textSize="16.0sp" android:textColor="#ff888888" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip" android:text="帐号包年付费" />
+                        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_pay_year" android:background="@drawable/btn_blue_oval" android:layout_width="fill_parent" android:layout_height="40.0dip">
+                            <TextView android:textSize="18.0sp" android:textColor="#ffffffff" android:id="@id/txt_pay_year_1" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+                            <TextView android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/txt_pay_year_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="购买帐号一年使用权" />
+                        </LinearLayout>
+                        <TextView android:textSize="11.0sp" android:textColor="#80ff0000" android:id="@id/txt_pay_year_3" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip" android:text="(原价12元，限时优惠)" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/layout_pay_button" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+                    <TextView android:textSize="13.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:text="支付方式：" />
+                    <LinearLayout android:gravity="center_vertical" android:id="@id/btn_pay_w" android:background="@drawable/btn_pay_xml" android:layout_width="73.0dip" android:layout_height="43.0dip">
+                        <ImageView android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/img_cache_wx" />
+                        <TextView android:textSize="13.0sp" android:textColor="#ffffffff" android:layout_gravity="center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="微信" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:id="@id/btn_pay_q" android:background="@drawable/btn_pay_xml" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="43.0dip" android:layout_marginLeft="13.0dip">
+                        <ImageView android:layout_width="26.0dip" android:layout_height="26.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/img_icon_zfb" />
+                        <TextView android:textSize="13.0sp" android:textColor="#ffffffff" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="支付宝" />
+                        <TextView android:textSize="13.0sp" android:textColor="#fff30000" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(推荐)" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:id="@id/btn_pay_z" android:background="@drawable/btn_pay_xml" android:visibility="gone" android:layout_width="90.0dip" android:layout_height="45.0dip" android:layout_marginLeft="20.0dip">
+                        <ImageView android:layout_width="28.0dip" android:layout_height="28.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="3.0dip" android:src="@drawable/img_icon_zfb" />
+                        <TextView android:textSize="14.0sp" android:textStyle="bold" android:textColor="#ff333333" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="支付宝" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:background="#fff2f2f2" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="15.0dip" android:text="帐号付费说明" />
+                <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="15.0dip">
+                    <ImageView android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/img_hint_circle" />
+                    <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                        <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/txt_notice_1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="[账号ID]已和您授权登录的微信绑定，付费后只识别当前微信，可任意更换设备登录使用。" />
+                        <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="软件不会自动续费，选择包年或者永久付费后即可使用所有功能。" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="15.0dip">
+                    <ImageView android:layout_width="13.0dip" android:layout_height="13.0dip" android:layout_marginTop="3.0dip" android:layout_marginRight="10.0dip" android:src="@drawable/img_hint_circle" />
+                    <TextView android:textSize="14.0sp" android:textColor="#ff666666" android:id="@id/txt_notice_2" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="账号注意事项\n1.请确认您的微信账号可正常使用。\n2.软件在新手机进行授权登录后，旧手机会退出登录(如要使用软件，需重新登录)。\n3.支付时请保持网络畅通。如成功支付后仍显示未付费，请使用本页面右上角的【联系作者】功能。\n4.账号权限购买后不支持退款。" />
+                </LinearLayout>
+                <Button android:textSize="14.0sp" android:textColor="#fff7f7f7" android:layout_gravity="center_horizontal" android:id="@id/btn_loginout" android:background="@drawable/btn_redbottom_oval_mainpause" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="wrap_content" android:layout_height="40.0dip" android:layout_marginTop="35.0dip" android:layout_marginBottom="25.0dip" android:text="退出登录" />
+                <TextView android:textSize="11.0sp" android:textColor="#ffbbbbbb" android:layout_gravity="center_horizontal" android:id="@id/txt_first_login" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginBottom="8.0dip" android:text="" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

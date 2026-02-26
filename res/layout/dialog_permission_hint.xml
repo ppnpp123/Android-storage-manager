@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ScrollView android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:id="@id/txt_title" android:text="权限说明" android:layout_weight="1.0" style="@style/HelpTXTTitle" />
+                </LinearLayout>
+                <TextView android:id="@id/txt_info" android:text="“存储空间清理”纯绿色无广告，为保证功能和服务正常运行，软件需要“存储权限”用于扫描和清理垃圾;" android:textIsSelectable="true" style="@style/HelpTXT" />
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:textColor="#ff777777" android:id="@id/btn_cancel" android:text="忽略" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="授权" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

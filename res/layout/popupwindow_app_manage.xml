@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/dialog_background_mtrl_mult" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ScrollView android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="vertical" android:id="@id/layout_menu" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <LinearLayout android:id="@id/btnCheckAll" style="@style/MenuItem_whitebg">
+                        <TextView android:text="全选" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnCheckAll_Not" android:visibility="gone" style="@style/MenuItem_whitebg">
+                        <TextView android:text="不选" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnRefresh" style="@style/MenuItem_whitebg">
+                        <TextView android:text="刷新" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnSort" style="@style/MenuItem_whitebg">
+                        <TextView android:text="排序" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnBatchApk" style="@style/MenuItem_whitebg">
+                        <TextView android:text="批量提取" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnOpenDirectory" style="@style/MenuItem_whitebg">
+                        <TextView android:text="已提取目录" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnSetting" style="@style/MenuItem_whitebg">
+                        <TextView android:text="修改保存路径" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnHelp" android:visibility="gone" style="@style/MenuItem_whitebg">
+                        <TextView android:text="授权说明" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnDataOrObb" android:visibility="gone" style="@style/MenuItem_whitebg">
+                        <TextView android:id="@id/txtDataOrObb" android:text="切换obb" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnMandate" android:visibility="gone" style="@style/MenuItem_whitebg">
+                        <TextView android:textStyle="bold" android:textColor="#ff222222" android:text="批量授权" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnAuto" android:visibility="gone" style="@style/MenuItem_whitebg">
+                        <TextView android:textStyle="bold" android:textColor="#ff222222" android:text="自动点击工具" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                    <LinearLayout android:id="@id/btnShizuku" android:visibility="gone" style="@style/MenuItem_whitebg">
+                        <TextView android:textStyle="bold" android:textColor="#ff222222" android:text="使用Shizuku" style="@style/MenuItem_txt_whitebg" />
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

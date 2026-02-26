@@ -1,0 +1,19 @@
+version: 2.12.1
+apkFileName: bak.apk
+usesFramework:
+  ids:
+  - 1
+sdkInfo:
+  minSdkVersion: 18
+  targetSdkVersion: 30
+packageInfo:
+  forcedPackageId: 127
+versionInfo:
+  versionCode: 433
+  versionName: 5.0.3
+doNotCompress:
+- arsc
+- png
+- webp
+- AndroidManifest.xml
+- assets/privacy.html

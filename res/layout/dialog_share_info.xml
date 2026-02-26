@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/txt_title" android:text="活动详情" style="@style/HelpTXTTitle" />
+            <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0">
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <LinearLayout android:orientation="vertical" android:id="@id/btn_copy_info" android:background="@drawable/btn_nobottom_gray_dialogtext" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip">
+                        <TextView android:textSize="13.0sp" android:textColor="#ff33a6ff" android:id="@id/txt_copy_info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="10.0dip" android:text="活动的信息" />
+                        <TextView android:textSize="13.0sp" android:textColor="#ffff2222" android:gravity="center" android:layout_gravity="right" android:id="@id/txt_copy" android:layout_width="90.0dip" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="复制" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_progress" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginTop="20.0dip" android:layout_marginRight="10.0dip" android:layout_marginBottom="20.0dip">
+                        <ProgressBar android:id="@id/progressBar1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="3.0dip" style="?android:progressBarStyle" />
+                        <TextView android:textSize="18.0sp" android:textColor="#ff555555" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="正在获取信息中..." />
+                    </LinearLayout>
+                    <TextView android:textColor="#ff606060" android:id="@id/txt_info" android:text="文字信息" android:textIsSelectable="true" style="@style/HelpTXT" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/layout_contact" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginRight="10.0dip">
+                        <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginBottom="7.0dip" android:text="联系方式（点击复制）" />
+                        <TextView android:textSize="11.0sp" android:textColor="#ff33a6ff" android:id="@id/txt_copy_email" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="邮箱：KTLShu@163.com" />
+                        <TextView android:textSize="11.0sp" android:textColor="#ff33a6ff" android:id="@id/txt_copy_wx" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="微信：SDKGJQL" />
+                        <TextView android:textSize="11.0sp" android:textColor="#ff33a6ff" android:id="@id/txt_copy_qq" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="QQ：3283955033" />
+                    </LinearLayout>
+                </LinearLayout>
+            </ScrollView>
+            <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                <Button android:id="@id/btn_alter" android:text="确定" style="@style/BtnHelpClose" />
+            </LinearLayout>
+        </LinearLayout>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

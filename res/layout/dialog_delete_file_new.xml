@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/txtDeleteFileTitle" android:text="@string/txt_file_delete_title" android:layout_weight="1.0" style="@style/HelpTXTTitle" />
+            <Button android:textSize="10.0sp" android:textColor="#fff7f7f7" android:id="@id/btn_protect" android:background="@drawable/btn_redbottom_oval_mainpause" android:visibility="gone" android:layout_width="58.0dip" android:layout_height="28.0dip" android:layout_marginTop="30.0dip" android:layout_marginRight="10.0dip" android:text="解除保护" />
+        </LinearLayout>
+        <TextView android:layout_width="700.0dip" android:layout_height="1.0px" />
+        <LinearLayout android:gravity="center" android:id="@id/txtScroll" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <TextView android:id="@id/txtDeleteFileInfo" android:text="请稍候..." style="@style/HelpTXT" />
+        </LinearLayout>
+        <LinearLayout android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_marginBottom="10.0dip" android:layout_weight="1.0">
+            <com.ktls.fileinfo.utils.FastScrollListView android:id="@id/lst_content" android:focusable="true" android:visibility="gone" android:fadingEdge="none" android:layout_width="fill_parent" android:layout_height="fill_parent" android:cacheColorHint="#00000000" android:divider="@null" android:fastScrollEnabled="false" />
+        </LinearLayout>
+        <TextView android:textStyle="bold" android:textColor="#ff00a008" android:id="@id/txtDeleteFileInfo_hint" android:visibility="gone" android:layout_marginTop="0.0dip" android:layout_marginBottom="10.0dip" android:text="已解除“不要清理”的保护：0项" style="@style/HelpTXT" />
+        <TextView android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginTop="10.0dip" />
+        <TextView android:textSize="10.0sp" android:textColor="#70000000" android:id="@id/txtDeleteFileInfo_30_hint" android:paddingTop="3.0dip" android:paddingBottom="3.0dip" android:visibility="gone" android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" android:text="（因安卓11系统限制，导致文件删除速度较慢，还请谅解）" style="@style/HelpTXT" />
+        <LinearLayout android:orientation="horizontal" android:id="@id/layoutDeleteBtn" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:textColor="#fff47920" android:id="@id/btnShowList" android:layout_marginLeft="2.0dip" android:layout_marginRight="0.0dip" android:text="查看列表" style="@style/BtnHelpClose" />
+            <TextView android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_weight="1.0" />
+            <Button android:id="@id/btnCancel" android:text="取消" style="@style/BtnHelpClose" />
+            <Button android:textColor="#ffff3e3e" android:id="@id/btnDelete" android:text="@string/txt_dialog_delete" style="@style/BtnHelpClose" />
+        </LinearLayout>
+        <LinearLayout android:gravity="right" android:orientation="horizontal" android:id="@id/layoutStopDeleteBtn" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <Button android:id="@id/btn_to_background" android:text="隐藏" style="@style/BtnHelpClose" />
+            <Button android:id="@id/btnStopDelete" android:text="@string/txt_file_delete_btn_stop" style="@style/BtnHelpClose" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

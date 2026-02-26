@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="@drawable/btn_nobottom_white_menu" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:paddingRight="20.0dip" style="@style/MenuItem">
+        <ImageView android:id="@id/img" android:background="@drawable/img_main_item_folder" style="@style/MenuItem_img_whitebg" />
+        <TextView android:id="@id/fileName" android:text="名称" android:maxLength="15" style="@style/MenuItem_txt_whitebg" />
+    </LinearLayout>
+</LinearLayout>

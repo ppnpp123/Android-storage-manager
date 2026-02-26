@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:text="安装包整理" style="@style/HelpTXTTitle" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="20.0dip">
+                    <TextView android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" android:text="新名称规则" android:layout_weight="1.0" style="@style/HelpTXT" />
+                    <Button android:id="@id/btn_setting" android:layout_marginTop="0.0dip" android:layout_marginBottom="0.0dip" android:text="自定义" style="@style/BtnHelpClose" />
+                </LinearLayout>
+                <LinearLayout android:orientation="vertical" android:id="@id/layout_setting_name" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                    <HorizontalScrollView android:paddingLeft="12.0dip" android:paddingRight="12.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <LinearLayout android:orientation="horizontal" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:id="@id/select_name_1" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="应用名" />
+                            <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:id="@id/select_name_2" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="版本号" />
+                            <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:id="@id/select_name_3" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="包名" />
+                            <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:id="@id/select_name_4" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="原名" />
+                            <TextView android:textSize="12.0sp" android:textColor="@color/btn_help_close_txt" android:id="@id/select_name_5" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="符号" />
+                            <TextView android:textSize="12.0sp" android:textColor="#ffff0000" android:id="@id/select_name_7" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="默认" />
+                            <TextView android:textSize="12.0sp" android:textColor="#ffff0000" android:id="@id/select_name_6" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="清空" />
+                        </LinearLayout>
+                    </HorizontalScrollView>
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="0.0dip">
+                    <TextView android:layout_width="wrap_content" android:layout_margin="0.0dip" android:text="预览：" style="@style/HelpTXT" />
+                    <TextView android:textColor="#ffff4800" android:id="@id/txt_new_name" android:layout_margin="0.0dip" android:text="应用名[版本号].apk" style="@style/HelpTXT" />
+                </LinearLayout>
+                <TextView android:id="@id/txt_default_name" android:layout_marginBottom="1.0dip" android:text="将依据“新名称规则”对本页面中的安装包重新命名，并移动到下方指定的目录中：" style="@style/HelpTXT" />
+                <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="20.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:id="@id/txtPath" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="/sdcard0/" />
+                    <EditText android:textSize="14.0sp" android:textColor="#ff000000" android:id="@id/editFolderName" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="" android:hint="请输入目录名称" android:maxLength="60" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:id="@id/txt_select_info" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="10.0dip" android:text="本次将整理：0个安装包" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="12.0dip" android:layout_marginBottom="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:id="@id/select_1" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="全部" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:id="@id/select_2" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="仅勾选" />
+                    <TextView android:textSize="12.0sp" android:textColor="#ff606060" android:id="@id/select_3" android:background="@drawable/select_apk_trim" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="排除“不要清理”" />
+                </LinearLayout>
+                <TextView android:textSize="14.0sp" android:textColor="#aae20000" android:id="@id/txt_fail_info" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="" />
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_sure" android:text="整理" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

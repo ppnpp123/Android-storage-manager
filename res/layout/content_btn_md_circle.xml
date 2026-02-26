@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:id="@id/btn_md_circle" android:background="@drawable/btn_md_circle_xml" android:layout_width="53.0dip" android:layout_height="53.0dip" android:layout_marginRight="40.0dip" android:layout_marginBottom="20.0dip" android:contentDescription="设置疑似缓存"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_md_circle" android:layout_width="20.0dip" android:layout_height="20.0dip" android:src="@drawable/toolbar_setting" />
+</LinearLayout>

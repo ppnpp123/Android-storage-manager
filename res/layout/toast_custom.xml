@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/btnMain" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="right|center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <TextView android:textSize="15.0sp" android:textColor="#ff606060" android:id="@id/txtToast" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:text="" />
+        <RelativeLayout android:orientation="horizontal" android:id="@id/layoutEnforcementDelete" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dip" android:layout_marginBottom="10.0dip">
+            <Button android:textSize="10.0sp" android:textColor="#fff7f7f7" android:id="@id/btnEnforcementDelete" android:background="@drawable/btn_redbottom_oval_mainpause" android:paddingLeft="8.0dip" android:paddingRight="8.0dip" android:layout_width="wrap_content" android:layout_height="28.0dip" android:layout_margin="10.0dip" android:text="强制删除" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+            <TextView android:textSize="12.0sp" android:textColor="#80606060" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="(谨慎，使用强制删除，将无视保护！)" android:layout_toLeftOf="@id/btnEnforcementDelete" android:layout_centerVertical="true" />
+        </RelativeLayout>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

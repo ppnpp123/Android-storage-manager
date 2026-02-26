@@ -1,0 +1,139 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/main" android:background="#ffffffff" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:id="@id/layout_Top_StatusBar" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="1.0px" />
+    <RelativeLayout android:id="@id/layout_title" style="@style/ActivityTopGeneral">
+        <LinearLayout android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <ImageView android:id="@id/btn_back" style="@style/ActivityTopBackButton" />
+            <TextView android:textSize="12.0sp" android:gravity="center" android:id="@id/txtToPay" android:text="付费功能" style="@style/ClickableTextView" />
+        </LinearLayout>
+        <Button android:textSize="12.0sp" android:id="@id/btn_setting_help" android:text="使用说明" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/ClickableTextView" />
+    </RelativeLayout>
+    <RelativeLayout android:layout_width="fill_parent" android:layout_height="fill_parent">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layout_scan" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_margin="10.0dip" android:layout_alignParentBottom="true">
+            <TextView android:textSize="12.0sp" android:textColor="#ff33a6ff" android:gravity="center" android:id="@id/btn_search_style" android:background="@drawable/btn_nobottom_gray_mainbutton" android:layout_width="76.0dip" android:layout_height="fill_parent" android:text="实时搜索" />
+            <Button android:textSize="14.0sp" android:textColor="#ffffffff" android:id="@id/btn_scan" android:background="@drawable/btn_blue_oval" android:layout_width="fill_parent" android:layout_height="40.0dip" android:layout_marginLeft="8.0dip" android:layout_marginRight="8.0dip" android:text="开始搜索" android:layout_weight="1.0" />
+            <TextView android:textSize="12.0sp" android:textColor="#ff33a6ff" android:gravity="center" android:id="@id/btn_quick_search" android:background="@drawable/btn_nobottom_gray_mainbutton" android:layout_width="76.0dip" android:layout_height="fill_parent" android:text="秒搜文件" />
+        </LinearLayout>
+        <RelativeLayout android:id="@id/button_layout" android:background="#ffdde8fe" android:padding="2.0dip" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+            <LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true" android:layout_centerVertical="true">
+                <Button android:textSize="12.0sp" android:textColor="#ff009ad6" android:id="@id/btn_save_setting" android:background="@drawable/setting_button" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="28.0dip" android:layout_margin="3.0dip" android:text="保存设置" />
+            </LinearLayout>
+        </RelativeLayout>
+        <ScrollView android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_above="@id/layout_scan" android:fadeScrollbars="false">
+            <LinearLayout android:orientation="vertical" android:id="@id/layout_setting" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                <LinearLayout android:orientation="horizontal" android:id="@id/layout_open_last_result" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#ff808080" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="打开上一个搜索结果" android:layout_weight="1.0" />
+                    <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_open_last_result" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:text="打开" />
+                </LinearLayout>
+                <View android:background="@drawable/division_icon_2" android:focusable="true" android:focusableInTouchMode="true" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" />
+                <LinearLayout android:orientation="vertical" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip">
+                    <TextView android:textSize="13.0sp" android:textColor="#ff808080" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="快捷设置选项：" />
+                    <HorizontalScrollView android:scrollbarSize="3.0dip" android:scrollbarStyle="outsideInset" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="3.0dip" android:layout_marginBottom="3.0dip">
+                        <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_image" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="图片" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_unknown_file" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="未知文件" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_cache" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="缓存" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_log" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="日志" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_big_folder" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="大文件夹" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_today_file" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="今日文件" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_music" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="音乐" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_video" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="视频" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_txt" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="文档" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_rar" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="压缩包" />
+                            <Button android:textSize="11.0sp" android:textColor="#ffffffff" android:id="@id/btn_search_default" android:background="@drawable/btn_bluebottom_oval_search" android:layout_width="60.0dip" android:layout_height="30.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="5.0dip" android:text="恢复默认" />
+                        </LinearLayout>
+                    </HorizontalScrollView>
+                </LinearLayout>
+                <View android:background="#fff2f2f2" android:layout_width="fill_parent" android:layout_height="12.0dip" />
+                <LinearLayout android:gravity="left|center" android:orientation="vertical" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip">
+                    <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <TextView android:textSize="13.0sp" android:textColor="#ff808080" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_setting_10" android:layout_weight="1.0" />
+                        <TextView android:textSize="13.0sp" android:textColor="#ffff9a0a" android:id="@id/btn_last_search" android:background="@drawable/btn_nobottom_gray_dialogtext" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_setting_12" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_set_master_directory" android:background="@drawable/btn_supersearch_3_xml" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip" android:layout_marginBottom="5.0dip">
+                        <TextView android:textSize="13.0sp" android:textColor="#ffff9a0a" android:id="@id/txt_master_directory_path" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="/sdcard/" android:layout_weight="1.0" />
+                        <ImageView android:layout_width="30.0dip" android:layout_height="25.0dip" android:layout_margin="5.0dip" android:src="@drawable/btn_supersearch_4" />
+                    </LinearLayout>
+                </LinearLayout>
+                <View android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" />
+                <TextView android:textSize="13.0sp" android:textColor="#ff808080" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:text="搜索目标" />
+                <LinearLayout android:orientation="horizontal" android:padding="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <CheckBox android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/checkBox_search_have_file" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/checkbox_y_xml" android:text="文件" />
+                    <CheckBox android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/checkBox_search_have_directory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="40.0dip" android:checked="true" android:button="@drawable/checkbox_y_xml" android:text="文件夹" />
+                </LinearLayout>
+                <View android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" />
+                <TextView android:textSize="13.0sp" android:textColor="#ff808080" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="15.0dip" android:layout_marginTop="10.0dip" android:text="搜索条件" />
+                <LinearLayout android:orientation="vertical" android:padding="10.0dip" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <CheckBox android:textSize="13.0sp" android:textColor="#ff33a6ff" android:id="@id/checkBox_include_name_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:layout_marginBottom="5.0dip" android:checked="true" android:button="@drawable/checkbox_y_xml" android:text="按名称搜索" />
+                    <RelativeLayout android:orientation="vertical" android:id="@id/layout_setting_name_search" android:layout_width="225.0dip" android:layout_height="wrap_content" android:layout_margin="5.0dip">
+                        <EditText android:textSize="11.0sp" android:textColorHint="#ffb7b7b7" android:id="@id/extFileName" android:background="@drawable/edit_gray_bg_search_setting" android:paddingLeft="10.0dip" android:paddingRight="40.0dip" android:layout_width="225.0dip" android:layout_height="30.0dip" android:hint="请输入文件名关键字" />
+                        <TextView android:textSize="13.0sp" android:textColor="#ffff9a0a" android:id="@id/btn_name_search_mode" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="5.0dip" android:text="模糊" android:layout_alignParentRight="true" android:layout_centerVertical="true" />
+                    </RelativeLayout>
+                </LinearLayout>
+                <View android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="15.0dip" android:layout_marginRight="15.0dip" />
+                <LinearLayout android:orientation="vertical" android:padding="10.0dip" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                    <CheckBox android:textSize="14.0sp" android:textColor="#ff33a6ff" android:id="@id/checkBox_include_super_search" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/checkbox_y_xml" android:text="高级筛选" />
+                    <LinearLayout android:orientation="vertical" android:id="@id/layout_setting_super_search" android:layout_width="fill_parent" android:layout_height="fill_parent">
+                        <LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="10.0dip">
+                            <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginBottom="10.0dip">
+                                <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="过滤当前目录下不需要搜索的文件夹" android:layout_weight="1.0" />
+                                <CheckBox android:id="@id/checkBox_exclude_directory" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/checkbox_y_xml" />
+                            </LinearLayout>
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:id="@id/btn_exclude_directory" android:background="@drawable/btn_supersearch_3_xml" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="5.0dip">
+                                <TextView android:textSize="13.0sp" android:textColor="#ffff9a0a" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="选取要过滤的文件夹" android:layout_weight="1.0" />
+                                <ImageView android:layout_width="30.0dip" android:layout_height="25.0dip" android:layout_margin="5.0dip" android:src="@drawable/btn_supersearch_4" />
+                            </LinearLayout>
+                        </LinearLayout>
+                        <View android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="5.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="5.0dip" />
+                        <LinearLayout android:orientation="vertical" android:id="@id/layout_file_search" android:visibility="visible" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="匹配文件的扩展名" />
+                            <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/checkBox_extension_1" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <View android:id="@id/img_extension_1" android:background="@drawable/check_3_xml" android:layout_width="15.0dip" android:layout_height="15.0dip" />
+                                    <TextView android:textSize="12.0sp" android:textColor="#ff808080" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="指定扩展名" />
+                                </LinearLayout>
+                                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/checkBox_extension_2" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <View android:id="@id/img_extension_2" android:background="@drawable/check_3_xml" android:layout_width="15.0dip" android:layout_height="15.0dip" />
+                                    <TextView android:textSize="12.0sp" android:textColor="#ff808080" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="排除扩展名" />
+                                </LinearLayout>
+                                <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/checkBox_extension_3" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                                    <View android:id="@id/img_extension_3" android:background="@drawable/check_3_xml" android:layout_width="15.0dip" android:layout_height="15.0dip" />
+                                    <TextView android:textSize="12.0sp" android:textColor="#ff808080" android:gravity="left|center" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="无扩展名文件" />
+                                </LinearLayout>
+                            </LinearLayout>
+                            <TextView android:textSize="12.0sp" android:textColor="#ff808080" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="5.0dip" android:text="@string/txt_setting_3" />
+                            <EditText android:textSize="11.0sp" android:textColorHint="#ffb7b7b7" android:id="@id/extFileExtension" android:background="@drawable/edit_gray_bg_search_setting" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="fill_parent" android:layout_height="30.0dip" android:layout_margin="5.0dip" android:hint="@string/txt_setting_4" />
+                            <CheckBox android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/checkBox_scan_not_have_extension" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="5.0dip" android:checked="true" android:button="@drawable/checkbox_y_xml" android:text="找出无扩展名的文件" />
+                            <View android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="5.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="5.0dip" />
+                            <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="@string/txt_setting_5" />
+                            <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip">
+                                <EditText android:textSize="12.0sp" android:textColorHint="#ffb7b7b7" android:gravity="right|center" android:id="@id/extFileMinSize" android:background="@drawable/edit_gray_bg_search_setting" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="80.0dip" android:layout_height="30.0dip" android:hint="0" android:inputType="numberDecimal" />
+                                <View android:background="#ff888888" android:layout_width="8.0dip" android:layout_height="2.0dip" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" />
+                                <EditText android:textSize="12.0sp" android:textColorHint="#ffb7b7b7" android:gravity="right|center" android:id="@id/extFileMaxSize" android:background="@drawable/edit_gray_bg_search_setting" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="80.0dip" android:layout_height="30.0dip" android:hint="@string/txt_setting_5_right_hint" android:inputType="numberDecimal" />
+                            </LinearLayout>
+                            <View android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="5.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="5.0dip" />
+                        </LinearLayout>
+                        <LinearLayout android:orientation="vertical" android:id="@id/layout_directory_search" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="@string/txt_setting_1" />
+                            <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip">
+                                <EditText android:textSize="12.0sp" android:textColorHint="#ffb7b7b7" android:gravity="right|center" android:id="@id/extDirectoryMinNum" android:background="@drawable/edit_gray_bg_search_setting" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="80.0dip" android:layout_height="30.0dip" android:hint="0" android:inputType="number" />
+                                <View android:background="#ff888888" android:layout_width="8.0dip" android:layout_height="2.0dip" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" />
+                                <EditText android:textSize="12.0sp" android:textColorHint="#ffb7b7b7" android:gravity="right|center" android:id="@id/extDirectoryMaxNum" android:background="@drawable/edit_gray_bg_search_setting" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="80.0dip" android:layout_height="30.0dip" android:hint="@string/txt_setting_5_right_hint" android:inputType="number" />
+                            </LinearLayout>
+                            <View android:background="@drawable/division_icon_2" android:layout_width="fill_parent" android:layout_height="2.0px" android:layout_marginLeft="5.0dip" android:layout_marginTop="15.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="5.0dip" />
+                        </LinearLayout>
+                        <LinearLayout android:gravity="left|center" android:orientation="vertical" android:id="@id/layout_last_time" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                            <TextView android:textSize="13.0sp" android:textColor="#ff606060" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginTop="10.0dip" android:layout_marginBottom="10.0dip" android:text="文件创建(修改)的日期限制(格式20170101)" />
+                            <LinearLayout android:gravity="left|center" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="5.0dip">
+                                <EditText android:textSize="12.0sp" android:textColorHint="#ffb7b7b7" android:gravity="right|center" android:id="@id/extLastTime_1" android:background="@drawable/edit_gray_bg_search_setting" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="80.0dip" android:layout_height="30.0dip" android:hint="最早" android:inputType="number" />
+                                <View android:background="#ff888888" android:layout_width="8.0dip" android:layout_height="2.0dip" android:layout_marginLeft="3.0dip" android:layout_marginRight="3.0dip" />
+                                <EditText android:textSize="12.0sp" android:textColorHint="#ffb7b7b7" android:gravity="right|center" android:id="@id/extLastTime_2" android:background="@drawable/edit_gray_bg_search_setting" android:paddingLeft="10.0dip" android:paddingRight="10.0dip" android:layout_width="80.0dip" android:layout_height="30.0dip" android:hint="最晚" android:inputType="number" />
+                            </LinearLayout>
+                        </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </RelativeLayout>
+</LinearLayout>

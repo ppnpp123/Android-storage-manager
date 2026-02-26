@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="30" android:compileSdkVersionCodename="11" package="com.ktls.fileinfo" platformBuildVersionCode="30" platformBuildVersionName="11">
+    <uses-permission android:name="android.permission.CLEAR_APP_CACHE"/>
+    <uses-permission android:name="android.permission.INTERNET"/>
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+    <uses-permission android:name="android.permission.ACCESS_WIFI_STATE"/>
+    <uses-permission android:name="android.permission.GET_PACKAGE_SIZE"/>
+    <uses-permission android:name="android.permission.MANAGE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>
+    <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>
+    <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
+    <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES"/>
+    <supports-screens android:anyDensity="true" android:largeScreens="true" android:normalScreens="true" android:resizeable="true" android:smallScreens="true"/>
+    <queries>
+        <intent>
+            <action android:name="*"/>
+            <data android:scheme="tbopen"/>
+        </intent>
+        <package android:name="com.eg.android.AlipayGphone"/>
+        <package android:name="com.eg.android.AlipayGphoneRC"/>
+        <package android:name="hk.alipay.wallet"/>
+        <package android:name="hk.alipay.walletRC"/>
+    </queries>
+    <uses-permission android:name="moe.shizuku.manager.permission.API_V23"/>
+    <application android:allowBackup="false" android:appComponentFactory="androidx.core.app.CoreComponentFactory" android:hardwareAccelerated="true" android:icon="@drawable/icon" android:label="@string/app_name" android:largeHeap="true" android:name="com.ktls.fileinfo.O000OO00OOO00OOO000.O0OOOO0OO0O00O0O0OO" android:requestLegacyExternalStorage="true" android:supportsRtl="true" android:theme="@style/AppTheme" android:usesCleartextTraffic="true">
+        <provider android:authorities="com.ktls.fileinfo.provider" android:exported="false" android:grantUriPermissions="true" android:name="android.core.content.FileProvider">
+            <meta-data android:name="android.support.FILE_PROVIDER_PATHS" android:resource="@xml/provider_paths"/>
+        </provider>
+        <provider android:authorities="com.ktls.fileinfo.shizuku" android:enabled="true" android:exported="true" android:multiprocess="false" android:name="rikka.shizuku.ShizukuProvider" android:permission="android.permission.INTERACT_ACROSS_USERS_FULL"/>
+        <meta-data android:name="android.max_aspect" android:value="3.1"/>
+        <meta-data android:name="LandscapeForPad" android:value="true"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:exported="true" android:label="@string/app_name" android:launchMode="singleTop" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO00.O0000O00O0OOO00OO0O" android:screenOrientation="portrait" android:theme="@style/AppThemeMain">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO00.O0O00O00O0OOO00OO0O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO00.O0O0OO00O0OOO00OO0O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTask" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO00.O0OOOO00O0OOO00OO0O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTask" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO00.O0O0OO00O00OO00OO0O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTask" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO00.O0O0OO00OOOOO0OOO0O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTask" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO00.O0O0OO00O00OO0OOO0O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO00.O0O00O00O0OOO0OOO00" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="singleTask" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO0O.O0O0OO00O0OOO0OOO0O" android:screenOrientation="behind"/>
+        <activity android:launchMode="singleTask" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO0O.O0O0OO00O0OOO0OO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTask" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO0O.O0O0OO00O0OOOOOO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:launchMode="standard" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO0O.O0O0OO00O0O0OOOO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:launchMode="standard" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO0O.O000OO00O0O0OOOO00O" android:screenOrientation="behind">
+            <intent-filter>
+                <action android:name="android.intent.action.VIEW"/>
+                <category android:name="android.intent.category.DEFAULT"/>
+                <category android:name="android.intent.category.BROWSABLE"/>
+                <data android:host="com.ktls.fileinfo" android:path="/search" android:scheme="search"/>
+            </intent-filter>
+        </activity>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO0O.O0O0OO00OO00O0OO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO0O.O000OO00OOO0OOOO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00O0OOO00OO0O.O000O0OOO0O0OOOO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO00O.O0O0OO00O0O0O0OO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO00O.O0O0OO0OO0O0O0OO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO00O.O0OOOO0OO0O0O0OO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO00O.O0OOOO0OO0O000OO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO00O.O0O00O0OO0O000OO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO00O.O0OOOO0OO0O0OOOO00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO00O.O0OOOO0OO0O0OO0O00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO00O.O0OOOO0OO0O0OO0OO0O" android:screenOrientation="behind"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO00O.O0OOOO0O0OO0OOOO00O" android:screenOrientation="behind" android:theme="@style/Theme.DialogActivity"/>
+        <activity android:configChanges="orientation|screenSize" android:name="com.ktls.fileinfo.O000OO00OOO00OOO000.O0OOOO0OO0OOOO0O00O" android:screenOrientation="behind"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize" android:launchMode="singleTask" android:name="com.ktls.fileinfo.O000OO00OOO00OOO000.O0OOOO0OO0O0000O00O" android:screenOrientation="behind" android:theme="@style/AppThemeVideo"/>
+        <service android:name="com.ktls.fileinfo.O000OO00OOO00OOO000.O0OO0O0OO0O00OOO00O"/>
+        <receiver android:exported="true" android:name="com.ktls.fileinfo.O000OO00OOO00OOO000.O0OOOO0OO0OO0O0O00O">
+            <intent-filter android:priority="1000">
+                <action android:name="android.intent.action.BOOT_COMPLETED"/>
+            </intent-filter>
+        </receiver>
+        <receiver android:name="com.ktls.fileinfo.O000OO00OOO00OOO000.O0OOOO0OO0OO0O0OOOO"/>
+        <meta-data android:name="UMENG_CHANNEL" android:value="XM"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:name="com.ktls.fileinfo.O000OO00OOO00OOO000.O0O0OO0OO0OO0O0OOO0"/>
+        <activity android:configChanges="keyboardHidden|orientation|screenSize" android:launchMode="standard" android:name="com.ktls.fileinfo.O000OO00OOO00OOO000.O0OO0O0OO0O00O0O00O"/>
+        <activity android:configChanges="orientation|screenSize" android:exported="true" android:launchMode="singleTop" android:name="com.ktls.fileinfo.wxapi.WXEntryActivity"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5PayActivity" android:screenOrientation="behind" android:theme="@android:style/Theme.NoTitleBar" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="orientation|screenSize" android:launchMode="singleTop" android:name="com.ktls.fileinfo.O000OO00OOO00OOO000.O0OOOO0OO0O0O00O0OO" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity-alias android:exported="true" android:name="com.ktls.fileinfo.wxapi.WXPayEntryActivity" android:targetActivity="com.ktls.fileinfo.O000OO00OOO00OOO000.O0OOOO0OO0O0O00O0OO"/>
+        <activity android:name="com.memo.captor.CrashActivity" android:process=":crash"/>
+        <meta-data android:name="UMENG_APPKEY" android:value="56d3b69ae0f55a1beb000135"/>
+        <uses-library android:name="org.apache.http.legacy" android:required="false"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5AuthActivity" android:theme="@android:style/Theme.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleInstance" android:name="com.alipay.sdk.app.PayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="true" android:launchMode="singleTask" android:name="com.alipay.sdk.app.AlipayResultActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.H5OpenAuthActivity" android:screenOrientation="behind" android:windowSoftInputMode="stateHidden|adjustResize"/>
+        <activity android:configChanges="locale|keyboard|keyboardHidden|navigation|orientation|screenLayout|screenSize|smallestScreenSize|density|layoutDirection|fontScale" android:exported="false" android:name="com.alipay.sdk.app.APayEntranceActivity" android:theme="@android:style/Theme.Translucent.NoTitleBar"/>
+        <meta-data android:name="moe.shizuku.client.V3_SUPPORT" android:value="true"/>
+    </application>
+</manifest>

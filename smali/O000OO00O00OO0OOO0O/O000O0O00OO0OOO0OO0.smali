@@ -1,0 +1,201 @@
+.class final LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;
+.super Ljava/lang/Object;
+.source "SourceFile"
+
+# interfaces
+.implements LO000O0OOOO0O0OO00O0/O000O0O00OO0OO0O0OO;
+
+
+# annotations
+.annotation system Ldalvik/annotation/Signature;
+    value = {
+        "<R:",
+        "Ljava/lang/Object;",
+        ">",
+        "Ljava/lang/Object;",
+        "LO000O0OOOO0O0OO00O0/O000O0O00OO0OO0O0OO<",
+        "TR;",
+        "Ljava/lang/Object;",
+        ">;"
+    }
+.end annotation
+
+
+# instance fields
+.field private final O000O0O00OO0O0OOO0O:Ljava/lang/reflect/Type;
+
+.field private final O000O0O00OO0O0OOOO0:LO000O0OO00O0OO0OO0O/O000O0O00OOO0O0O0OO;
+    .annotation runtime Ljavax/annotation/Nullable;
+    .end annotation
+.end field
+
+.field private final O000O0O00OO0OO0O0OO:Z
+
+.field private final O000O0O00OO0OO0OO0O:Z
+
+.field private final O000O0O00OO0OO0OOO0:Z
+
+.field private final O000O0O00OO0OOO0O0O:Z
+
+.field private final O000O0O00OO0OOO0OO0:Z
+
+.field private final O000O0O00OO0OOOO0O0:Z
+
+.field private final O000O0O00OOO0O0O0OO:Z
+
+
+# direct methods
+.method constructor <init>(Ljava/lang/reflect/Type;LO000O0OO00O0OO0OO0O/O000O0O00OOO0O0O0OO;ZZZZZZZ)V
+    .locals 0
+    .param p2    # LO000O0OO00O0OO0OO0O/O000O0O00OOO0O0O0OO;
+        .annotation runtime Ljavax/annotation/Nullable;
+        .end annotation
+    .end param
+
+    invoke-direct {p0}, Ljava/lang/Object;-><init>()V
+
+    iput-object p1, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0O0OOO0O:Ljava/lang/reflect/Type;
+
+    iput-object p2, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0O0OOOO0:LO000O0OO00O0OO0OO0O/O000O0O00OOO0O0O0OO;
+
+    iput-boolean p3, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OO0O0OO:Z
+
+    iput-boolean p4, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OO0OO0O:Z
+
+    iput-boolean p5, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OO0OOO0:Z
+
+    iput-boolean p6, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OOO0O0O:Z
+
+    iput-boolean p7, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OOO0OO0:Z
+
+    iput-boolean p8, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OOOO0O0:Z
+
+    iput-boolean p9, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OOO0O0O0OO:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method public O000O0O00OO0O0OOO0O()Ljava/lang/reflect/Type;
+    .locals 1
+
+    iget-object v0, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0O0OOO0O:Ljava/lang/reflect/Type;
+
+    return-object v0
+.end method
+
+.method public O000O0O00OO0O0OOOO0(LO000O0OOOO0O0OO00O0/O000O0O00OO0O0OOOO0;)Ljava/lang/Object;
+    .locals 1
+    .annotation system Ldalvik/annotation/Signature;
+        value = {
+            "(",
+            "LO000O0OOOO0O0OO00O0/O000O0O00OO0O0OOOO0<",
+            "TR;>;)",
+            "Ljava/lang/Object;"
+        }
+    .end annotation
+
+    iget-boolean v0, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OO0O0OO:Z
+
+    if-eqz v0, :cond_0
+
+    new-instance v0, LO000OO00O00OO0OOO0O/O000O0O00OO0O0OOOO0;
+
+    invoke-direct {v0, p1}, LO000OO00O00OO0OOO0O/O000O0O00OO0O0OOOO0;-><init>(LO000O0OOOO0O0OO00O0/O000O0O00OO0O0OOOO0;)V
+
+    goto :goto_0
+
+    :cond_0
+    new-instance v0, LO000OO00O00OO0OOO0O/O000O0O00OO0OO0O0OO;
+
+    invoke-direct {v0, p1}, LO000OO00O00OO0OOO0O/O000O0O00OO0OO0O0OO;-><init>(LO000O0OOOO0O0OO00O0/O000O0O00OO0O0OOOO0;)V
+
+    :goto_0
+    iget-boolean p1, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OO0OO0O:Z
+
+    if-eqz p1, :cond_1
+
+    new-instance p1, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0O0O;
+
+    invoke-direct {p1, v0}, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0O0O;-><init>(LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;)V
+
+    :goto_1
+    move-object v0, p1
+
+    goto :goto_2
+
+    :cond_1
+    iget-boolean p1, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OO0OOO0:Z
+
+    if-eqz p1, :cond_2
+
+    new-instance p1, LO000OO00O00OO0OOO0O/O000O0O00OO0O0OOO0O;
+
+    invoke-direct {p1, v0}, LO000OO00O00OO0OOO0O/O000O0O00OO0O0OOO0O;-><init>(LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;)V
+
+    goto :goto_1
+
+    :cond_2
+    :goto_2
+    iget-object p1, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0O0OOOO0:LO000O0OO00O0OO0OO0O/O000O0O00OOO0O0O0OO;
+
+    if-eqz p1, :cond_3
+
+    invoke-virtual {v0, p1}, LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;->O000O0O0O0O0OOOO00O(LO000O0OO00O0OO0OO0O/O000O0O00OOO0O0O0OO;)LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;
+
+    move-result-object v0
+
+    :cond_3
+    iget-boolean p1, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OOO0O0O:Z
+
+    if-eqz p1, :cond_4
+
+    sget-object p1, LO000O0OO00O0OO0OO0O/O000O0O00OO0O0OOO0O;->O000O0O00OO0OOO0O0O:LO000O0OO00O0OO0OO0O/O000O0O00OO0O0OOO0O;
+
+    invoke-virtual {v0, p1}, LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;->O000O0O0O0O0OOOO0O0(LO000O0OO00O0OO0OO0O/O000O0O00OO0O0OOO0O;)LO000O0OO00O0OO0OO0O/O000O0O00OO0OO0O0OO;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_4
+    iget-boolean p1, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OOO0OO0:Z
+
+    if-eqz p1, :cond_5
+
+    invoke-virtual {v0}, LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;->O000O0O0O0O0OO0OOO0()LO000O0OO00O0OO0OO0O/O000O0O00OOO0O0OO0O;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_5
+    iget-boolean p1, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OO0OOOO0O0:Z
+
+    if-eqz p1, :cond_6
+
+    invoke-virtual {v0}, LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;->O000O0O0O0O0OO0OO0O()LO000O0OO00O0OO0OO0O/O000O0O00OO0OO0OO0O;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_6
+    iget-boolean p1, p0, LO000OO00O00OO0OOO0O/O000O0O00OO0OOO0OO0;->O000O0O00OOO0O0O0OO:Z
+
+    if-eqz p1, :cond_7
+
+    invoke-virtual {v0}, LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;->O000O0O0O00OOO0OO0O()LO000O0OO00O0OO0OO0O/O000O0O00OO0O0OOOO0;
+
+    move-result-object p1
+
+    return-object p1
+
+    :cond_7
+    invoke-static {v0}, LO000O0OO0OO0O0O0O0O/O000O0O00OO0O0OOO0O;->O000O0O00OOO0OOO0O0(LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;)LO000O0OO00O0OO0OO0O/O000O0O00OO0OOO0O0O;
+
+    move-result-object p1
+
+    return-object p1
+.end method

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="@color/main_theme_color" android:layout_width="fill_parent" android:layout_height="40.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/btn_return" style="@style/ActivityTopBackButton" />
+    <RelativeLayout android:id="@id/btn_title" android:background="@drawable/btn_bg_variable" android:padding="5.0dip" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_toRightOf="@id/btn_return">
+        <TextView android:textSize="22.0sp" android:textColor="#ff323232" android:ellipsize="none" android:gravity="left" android:id="@id/txt_title" android:fadingEdge="horizontal" android:fadingEdgeLength="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:minWidth="90.0dip" android:singleLine="true" android:layout_centerVertical="true" />
+        <ImageView android:id="@id/img_more_page" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:layout_marginBottom="5.0dip" android:src="@drawable/icon_drop_down" android:scaleType="center" android:layout_toRightOf="@id/txt_title" android:layout_alignParentBottom="true" android:layout_centerVertical="true" />
+    </RelativeLayout>
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/frm_variable" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_alignParentRight="true">
+        <TextView android:textSize="15.0dip" android:gravity="center" android:id="@id/btn_variable" android:text="全选" style="@style/ClickableTextView" />
+    </LinearLayout>
+    <View android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_toLeftOf="@id/frm_variable" android:layout_toRightOf="@id/btn_title" />
+    <RelativeLayout android:gravity="center" android:id="@id/second_btn_variable" android:background="@drawable/btn_bg_variable" android:visibility="gone" android:layout_width="48.0dip" android:layout_height="wrap_content" android:layout_toLeftOf="@id/frm_variable" />
+    <TextView android:textSize="14.0sp" android:textColor="#ffffffff" android:gravity="center" android:id="@id/txt_title1" android:layout_width="fill_parent" android:layout_height="fill_parent" android:text="@string/txt_dialog_title_protect" android:layout_toLeftOf="@id/second_btn_variable" android:layout_toRightOf="@id/btn_return" />
+</RelativeLayout>

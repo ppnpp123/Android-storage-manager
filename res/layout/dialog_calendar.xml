@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="20.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:gravity="bottom" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="20.0dip">
+                    <TextView android:textSize="40.0sp" android:textStyle="bold" android:id="@id/txt_month" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="7" />
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="月" android:layout_weight="1.0" />
+                    <TextView android:id="@id/txt_year" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="2023" />
+                </LinearLayout>
+                <com.necer.view.WeekBar android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginTop="15.0dip" />
+                <com.necer.calendar.MonthCalendar android:id="@id/monthCalendar" android:layout_width="fill_parent" android:layout_height="300.0dip" />
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="600.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:paddingLeft="15.0dip" android:paddingTop="15.0dip" android:paddingRight="15.0dip" android:paddingBottom="20.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/title" android:text="自动清理设置" style="@style/HelpTXTTitle" />
+                <TextView android:id="@id/mainTxt" android:text="在扫描完成后，自动清理指定项：" style="@style/HelpTXT" />
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="5.0dip" android:layout_marginRight="20.0dip">
+                    <CheckBox android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/checkBox_1" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="90.0dip" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/check_setting_small_xml" android:text="   缓存垃圾" />
+                    <CheckBox android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/checkBox_2" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="90.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:checked="true" android:button="@drawable/check_setting_small_xml" android:text="   空文件夹" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip">
+                    <CheckBox android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/checkBox_3" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="90.0dip" android:layout_height="wrap_content" android:checked="true" android:button="@drawable/check_setting_small_xml" android:text="   疑似缓存" />
+                    <CheckBox android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/checkBox_4" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="90.0dip" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:checked="true" android:button="@drawable/check_setting_small_xml" android:text="   定期清理" />
+                </LinearLayout>
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip">
+                    <CheckBox android:textSize="13.0sp" android:textColor="#ff606060" android:id="@id/checkBox_5" android:background="@drawable/btn_nobottom_gray_dialogtext" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:button="@drawable/check_setting_small_xml" android:text="   安装包（谨慎）" />
+                </LinearLayout>
+                <TextView android:textSize="12.0sp" android:textColor="#ff3babd9" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:text="提示：\n1.如果您不了解“疑似缓存”，则不建议勾选哦；\n2.注意重要文件不要加到“定期清理”中；" />
+                <TextView android:textSize="12.0sp" android:textColor="#ffff4444" android:id="@id/txt_protect_1" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginTop="10.0dip" android:layout_marginRight="20.0dip" android:text="必须注意：" />
+                <TextView android:textSize="12.0sp" android:textColor="#ff3babd9" android:id="@id/txt_protect_hide" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="15.0dip" android:text="自动清理将无视“不要清理”的保护，会清理勾选项中的所有文件。(如需保护，请点击左下角“保护”)" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:textSize="10.0sp" android:textColor="#fff7f7f7" android:id="@id/btn_protect" android:background="@drawable/btn_redbottom_oval_mainpause" android:paddingLeft="5.0dip" android:paddingRight="5.0dip" android:layout_width="wrap_content" android:layout_height="30.0dip" android:layout_marginLeft="10.0dip" android:text="保护" />
+                    <View android:layout_width="fill_parent" android:layout_height="0.0dip" android:layout_weight="1.0" />
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="确定" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

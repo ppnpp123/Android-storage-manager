@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/txt_title" android:text="添加快捷方式" style="@style/HelpTXTTitle" />
+                <TextView android:id="@id/txt_info" android:text="注意国内大多系统默认禁用了软件添加桌面快捷方式的权限，如果添加后桌面未显示快捷方式，请先设置权限（去开启添加快捷方式的权限）后再尝试添加。\n\n选择要添加的桌面快捷方式：" android:textIsSelectable="true" style="@style/HelpTXT" />
+                <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="20.0dip">
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="35.0dip" android:layout_height="35.0dip" android:src="@drawable/img_search_3" />
+                        <TextView android:layout_width="108.0dip" android:layout_marginLeft="10.0dip" android:text="秒搜文件" android:textIsSelectable="true" style="@style/HelpTXT" />
+                        <Button android:textSize="11.0sp" android:textColor="#ff33a6ff" android:id="@id/btn_search" android:background="@drawable/btn_pay_3_xml" android:layout_width="60.0dip" android:layout_height="30.0dip" android:text="添加" style="?android:borderlessButtonStyle" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="35.0dip" android:layout_height="35.0dip" android:src="@drawable/img_ram_clean" />
+                        <TextView android:layout_width="108.0dip" android:layout_marginLeft="10.0dip" android:text="吃掉内存" android:textIsSelectable="true" style="@style/HelpTXT" />
+                        <Button android:textSize="11.0sp" android:textColor="#ff33a6ff" android:id="@id/btn_ram" android:background="@drawable/btn_pay_3_xml" android:layout_width="60.0dip" android:layout_height="30.0dip" android:text="添加" style="?android:borderlessButtonStyle" />
+                    </LinearLayout>
+                    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                        <ImageView android:layout_width="35.0dip" android:layout_height="35.0dip" android:src="@drawable/icon_apk_128" />
+                        <TextView android:layout_width="108.0dip" android:layout_marginLeft="10.0dip" android:text="安装包提取" android:textIsSelectable="true" style="@style/HelpTXT" />
+                        <Button android:textSize="11.0sp" android:textColor="#ff33a6ff" android:id="@id/btn_apk" android:background="@drawable/btn_pay_3_xml" android:layout_width="60.0dip" android:layout_height="30.0dip" android:text="添加" style="?android:borderlessButtonStyle" />
+                    </LinearLayout>
+                </LinearLayout>
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_more" android:visibility="gone" android:text="" style="@style/BtnHelpClose" />
+                    <View android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" />
+                    <Button android:id="@id/btn_alter" android:text="去设置权限" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

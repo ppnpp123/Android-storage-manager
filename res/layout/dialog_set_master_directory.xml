@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_margin="20.0dip">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/title1" android:padding="0.0dip" android:layout_width="fill_parent" android:layout_height="50.0dip">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/btn_return" android:background="@drawable/btn_nobottom_gray_dialogtext" android:layout_width="50.0dip" android:layout_height="fill_parent">
+                <ImageView android:layout_width="15.0dip" android:layout_height="15.0dip" android:src="@drawable/dialog_standard_return_icon" />
+            </LinearLayout>
+            <TextView android:textSize="13.0sp" android:textColor="#ff323232" android:gravity="right|center" android:id="@id/txt_title" android:layout_width="wrap_content" android:layout_height="fill_parent" android:layout_marginRight="10.0dip" android:text="/sdcard" android:layout_weight="1.0" />
+        </LinearLayout>
+        <TextView android:layout_width="1700.0dip" android:layout_height="0.0dip" />
+        <FrameLayout android:id="@id/content" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_weight="1.0">
+            <include android:id="@id/title" layout="@layout/dialog_set_master_directory_list" />
+        </FrameLayout>
+        <Button android:textSize="15.0sp" android:textColor="#ffffffff" android:layout_gravity="center" android:id="@id/btn_add" android:background="@drawable/btn_bluebottom_oval_search" android:paddingLeft="20.0dip" android:paddingRight="20.0dip" android:layout_width="wrap_content" android:layout_height="38.0dip" android:layout_margin="10.0dip" android:text="@string/txt_dialog_set_master_directory" />
+    </LinearLayout>
+</LinearLayout>

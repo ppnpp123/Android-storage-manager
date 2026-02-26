@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/dialog_background_mtrl_mult" android:layout_width="wrap_content" android:layout_height="wrap_content">
+        <ScrollView android:layout_width="wrap_content" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:paddingTop="10.0dip" android:paddingBottom="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                <LinearLayout android:id="@id/btnSelect_7" style="@style/MenuItem_whitebg">
+                    <ImageView android:background="@drawable/img_multifunction_1" style="@style/MenuItem_img_whitebg" />
+                    <TextView android:text="全选(谨慎)" style="@style/MenuItem_txt_whitebg" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btnSelect_cancle" style="@style/MenuItem_whitebg">
+                    <ImageView android:background="@drawable/img_repeat_check_8" style="@style/MenuItem_img_whitebg" />
+                    <TextView android:text="取消已选" style="@style/MenuItem_txt_whitebg" />
+                </LinearLayout>
+                <TextView android:background="#ffcacaca" android:layout_width="fill_parent" android:layout_height="1.0px" android:layout_marginLeft="5.0dip" android:layout_marginRight="5.0dip" android:layout_marginBottom="10.0dip" />
+                <TextView android:textSize="14.0sp" android:textColor="#ff0094e8" android:paddingLeft="20.0dip" android:paddingTop="5.0dip" android:paddingRight="30.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:text="只保留一个：" android:layout_weight="1.0" />
+                <LinearLayout android:id="@id/btnSelect_0" style="@style/MenuItem_whitebg">
+                    <ImageView android:background="@drawable/img_repeat_check_1" style="@style/MenuItem_img_whitebg" />
+                    <TextView android:text="智能保留" style="@style/MenuItem_txt_whitebg" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btnSelect_2" style="@style/MenuItem_whitebg">
+                    <ImageView android:background="@drawable/img_repeat_check_2" style="@style/MenuItem_img_whitebg" />
+                    <TextView android:text="最新的" style="@style/MenuItem_txt_whitebg" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btnSelect_1" style="@style/MenuItem_whitebg">
+                    <ImageView android:background="@drawable/img_repeat_check_3" style="@style/MenuItem_img_whitebg" />
+                    <TextView android:text="最旧的" style="@style/MenuItem_txt_whitebg" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btnSelect_4" style="@style/MenuItem_whitebg">
+                    <ImageView android:background="@drawable/img_repeat_check_4" style="@style/MenuItem_img_whitebg" />
+                    <TextView android:text="最长父路径" style="@style/MenuItem_txt_whitebg" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btnSelect_3" style="@style/MenuItem_whitebg">
+                    <ImageView android:background="@drawable/img_repeat_check_5" style="@style/MenuItem_img_whitebg" />
+                    <TextView android:text="最短父路径" style="@style/MenuItem_txt_whitebg" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btnSelect_6" style="@style/MenuItem_whitebg">
+                    <ImageView android:background="@drawable/img_repeat_check_6" style="@style/MenuItem_img_whitebg" />
+                    <TextView android:text="最长文件名" style="@style/MenuItem_txt_whitebg" />
+                </LinearLayout>
+                <LinearLayout android:id="@id/btnSelect_5" style="@style/MenuItem_whitebg">
+                    <ImageView android:background="@drawable/img_repeat_check_7" style="@style/MenuItem_img_whitebg" />
+                    <TextView android:text="最短文件名" style="@style/MenuItem_txt_whitebg" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+</LinearLayout>

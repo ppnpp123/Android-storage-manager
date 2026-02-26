@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:padding="2.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <RelativeLayout android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="2.0dip">
+        <ScrollView android:gravity="center" android:id="@id/txtScroll" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="8.0dip" android:layout_alignParentTop="true">
+            <TextView android:textSize="16.0sp" android:textColor="#ff749ae8" android:layout_gravity="center" android:id="@id/txtRecommend" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/txt_warn" />
+        </ScrollView>
+        <CheckBox android:textSize="14.0sp" android:textColor="#ff791e32" android:id="@id/checkBox" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:text="@string/txt_dialog_not_show" android:layout_below="@id/txtScroll" />
+        <LinearLayout android:gravity="center" android:id="@id/layout_button" android:paddingBottom="10.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="10.0dip" android:layout_below="@id/checkBox">
+            <Button android:textSize="16.0sp" android:textColor="#ff5c5c5c" android:id="@id/btnSure" android:background="@drawable/btn_manage_bg_xml" android:layout_width="95.0dip" android:layout_height="38.0dip" android:text="@string/txt_warn_to_setting" />
+            <TextView android:layout_width="35.0dip" android:layout_height="wrap_content" />
+            <Button android:textSize="16.0sp" android:textColor="#ff5c5c5c" android:id="@id/btnCancel" android:background="@drawable/btn_manage_bg_xml" android:layout_width="95.0dip" android:layout_height="38.0dip" android:text="@string/txt_warn_to_scan" />
+        </LinearLayout>
+    </RelativeLayout>
+</LinearLayout>

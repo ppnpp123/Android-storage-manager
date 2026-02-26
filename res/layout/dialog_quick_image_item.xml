@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:id="@id/layout" android:layout_width="fill_parent" android:layout_height="fill_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ImageView android:id="@id/img_fail" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerInParent="true" />
+    <pl.droidsonroids.gif.GifImageView android:id="@id/gif" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+    <com.davemorrissey.labs.subscaleview.SubsamplingScaleImageView android:id="@id/img" android:layout_width="fill_parent" android:layout_height="fill_parent" android:layout_centerInParent="true" />
+    <TextView android:textSize="13.0sp" android:textColor="#ff333333" android:id="@id/fileType" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="文件" android:layout_below="@id/img" android:layout_centerHorizontal="true" />
+    <LinearLayout android:gravity="center" android:id="@id/layout_info" android:background="#77000000" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_alignParentBottom="true">
+        <TextView android:textSize="11.0sp" android:textColor="#ffdddddd" android:ellipsize="middle" android:id="@id/fileName" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="文件名" android:singleLine="true" android:layout_weight="1.0" />
+        <TextView android:textSize="11.0sp" android:textColor="#ffdddddd" android:id="@id/fileSize" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="大小" android:maxLines="1" />
+        <com.ktls.fileinfo.utils.CheckBox android:id="@id/checkBox" android:visibility="gone" android:button="@drawable/checkbox_y_xml" android:layout_alignParentRight="true" android:layout_centerVertical="true" style="@style/Check_file_item" />
+    </LinearLayout>
+    <TextView android:textSize="11.0sp" android:textColor="#ffff4444" android:id="@id/txt_hint" android:paddingLeft="10.0dip" android:paddingTop="5.0dip" android:paddingRight="10.0dip" android:paddingBottom="5.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="注意：这不是图片" android:layout_above="@id/layout_info" />
+</RelativeLayout>

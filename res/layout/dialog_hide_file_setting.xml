@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <LinearLayout android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:layout_width="wrap_content" android:layout_marginRight="10.0dip" android:layout_marginBottom="20.0dip" android:text="隐藏指定备注的文件" style="@style/HelpTXTTitle" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip" android:layout_marginBottom="20.0dip">
+                    <Button android:textSize="12.0sp" android:textColor="#ff333333" android:id="@id/btnAll" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="全局" />
+                    <Button android:textSize="12.0sp" android:textColor="#ff333333" android:id="@id/btnCurrentPage" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="65.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="仅本页面" />
+                </LinearLayout>
+                <TextView android:textColor="#aa333333" android:layout_gravity="left|center" android:id="@id/hint1" android:layout_width="wrap_content" android:layout_marginTop="0.0dip" android:layout_marginBottom="5.0dip" android:text="本功能用于进入各个页面时自动隐藏指定备注的文件，比如希望隐藏自定义备注为“电影”的文件，那么在下方关键字中输入“电影”即可（上级目录备注后，子文件都会被隐藏）。" style="@style/HelpTXT" />
+                <TextView android:textSize="10.0sp" android:textColor="#90333333" android:layout_gravity="left|center" android:id="@id/hint2" android:layout_width="wrap_content" android:layout_marginTop="0.0dip" android:text="注意：隐藏只在含有【多功能】的页面中生效（重复文件、秒搜文件、备注文件、定期清理等特殊页面下不会生效）" style="@style/HelpTXT" />
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="10.0dip">
+                    <TextView android:textSize="13.0sp" android:textColor="#ff333333" android:gravity="center_vertical" android:layout_width="wrap_content" android:layout_height="fill_parent" android:text="备注关键字：" />
+                    <EditText android:textSize="13.0sp" android:textColor="#fff47920" android:textColorHint="#ffb7b7b7" android:gravity="center_vertical" android:id="@id/editKey" android:background="@drawable/edit_gray_bg_search_setting" android:paddingLeft="10.0dip" android:paddingTop="6.0dip" android:paddingRight="10.0dip" android:paddingBottom="6.0dip" android:layout_width="fill_parent" android:layout_height="wrap_content" android:hint="输入备注关键字" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:layout_gravity="left" android:orientation="horizontal" android:id="@id/btnHelp" android:paddingRight="10.0dip" android:layout_width="wrap_content" android:layout_height="wrap_content">
+                    <TextView android:textColor="#aa333333" android:layout_width="wrap_content" android:layout_marginRight="5.0dip" android:text="参考备注选项" style="@style/HelpTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip">
+                    <Button android:textSize="11.0sp" android:textColor="#80333333" android:id="@id/btnShortcut1" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="70.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="不要清理" android:textAllCaps="false" />
+                    <Button android:textSize="11.0sp" android:textColor="#80333333" android:id="@id/btnShortcut2" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="70.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="个人文件" android:textAllCaps="false" />
+                    <Button android:textSize="11.0sp" android:textColor="#80333333" android:id="@id/btnShortcut3" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="70.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="自定义" android:textAllCaps="false" />
+                </LinearLayout>
+                <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_marginLeft="10.0dip">
+                    <Button android:textSize="11.0sp" android:textColor="#80333333" android:id="@id/btnShortcut4" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="70.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="软件数据" android:textAllCaps="false" />
+                    <Button android:textSize="11.0sp" android:textColor="#80333333" android:id="@id/btnShortcut5" android:background="@drawable/btn_sort_priority_item_xml" android:layout_width="70.0dip" android:layout_height="29.0dip" android:layout_margin="5.0dip" android:text="可以清理" android:textAllCaps="false" />
+                </LinearLayout>
+                <LinearLayout android:gravity="left|center" android:id="@id/btn_hint_hide_file" android:background="@drawable/btn_nobottom_gray_settinglayout" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+                    <TextView android:textSize="12.0sp" android:textColor="#fff47920" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" android:text="进入页面时，提示被隐藏的文件数" />
+                    <CheckBox android:id="@id/checkBox_hint_hide_file" android:layout_width="38.0dip" android:layout_height="38.0dip" android:layout_marginLeft="3.0dip" android:checked="true" android:button="@drawable/checkbox_setting_xml" android:scaleX="0.8" android:scaleY="0.8" />
+                </LinearLayout>
+                <TextView android:textSize="13.0sp" android:textColor="#ffe20000" android:layout_gravity="left" android:id="@id/txt_fail_info" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip" android:layout_marginBottom="10.0dip" android:text=" " />
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_cancel" android:text="@string/txt_dialog_cancle" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_alter" android:text="确定" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

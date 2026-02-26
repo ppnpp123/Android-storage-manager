@@ -1,0 +1,40 @@
+.class LO000O0O0O0O0O0OOOO0/O000O0O00OO0OO0OO0O$O000O0O00OO0OO0OOO0;
+.super LO000O0O0O0O0O0OOOO0/O000O0O00OO0OO0OO0O$O000O0O00OO0OO0OO0O;
+.source "SourceFile"
+
+
+# annotations
+.annotation system Ldalvik/annotation/EnclosingClass;
+    value = LO000O0O0O0O0O0OOOO0/O000O0O00OO0OO0OO0O;
+.end annotation
+
+.annotation system Ldalvik/annotation/InnerClass;
+    accessFlags = 0xa
+    name = "O000O0O00OO0OO0OOO0"
+.end annotation
+
+
+# instance fields
+.field private final O000O0O00OO0O0OOOO0:Z
+
+
+# direct methods
+.method constructor <init>(LO000O0O0O0O0O0OOOO0/O000O0O00OO0OO0OO0O$O000O0O00OO0OO0O0OO;Z)V
+    .locals 0
+
+    invoke-direct {p0, p1}, LO000O0O0O0O0O0OOOO0/O000O0O00OO0OO0OO0O$O000O0O00OO0OO0OO0O;-><init>(LO000O0O0O0O0O0OOOO0/O000O0O00OO0OO0OO0O$O000O0O00OO0OO0O0OO;)V
+
+    iput-boolean p2, p0, LO000O0O0O0O0O0OOOO0/O000O0O00OO0OO0OO0O$O000O0O00OO0OO0OOO0;->O000O0O00OO0O0OOOO0:Z
+
+    return-void
+.end method
+
+
+# virtual methods
+.method protected O000O0O00OO0O0OOOO0()Z
+    .locals 1
+
+    iget-boolean v0, p0, LO000O0O0O0O0O0OOOO0/O000O0O00OO0OO0OO0O$O000O0O00OO0OO0OOO0;->O000O0O00OO0O0OOOO0:Z
+
+    return v0
+.end method

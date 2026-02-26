@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="@drawable/dialog_box_bubble_backgound" android:layout_width="fill_parent" android:layout_height="wrap_content" android:layout_margin="15.0dip">
+        <ScrollView android:layout_width="fill_parent" android:layout_height="wrap_content">
+            <LinearLayout android:orientation="vertical" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                <TextView android:id="@id/txt_title" android:text="微信扫码登录(体验版)" style="@style/HelpTXTTitle" />
+                <TextView android:id="@id/txt_info1" android:text="可使用其他手机上的微信，扫此处二维码登录该微信帐号。\n方便您在不同设备上登录已付费的帐号（比如帮助家人清理手机垃圾）。\n\n由于安全等问题，需注意：\n1.获取到二维码后，需在60秒内使用微信进行扫码（建议您先打开要登录微信的“扫一扫”功能）。\n2.扫码登录后每次使用软件需进行联网验证，请保持网络通畅。\n3.请勿频繁获取二维码或扫码，以免被系统禁用本功能。" android:textIsSelectable="true" style="@style/HelpTXT" />
+                <LinearLayout android:orientation="vertical" android:id="@id/layout_get_qr" android:visibility="gone" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <TextView android:id="@id/txt_info2" android:text="请在60秒内使用您已绑定软件帐号ID的微信进行扫码登录，并保持网络通畅。" android:textIsSelectable="true" style="@style/HelpTXT" />
+                    <RelativeLayout android:layout_gravity="center" android:id="@id/layout_qr" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="20.0dip" android:layout_marginRight="20.0dip">
+                        <ImageView android:id="@id/img_qr" android:layout_width="160.0dip" android:layout_height="160.0dip" />
+                    </RelativeLayout>
+                    <TextView android:id="@id/txt_time" android:text="剩余时间：60秒" android:textIsSelectable="true" style="@style/HelpTXT" />
+                </LinearLayout>
+                <LinearLayout android:gravity="right" android:orientation="horizontal" android:layout_width="fill_parent" android:layout_height="wrap_content">
+                    <Button android:id="@id/btn_sure" android:text="获取二维码" style="@style/BtnHelpClose" />
+                    <Button android:id="@id/btn_cancel" android:text="取消" style="@style/BtnHelpClose" />
+                </LinearLayout>
+            </LinearLayout>
+        </ScrollView>
+    </LinearLayout>
+    <TextView android:layout_width="700.0dip" android:layout_height="wrap_content" />
+</LinearLayout>

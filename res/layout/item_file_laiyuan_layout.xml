@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/layoutFileWhere" android:background="@drawable/laiyuan_bg" android:paddingLeft="1.6999817dip" android:paddingTop="0.5dip" android:paddingRight="1.6999817dip" android:paddingBottom="0.5dip" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dip"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="5.0dip" />
+    <TextView android:textSize="11.199982sp" android:textColor="@color/item_file_laiyuan" android:id="@id/fileWhere_head" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="来源：" />
+    <TextView android:textSize="11.199982sp" android:textColor="@color/item_file_laiyuan" android:id="@id/fileWhere" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="5.0dip" android:text="软件数据（进入查看）" />
+    <ImageView android:id="@id/imgHint" android:visibility="gone" android:layout_width="16.0dip" android:layout_height="16.0dip" android:layout_marginTop="2.0dip" android:layout_marginRight="4.1999817dip" android:layout_marginBottom="2.0dip" android:src="@drawable/img_hint_white" />
+</LinearLayout>
